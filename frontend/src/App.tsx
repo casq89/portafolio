@@ -6,7 +6,10 @@ import Home from './screens/Home';
 import InvitationHomes from './screens/InvitationHomes';
 import Konecta from './screens/Konecta';
 import MapsDemo from './screens/MapsDemo';
+import Privacy from './screens/Privacy';
+import Publisher from './screens/Publisher';
 import Queues from './screens/Queues';
+import Terms from './screens/Terms';
 
 function App() {
   return (
@@ -19,6 +22,9 @@ function App() {
         <Route path="/hobbies" element={<Hobbies />} />
         <Route path="/queues" element={<Queues />} />
         <Route path="/maps-demo" element={<MapsDemo />} />
+        <Route path="/publisher" element={<Publisher />} />
+        <Route path="/terms" element={<Terms />} />
+        <Route path="/privacy" element={<Privacy />} />
         <Route path="*"element={<Navigate to="/" replace />} />
       </Routes>
     </Layout>

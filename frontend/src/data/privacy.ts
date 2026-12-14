@@ -1,0 +1,151 @@
+import { legalAddress, legalApp, legalEmail, legalOwner, legalPhone, legalUpdatedAt, type LegalDocument } from './legal';
+
+export const privacy: LegalDocument = {
+  path: '~/privacy',
+  title: 'Política de privacidad',
+  description: `Cómo ${legalApp} trata los datos de las cuentas y el contenido que se conectan a la aplicación.`,
+  updatedAt: legalUpdatedAt,
+  sections: [
+    {
+      id: 'controller',
+      heading: '1. Responsable del tratamiento',
+      paragraphs: [
+        `El responsable del tratamiento de los datos es ${legalOwner}, con domicilio en Envigado, Antioquia (Colombia), dirección ${legalAddress}, teléfono ${legalPhone} y correo ${legalEmail}.`,
+        'Esta política se rige por la Ley 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015) y demás normas colombianas de protección de datos personales. Cuando corresponda, también respeta los derechos que el Reglamento General de Protección de Datos (RGPD) reconoce a las personas en la Unión Europea.',
+      ],
+    },
+    {
+      heading: `2. Qué es ${legalApp}`,
+      paragraphs: [
+        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Hoy es de uso personal: solo la usa su responsable para gestionar sus propias cuentas, y el acceso está protegido con usuario y contraseña.`,
+      ],
+    },
+    {
+      id: 'data',
+      heading: '3. Datos que tratamos',
+      items: [
+        'Contenido que subes para publicar: imágenes, videos, textos, títulos, etiquetas, hashtags, fecha y hora de publicación y opciones de visibilidad.',
+        'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
+        'Información básica del perfil que la plataforma entrega al conectar la cuenta, como el nombre visible, la foto de perfil o el identificador de usuario.',
+        'Métricas de las publicaciones hechas con la aplicación: reacciones, comentarios, compartidos, visualizaciones y estadísticas de los videos.',
+        'Registros técnicos: estado de cada publicación, errores devueltos por las plataformas y los registros habituales del servidor.',
+      ],
+      paragraphs: [
+        `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica.`,
+      ],
+    },
+    {
+      heading: '4. Para qué usamos los datos',
+      items: [
+        'Publicar el contenido en las redes y en la fecha que elegiste.',
+        'Mostrar el estado de cada publicación y reintentar las que fallen.',
+        'Mostrar las métricas de las publicaciones dentro de la aplicación.',
+        'Mantener la seguridad y el funcionamiento técnico del servicio.',
+      ],
+      paragraphs: [
+        'Los datos no se venden, no se usan para publicidad, no se usan para crear perfiles de las personas y no se usan para entrenar modelos de inteligencia artificial.',
+      ],
+    },
+    {
+      id: 'permissions',
+      heading: '5. Permisos que solicitamos a cada plataforma',
+      items: [
+        'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
+        'Google (YouTube Data API v3): los permisos necesarios para subir videos al canal conectado y leer sus estadísticas.',
+        'TikTok: user.info.basic, video.publish y video.list, para identificar la cuenta, publicar videos y leer sus estadísticas.',
+      ],
+      paragraphs: [
+        'Solo se solicitan los permisos imprescindibles para estas funciones, y cada plataforma te muestra la lista antes de que la autorices.',
+      ],
+    },
+    {
+      id: 'google',
+      heading: '6. Datos de Google y YouTube',
+      paragraphs: [
+        `${legalApp} usa los Servicios de API de YouTube. Al conectar tu canal aceptas los Términos de Servicio de YouTube, y la Política de privacidad de Google se aplica a los datos que Google trata.`,
+        `El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de ${legalApp} se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.`,
+      ],
+      links: [
+        { label: 'Términos de Servicio de YouTube', href: 'https://www.youtube.com/t/terms' },
+        { label: 'Política de privacidad de Google', href: 'https://policies.google.com/privacy' },
+        {
+          label: 'Política de datos de usuario de los servicios de API de Google',
+          href: 'https://developers.google.com/terms/api-services-user-data-policy',
+        },
+        { label: 'Revocar el acceso desde tu cuenta de Google', href: 'https://myaccount.google.com/permissions' },
+      ],
+    },
+    {
+      id: 'sharing',
+      heading: '7. Con quién compartimos los datos',
+      paragraphs: [
+        'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento y red, como Cloudflare), que tratan los datos solo para prestar ese servicio.',
+        'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
+        'No compartimos datos con ningún otro tercero, salvo cuando lo exija una autoridad competente conforme a la ley.',
+      ],
+    },
+    {
+      id: 'transfers',
+      heading: '8. Transferencia internacional',
+      paragraphs: [
+        'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, y n8n GmbH en la Unión Europea. Al conectar tus cuentas autorizas esa transferencia, que es necesaria para publicar en esas plataformas y que se rige por sus propias políticas de privacidad.',
+      ],
+    },
+    {
+      id: 'retention',
+      heading: '9. Conservación',
+      items: [
+        'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
+        'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
+        'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',
+      ],
+    },
+    {
+      id: 'security',
+      heading: '10. Seguridad',
+      paragraphs: [
+        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas solo están disponibles mediante enlaces firmados que caducan, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
+      ],
+    },
+    {
+      id: 'data-deletion',
+      heading: '11. Cómo eliminar tus datos',
+      paragraphs: [
+        `Escribe a ${legalEmail} con el asunto «Eliminación de datos» e indica la cuenta conectada. Eliminaremos el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
+        'También puedes quitar el acceso de la aplicación directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
+      ],
+    },
+    {
+      id: 'rights',
+      heading: '12. Tus derechos',
+      paragraphs: [
+        'Como titular de los datos tienes derecho a conocer, actualizar y rectificar tus datos; solicitar prueba de la autorización que diste; ser informado sobre el uso que se les da; revocar la autorización o pedir que se eliminen; acceder a ellos gratis; y presentar quejas ante la Superintendencia de Industria y Comercio (SIC). Si estás en la Unión Europea también tienes derecho a la portabilidad, a oponerte al tratamiento o limitarlo y a reclamar ante tu autoridad de control.',
+        `Para ejercerlos escribe a ${legalEmail} o llama al ${legalPhone}. Las consultas se responden en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles, según la Ley 1581 de 2012.`,
+      ],
+    },
+    {
+      id: 'minors',
+      heading: '13. Menores de edad',
+      paragraphs: [
+        `${legalApp} no está dirigido a menores de 18 años y no trata a sabiendas datos de menores.`,
+      ],
+    },
+    {
+      id: 'changes',
+      heading: '14. Cambios en esta política',
+      paragraphs: [
+        'Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización. Si el cambio es importante, avisaremos por correo a los usuarios con cuentas conectadas.',
+      ],
+    },
+    {
+      id: 'contact',
+      heading: '15. Contacto',
+      paragraphs: [`${legalOwner}, ${legalAddress}.`],
+      links: [
+        { label: legalEmail, href: `mailto:${legalEmail}` },
+        { label: legalPhone, href: 'tel:+576044222567' },
+        { label: 'Términos de servicio', href: '/terms' },
+      ],
+    },
+  ],
+};
