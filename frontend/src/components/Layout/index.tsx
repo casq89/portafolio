@@ -3,6 +3,9 @@ import { useLocation } from 'react-router';
 import Footer from '../Footer';
 import Navbar from '../Navbar';
 
+// Screens of the separate Publisher app: they get a minimal navbar, without the portfolio menu.
+const publisherRoutes = ['/publisher', '/terms', '/privacy'];
+
 interface LayoutProps {
   children: ReactNode;
 }
@@ -22,7 +25,7 @@ function Layout({ children }: LayoutProps) {
   return (
     <div className="flex min-h-screen flex-col">
       <div className="mx-auto w-full max-w-6xl px-6 pt-6">
-        <Navbar />
+        <Navbar minimal={publisherRoutes.includes(pathname)} />
       </div>
       <main className="mx-auto w-full max-w-6xl flex-1 px-6">{children}</main>
       <Footer />
