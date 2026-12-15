@@ -21,7 +21,7 @@ export const terms: LegalDocument = {
     {
       heading: '3. Acceso',
       paragraphs: [
-        'Hoy la aplicación es de uso personal y solo pueden acceder las personas que su responsable autorice, con usuario y contraseña. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
+        'El acceso es por invitación de su responsable, con una cuenta personal de correo y contraseña que no puedes compartir. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
       ],
     },
     {

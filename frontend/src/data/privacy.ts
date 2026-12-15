@@ -17,13 +17,14 @@ export const privacy: LegalDocument = {
     {
       heading: `2. Qué es ${legalApp}`,
       paragraphs: [
-        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Hoy es de uso personal: solo la usa su responsable para gestionar sus propias cuentas, y el acceso está protegido con usuario y contraseña.`,
+        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
       ],
     },
     {
       id: 'data',
       heading: '3. Datos que tratamos',
       items: [
+        'Datos de tu cuenta: nombre, correo electrónico, fecha de registro y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
         'Contenido que subes para publicar: imágenes, videos, textos, títulos, etiquetas, hashtags, fecha y hora de publicación y opciones de visibilidad.',
         'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
         'Información básica del perfil que la plataforma entrega al conectar la cuenta, como el nombre visible, la foto de perfil o el identificador de usuario.',
@@ -31,12 +32,13 @@ export const privacy: LegalDocument = {
         'Registros técnicos: estado de cada publicación, errores devueltos por las plataformas y los registros habituales del servidor.',
       ],
       paragraphs: [
-        `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica.`,
+        `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica. Solo usa una cookie propia, necesaria para mantener tu sesión iniciada, que caduca a los 30 días o al cerrar sesión.`,
       ],
     },
     {
       heading: '4. Para qué usamos los datos',
       items: [
+        'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación o el cambio de contraseña.',
         'Publicar el contenido en las redes y en la fecha que elegiste.',
         'Mostrar el estado de cada publicación y reintentar las que fallen.',
         'Mostrar las métricas de las publicaciones dentro de la aplicación.',
@@ -79,8 +81,9 @@ export const privacy: LegalDocument = {
       id: 'sharing',
       heading: '7. Con quién compartimos los datos',
       paragraphs: [
-        'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento y red, como Cloudflare), que tratan los datos solo para prestar ese servicio.',
+        'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, y envío de correos, como Resend, que recibe tu nombre y tu correo), que tratan los datos solo para prestar ese servicio.',
         'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
+        'El responsable administra las cuentas de usuario (nombre, correo, estado y fecha de registro). La aplicación no le muestra el contenido ni las métricas de otros usuarios.',
         'No compartimos datos con ningún otro tercero, salvo cuando lo exija una autoridad competente conforme a la ley.',
       ],
     },
@@ -88,13 +91,14 @@ export const privacy: LegalDocument = {
       id: 'transfers',
       heading: '8. Transferencia internacional',
       paragraphs: [
-        'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, y n8n GmbH en la Unión Europea. Al conectar tus cuentas autorizas esa transferencia, que es necesaria para publicar en esas plataformas y que se rige por sus propias políticas de privacidad.',
+        'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, igual que Resend, y n8n GmbH en la Unión Europea. Al conectar tus cuentas autorizas esa transferencia, que es necesaria para publicar en esas plataformas y que se rige por sus propias políticas de privacidad.',
       ],
     },
     {
       id: 'retention',
       heading: '9. Conservación',
       items: [
+        'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando pides cerrarla.',
         'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
         'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
         'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',
@@ -104,14 +108,14 @@ export const privacy: LegalDocument = {
       id: 'security',
       heading: '10. Seguridad',
       paragraphs: [
-        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas solo están disponibles mediante enlaces firmados que caducan, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
+        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
       ],
     },
     {
       id: 'data-deletion',
       heading: '11. Cómo eliminar tus datos',
       paragraphs: [
-        `Escribe a ${legalEmail} con el asunto «Eliminación de datos» e indica la cuenta conectada. Eliminaremos el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
+        `Escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
         'También puedes quitar el acceso de la aplicación directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
       ],
     },
