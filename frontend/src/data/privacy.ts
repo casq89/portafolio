@@ -53,7 +53,7 @@ export const privacy: LegalDocument = {
       heading: '5. Permisos que solicitamos a cada plataforma',
       items: [
         'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
-        'Google (YouTube Data API v3): los permisos necesarios para subir videos al canal conectado y leer sus estadísticas.',
+        'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
         'TikTok: user.info.basic, video.publish y video.list, para identificar la cuenta, publicar videos y leer sus estadísticas.',
       ],
       paragraphs: [
@@ -108,7 +108,7 @@ export const privacy: LegalDocument = {
       id: 'security',
       heading: '10. Seguridad',
       paragraphs: [
-        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
+        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, los tokens de acceso a tu canal de YouTube se guardan cifrados, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
       ],
     },
     {
@@ -116,7 +116,7 @@ export const privacy: LegalDocument = {
       heading: '11. Cómo eliminar tus datos',
       paragraphs: [
         `Escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
-        'También puedes quitar el acceso de la aplicación directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
+        'Puedes desconectar tu canal de YouTube cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google. También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
       ],
     },
     {
