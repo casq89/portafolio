@@ -15,7 +15,7 @@ const parts: { id: TutorialStep['part']; title: string; description: string }[] 
 function Queues() {
   return (
     <section className="py-10 md:pb-24">
-      <BackLink to="/#demos" path="~/demos" />
+      <BackLink to="/portfolio#demos" path="~/demos" />
 
       <div className="mt-8">
         <SectionHeader
@@ -77,7 +77,7 @@ function Queues() {
         </Window>
 
         <Link
-          to="/#demos"
+          to="/portfolio#demos"
           className="group mt-4 inline-flex items-center gap-3 self-center rounded-[10px] bg-accent px-6 py-3 font-semibold text-on-accent shadow-light-sm transition hover:-translate-y-0.5 hover:shadow-light"
         >
           Now try it live

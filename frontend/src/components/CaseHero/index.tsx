@@ -12,7 +12,7 @@ interface CaseHeroProps {
 function CaseHero({ study, visual }: CaseHeroProps) {
   return (
     <section className="py-10">
-      <BackLink to="/#projects" path="~/projects" />
+      <BackLink to="/portfolio#projects" path="~/projects" />
 
       <div className="mt-8 flex flex-wrap items-center gap-14">
         <div className="min-w-0 flex-[1_1_420px]">

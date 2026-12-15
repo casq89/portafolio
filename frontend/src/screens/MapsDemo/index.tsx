@@ -35,7 +35,7 @@ function MapsDemo() {
 
   return (
     <section className="py-10 md:pb-24">
-      <BackLink to="/#demos" path="~/demos" />
+      <BackLink to="/portfolio#demos" path="~/demos" />
 
       <div className="mt-8">
         <SectionHeader

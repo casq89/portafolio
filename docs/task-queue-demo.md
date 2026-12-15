@@ -2,7 +2,7 @@
 
 The first live demo on the home page (`/#demos`, card "Task queue"). Visitors send fake tasks to the backend, Redis holds them in a BullMQ queue, a worker processes them two at a time, and every state change is pushed to every open browser over Socket.IO. The board is shared: you see other visitors' tasks too.
 
-The `/queues` screen ("How I built it" button on the card) is a step-by-step tutorial of this same code for visitors. This file is the reference for developers.
+The `/portfolio/queues` screen ("How I built it" button on the card) is a step-by-step tutorial of this same code for visitors. This file is the reference for developers.
 
 ## Overview
 
@@ -33,11 +33,11 @@ The `/queues` screen ("How I built it" button on the card) is a step-by-step tut
 | `backend/src/server.ts` | Creates Express, the Socket.IO server (typed with `TaskEvents`) and the shared ioredis connection, and mounts `createTasksDemo(io, connection)` on `/api/tasks`. |
 | `backend/src/tasks.ts` | Everything in the demo: queue, worker, `POST /api/tasks`, Socket.IO events, snapshot, `queue:info`, limits. Exports the `TaskView`, `QueueInfo` and `TaskEvents` types. |
 | `frontend/src/lib/socket.ts` | Single lazily created Socket.IO client (`getSocket()`), shared by all demos, plus a hand-kept copy of the backend event types. |
-| `frontend/src/screens/Home/components/Demos/components/TaskQueueDemo/index.tsx` | The card: buttons, the 4 columns, the status in the title bar, the response time message and the link to `/queues`. |
+| `frontend/src/screens/Home/components/Demos/components/TaskQueueDemo/index.tsx` | The card: buttons, the 4 columns, the status in the title bar, the response time message and the link to `/portfolio/queues`. |
 | `.../TaskQueueDemo/useTaskQueue.ts` | Hook: listens to the socket, keeps the board in a `Map` by id, sends tasks and remembers which ids are the visitor's own. |
 | `.../TaskQueueDemo/components/TaskCard/index.tsx` | One card: id, owner (`you` / `visitor`), progress bar, retry badge, duration. |
-| `frontend/src/screens/Queues/` | The `/queues` tutorial screen (`SequenceDiagram`, `TaskLifecycle`, `StepCard`). |
-| `frontend/src/data/queues.ts` | Content of `/queues`: texts, diagram data and code excerpts. |
+| `frontend/src/screens/Queues/` | The `/portfolio/queues` tutorial screen (`SequenceDiagram`, `TaskLifecycle`, `StepCard`). |
+| `frontend/src/data/queues.ts` | Content of `/portfolio/queues`: texts, diagram data and code excerpts. |
 | `frontend/src/index.css` | `animate-pop-in`, the animation cards play when they appear in a column. |
 
 ## Backend
@@ -142,9 +142,9 @@ Returns `{ tasks, mine, connected, info, sending, error, lastSend, send }`.
 - Columns: `waiting` and `active` sorted by id, `completed` and `failed` newest first. At most 4 cards per column, plus `+N more` for pending ones. 2 × 2 grid on mobile, 4 columns from `sm`.
 - Below the columns: the server's response time for the last send, or the error returned by the API.
 - On desktop the card keeps `md:pb-[130px]` because the "Real time" card (demo 02) overlaps its bottom.
-- The "How I built it" button links to `/queues` with `<Link>`.
+- The "How I built it" button links to `/portfolio/queues` with `<Link>`.
 
-### `/queues` screen
+### `/portfolio/queues` screen
 
 Static content from `frontend/src/data/queues.ts`, rendered by `screens/Queues`:
 

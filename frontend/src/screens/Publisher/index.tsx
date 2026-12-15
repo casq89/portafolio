@@ -1,5 +1,4 @@
 import { Link } from 'react-router';
-import BackLink from '../../components/BackLink';
 import SectionHeader from '../../components/SectionHeader';
 import Window from '../../components/Window';
 import { publisher } from '../../data/publisher';
@@ -7,11 +6,7 @@ import { publisher } from '../../data/publisher';
 function Publisher() {
   return (
     <section lang="es" className="py-10 md:pb-24">
-      <BackLink to="/" path="~/publisher" />
-
-      <div className="mt-8">
-        <SectionHeader path="~/publisher" title={publisher.name} description={publisher.description} />
-      </div>
+      <SectionHeader path="~/publisher" title={publisher.name} description={publisher.description} />
 
       <div className="mt-10 grid gap-6 font-mono text-sm leading-relaxed text-muted md:grid-cols-2">
         <Window title="qué es" className="md:col-span-2">

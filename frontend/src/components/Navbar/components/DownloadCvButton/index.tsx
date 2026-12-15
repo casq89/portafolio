@@ -27,7 +27,7 @@ function DownloadCvButton() {
         toPngDataUrl(profilePhoto),
       ]);
       const accent = getComputedStyle(document.documentElement).getPropertyValue('--color-accent').trim();
-      const blob = await pdf(<CvDocument accent={accent} photo={photo} siteUrl={window.location.origin} />).toBlob();
+      const blob = await pdf(<CvDocument accent={accent} photo={photo} siteUrl={`${window.location.origin}/portfolio`} />).toBlob();
 
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');

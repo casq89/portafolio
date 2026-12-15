@@ -3,8 +3,9 @@ import { useLocation } from 'react-router';
 import Footer from '../Footer';
 import Navbar from '../Navbar';
 
-// Screens of the separate Publisher app: they get a minimal navbar, without the portfolio menu.
-const publisherRoutes = ['/publisher', '/terms', '/privacy'];
+// The portfolio lives under /portfolio. Every other screen belongs to the separate Publisher app
+// and gets a minimal navbar, without the portfolio menu.
+const isPortfolioPath = (pathname: string) => /^\/portfolio(\/|$)/.test(pathname);
 
 interface LayoutProps {
   children: ReactNode;
@@ -12,6 +13,12 @@ interface LayoutProps {
 
 function Layout({ children }: LayoutProps) {
   const { pathname, hash } = useLocation();
+  const isPortfolio = isPortfolioPath(pathname);
+
+  // index.html ships with the Publisher title, the one for `/`.
+  useEffect(() => {
+    document.title = isPortfolio ? 'Portfolio · Full stack developer' : 'Publisher';
+  }, [isPortfolio]);
 
   // On every navigation, jump to the #section in the URL, or to the top of the new screen.
   useEffect(() => {
@@ -25,7 +32,7 @@ function Layout({ children }: LayoutProps) {
   return (
     <div className="flex min-h-screen flex-col">
       <div className="mx-auto w-full max-w-6xl px-6 pt-6">
-        <Navbar minimal={publisherRoutes.includes(pathname)} />
+        <Navbar minimal={!isPortfolio} />
       </div>
       <main className="mx-auto w-full max-w-6xl flex-1 px-6">{children}</main>
       <Footer />

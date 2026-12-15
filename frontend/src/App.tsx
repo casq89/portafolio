@@ -11,21 +11,28 @@ import Publisher from './screens/Publisher';
 import Queues from './screens/Queues';
 import Terms from './screens/Terms';
 
+// Addresses the portfolio screens had before moving under /portfolio: old shared links keep working.
+const movedRoutes = ['/konecta', '/invitation-homes', '/british-airways', '/hobbies', '/queues', '/maps-demo'];
+
 function App() {
   return (
     <Layout>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/konecta" element={<Konecta />} />
-        <Route path="/invitation-homes" element={<InvitationHomes />} />
-        <Route path="/british-airways" element={<BritishAirways />} />
-        <Route path="/hobbies" element={<Hobbies />} />
-        <Route path="/queues" element={<Queues />} />
-        <Route path="/maps-demo" element={<MapsDemo />} />
-        <Route path="/publisher" element={<Publisher />} />
+        <Route path="/" element={<Publisher />} />
+        <Route path="/portfolio" element={<Home />} />
+        <Route path="/portfolio/konecta" element={<Konecta />} />
+        <Route path="/portfolio/invitation-homes" element={<InvitationHomes />} />
+        <Route path="/portfolio/british-airways" element={<BritishAirways />} />
+        <Route path="/portfolio/hobbies" element={<Hobbies />} />
+        <Route path="/portfolio/queues" element={<Queues />} />
+        <Route path="/portfolio/maps-demo" element={<MapsDemo />} />
         <Route path="/terms" element={<Terms />} />
         <Route path="/privacy" element={<Privacy />} />
-        <Route path="*"element={<Navigate to="/" replace />} />
+        {movedRoutes.map((route) => (
+          <Route key={route} path={route} element={<Navigate to={`/portfolio${route}`} replace />} />
+        ))}
+        <Route path="/portfolio/*" element={<Navigate to="/portfolio" replace />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </Layout>
   );

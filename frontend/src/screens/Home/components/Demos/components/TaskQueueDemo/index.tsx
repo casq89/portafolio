@@ -33,7 +33,7 @@ function TaskQueueDemo() {
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h3 className="font-display text-3xl font-bold">Task queue</h3>
           <Link
-            to="/queues"
+            to="/portfolio/queues"
             className="group inline-flex items-center gap-2.5 rounded-[10px] border-[1.5px] border-accent bg-canvas px-4 py-2 font-mono text-sm font-semibold text-accent shadow-layer-sm transition hover:-translate-y-0.5 hover:bg-accent hover:text-on-accent hover:shadow-light-sm"
           >
             <span aria-hidden>{'</>'}</span>

@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 
 interface BackLinkProps {
-  /** Internal route to go back to, e.g. "/" or "/#projects". */
+  /** Internal route to go back to, e.g. "/portfolio" or "/portfolio#projects". */
   to: string;
   /** Shell-style path shown after "cd", e.g. "~/projects". */
   path: string;

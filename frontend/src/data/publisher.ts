@@ -1,4 +1,4 @@
-// Home page of the Publisher app (/publisher): what it does and links to its legal documents.
+// Home page of the Publisher app (/): what it does and links to its legal documents.
 // The copy is in Spanish on purpose: it is the language of the app.
 import { legalApp, legalEmail, legalOwner } from './legal';
 

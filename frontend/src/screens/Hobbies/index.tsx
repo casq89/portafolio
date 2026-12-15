@@ -8,7 +8,7 @@ import HobbyCarousel from './components/HobbyCarousel';
 function Hobbies() {
   return (
     <section className="py-10 md:pb-24">
-      <BackLink to="/" path="~/hobbies" />
+      <BackLink to="/portfolio" path="~/hobbies" />
 
       <div className="mt-8">
         <SectionHeader path="~/hobbies" title="Off the clock" description="What I do when I'm away from the keyboard." />

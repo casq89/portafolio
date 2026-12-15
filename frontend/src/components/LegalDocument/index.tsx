@@ -32,7 +32,7 @@ function DocumentLink({ link }: { link: LegalLink }) {
 function LegalDocument({ document }: LegalDocumentProps) {
   return (
     <section className="py-10 md:pb-24">
-      <BackLink to="/publisher" path="~/publisher" />
+      <BackLink to="/" path="~/publisher" />
 
       <div className="mt-8">
         <SectionHeader path={document.path} title={document.title} description={document.description} />

@@ -33,10 +33,10 @@ interface SocialLink {
 }
 
 export const navLinks: NavLink[] = [
-  { label: 'projects', href: '/#projects' },
-  { label: 'demos', href: '/#demos' },
-  { label: 'contact', href: '/#contact' },
-  { label: 'hobbies', href: '/hobbies' },
+  { label: 'projects', href: '/portfolio#projects' },
+  { label: 'demos', href: '/portfolio#demos' },
+  { label: 'contact', href: '/portfolio#contact' },
+  { label: 'hobbies', href: '/portfolio/hobbies' },
 ];
 
 export const projects: Project[] = [
@@ -45,7 +45,7 @@ export const projects: Project[] = [
     description:
       'Full stack developer on the CRM behind a contact-center operation: backend, frontend and DB2, managing projects end to end and later leading the development team.',
     category: 'full stack',
-    route: '/konecta',
+    route: '/portfolio/konecta',
     cv: {
       title: 'Full stack developer / Team lead',
       points: [
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     description:
       'Full stack developer at 10Pearls on a home rental app for iOS and Android: React Native on the front, Node.js on AWS Lambda behind it and infrastructure in Terraform.',
     category: 'mobile',
-    route: '/invitation-homes',
+    route: '/portfolio/invitation-homes',
     cv: {
       title: 'Full stack web developer',
       points: [
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     description:
       'Frontend developer turned Tech Lead at Globant on the airline’s React Native app, used by millions worldwide, in a project of more than 500 people.',
     category: 'mobile',
-    route: '/british-airways',
+    route: '/portfolio/british-airways',
     cv: {
       title: 'Frontend developer / Tech Lead',
       points: [

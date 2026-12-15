@@ -5,7 +5,7 @@ import AccentPicker from './components/AccentPicker';
 import DownloadCvButton from './components/DownloadCvButton';
 
 interface NavbarProps {
-  /** Only the logo (linking to /publisher) and the accent picker: no menu nor CV button. */
+  /** Only the logo (linking to Publisher at /) and the accent picker: no menu nor CV button. */
   minimal?: boolean;
 }
 
@@ -16,7 +16,7 @@ function Navbar({ minimal = false }: NavbarProps) {
       className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-2xl border-[1.5px] border-edge bg-surface py-2.5 pr-3 pl-5 shadow-layer-md"
     >
       <Link
-        to={minimal ? '/publisher' : '/'}
+        to={minimal ? '/' : '/portfolio'}
         aria-label={minimal ? 'casq, back to Publisher' : 'casq, back to home'}
         className="py-2"
       >
