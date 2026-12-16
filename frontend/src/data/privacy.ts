@@ -98,7 +98,7 @@ export const privacy: LegalDocument = {
       id: 'retention',
       heading: '9. Conservación',
       items: [
-        'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando pides cerrarla.',
+        'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
         'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
         'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
         'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',
@@ -115,7 +115,8 @@ export const privacy: LegalDocument = {
       id: 'data-deletion',
       heading: '11. Cómo eliminar tus datos',
       paragraphs: [
-        `Escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
+        `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido, tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google y Meta. Lo que ya se publicó sigue en cada plataforma.`,
+        `Si no puedes entrar, escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
         'Puedes desconectar tus cuentas de Facebook, Instagram y YouTube cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google o en Meta (Facebook e Instagram comparten el acceso, que se revoca al desconectar las dos). También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
       ],
     },
