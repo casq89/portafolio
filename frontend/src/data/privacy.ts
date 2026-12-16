@@ -108,16 +108,16 @@ export const privacy: LegalDocument = {
       id: 'security',
       heading: '10. Seguridad',
       paragraphs: [
-        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, los tokens de acceso a tus cuentas de Facebook, Instagram y YouTube se guardan cifrados, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
+        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
       ],
     },
     {
       id: 'data-deletion',
       heading: '11. Cómo eliminar tus datos',
       paragraphs: [
-        `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido, tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google y Meta. Lo que ya se publicó sigue en cada plataforma.`,
+        `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido, tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google, Meta y TikTok. Lo que ya se publicó sigue en cada plataforma.`,
         `Si no puedes entrar, escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
-        'Puedes desconectar tus cuentas de Facebook, Instagram y YouTube cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google o en Meta (Facebook e Instagram comparten el acceso, que se revoca al desconectar las dos). También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
+        'Puedes desconectar tus cuentas de Facebook, Instagram, YouTube y TikTok cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google, TikTok o Meta (Facebook e Instagram comparten el acceso, que se revoca al desconectar las dos). También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
       ],
     },
     {
