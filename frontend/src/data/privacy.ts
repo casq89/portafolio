@@ -54,7 +54,7 @@ export const privacy: LegalDocument = {
       items: [
         'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
         'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
-        'TikTok: user.info.basic, video.publish y video.list, para identificar la cuenta, publicar videos y leer sus estadísticas.',
+        'TikTok: user.info.basic y video.publish, para identificar la cuenta y publicar los videos que programas.',
       ],
       paragraphs: [
         'Solo se solicitan los permisos imprescindibles para estas funciones, y cada plataforma te muestra la lista antes de que la autorices.',
