@@ -66,6 +66,7 @@ export const privacy: LegalDocument = {
       paragraphs: [
         `${legalApp} usa los Servicios de API de YouTube. Al conectar tu canal aceptas los Términos de Servicio de YouTube, y la Política de privacidad de Google se aplica a los datos que Google trata.`,
         `El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de ${legalApp} se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.`,
+        'Los datos obtenidos de Google (el nombre de tu canal y las estadísticas de los videos publicados con la aplicación) solo se usan para mostrártelos dentro de la aplicación. No se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y no se comparten con terceros, salvo con los proveedores de infraestructura indicados en la sección 7, que solo los tratan para prestar ese servicio.',
       ],
       links: [
         { label: 'Términos de Servicio de YouTube', href: 'https://www.youtube.com/t/terms' },
@@ -108,7 +109,14 @@ export const privacy: LegalDocument = {
       id: 'security',
       heading: '10. Seguridad',
       paragraphs: [
-        'La aplicación se aloja en servidores controlados por su responsable. El acceso está protegido con contraseña, las conexiones viajan cifradas con HTTPS, los archivos que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación, los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las credenciales de las plataformas nunca se publican ni se comparten. Ningún sistema es infalible, pero aplicamos medidas razonables para proteger los datos.',
+        'La aplicación se aloja en servidores controlados por su responsable. Ningún sistema es infalible, pero aplicamos estas medidas razonables para proteger los datos:',
+      ],
+      items: [
+        'Cifrado en tránsito: todas las conexiones viajan cifradas con HTTPS (TLS).',
+        'Cifrado de credenciales: los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las contraseñas de los usuarios se guardan cifradas de forma irreversible.',
+        'Control de acceso: cada usuario entra con su correo y su contraseña y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
+        'Archivos: los que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación.',
+        'Secretos: las credenciales de las plataformas se guardan como secretos cifrados y nunca se publican ni se comparten.',
       ],
     },
     {
