@@ -24,9 +24,9 @@ export interface LegalDocument {
   sections: LegalSection[];
 }
 
-export const legalApp = 'Publisher';
+export const legalApp = 'Casq89 Publisher';
 export const legalOwner = 'Camilo Sánchez';
 export const legalEmail = 'contacto@casq89.com';
 export const legalAddress = 'Carrera 27 F, Envigado, Antioquia, Colombia';
 export const legalPhone = '(604) 422 2567';
-export const legalUpdatedAt = '17 de diciembre de 2026';
+export const legalUpdatedAt = '18 de diciembre de 2026';

@@ -1,11 +1,13 @@
 import { Link } from 'react-router';
+import { legalApp } from '../../data/legal';
 import { navLinks } from '../../data/portfolio';
 import Logo from '../Logo';
 import AccentPicker from './components/AccentPicker';
 import DownloadCvButton from './components/DownloadCvButton';
+import PublisherLogo from './components/PublisherLogo';
 
 interface NavbarProps {
-  /** Only the logo (linking to Publisher at /) and the accent picker: no menu nor CV button. */
+  /** Only the Casq89 Publisher logo (linking to Publisher at /) and the accent picker: no menu nor CV button. */
   minimal?: boolean;
 }
 
@@ -17,10 +19,14 @@ function Navbar({ minimal = false }: NavbarProps) {
     >
       <Link
         to={minimal ? '/' : '/portfolio'}
-        aria-label={minimal ? 'casq, back to Publisher' : 'casq, back to home'}
+        aria-label={minimal ? `${legalApp}, home` : 'casq, back to home'}
         className="py-2"
       >
-        <Logo className="h-7 w-auto text-fg" />
+        {minimal ? (
+          <PublisherLogo className="h-8 w-auto max-w-full text-fg" />
+        ) : (
+          <Logo className="h-7 w-auto text-fg" />
+        )}
       </Link>
 
       {!minimal && (

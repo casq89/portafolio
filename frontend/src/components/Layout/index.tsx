@@ -1,5 +1,6 @@
 import { useEffect, type ReactNode } from 'react';
 import { useLocation } from 'react-router';
+import { legalApp } from '../../data/legal';
 import Footer from '../Footer';
 import Navbar from '../Navbar';
 
@@ -17,7 +18,7 @@ function Layout({ children }: LayoutProps) {
 
   // index.html ships with the Publisher title, the one for `/`.
   useEffect(() => {
-    document.title = isPortfolio ? 'Portfolio · Full stack developer' : 'Publisher';
+    document.title = isPortfolio ? 'Portfolio · Full stack developer' : legalApp;
   }, [isPortfolio]);
 
   // On every navigation, jump to the #section in the URL, or to the top of the new screen.

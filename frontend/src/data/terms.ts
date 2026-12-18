@@ -2,7 +2,7 @@ import { legalAddress, legalApp, legalEmail, legalOwner, legalPhone, legalUpdate
 
 export const terms: LegalDocument = {
   path: '~/terms',
-  title: 'Términos de servicio',
+  title: `Términos de servicio de ${legalApp}`,
   description: `Las condiciones para usar ${legalApp}, la herramienta para programar publicaciones en redes sociales.`,
   updatedAt: legalUpdatedAt,
   sections: [

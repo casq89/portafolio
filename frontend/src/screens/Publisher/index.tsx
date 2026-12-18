@@ -6,7 +6,7 @@ import { publisher } from '../../data/publisher';
 function Publisher() {
   return (
     <section lang="es" className="py-10 md:pb-24">
-      <SectionHeader path="~/publisher" title={publisher.name} description={publisher.description} />
+      <SectionHeader path="~/casq89-publisher" title={publisher.name} description={publisher.description} />
 
       <div className="mt-10 grid gap-6 font-mono text-sm leading-relaxed text-muted md:grid-cols-2">
         <Window title="qué es" className="md:col-span-2">

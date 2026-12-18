@@ -2,7 +2,7 @@ import { legalAddress, legalApp, legalEmail, legalOwner, legalPhone, legalUpdate
 
 export const privacy: LegalDocument = {
   path: '~/privacy',
-  title: 'Política de privacidad',
+  title: `Política de privacidad de ${legalApp}`,
   description: `Cómo ${legalApp} trata los datos de las cuentas y el contenido que se conectan a la aplicación.`,
   updatedAt: legalUpdatedAt,
   sections: [
