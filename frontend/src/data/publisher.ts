@@ -32,7 +32,7 @@ export const publisher = {
     { name: 'YouTube', accepts: 'Video con título, etiquetas y privacidad.' },
     { name: 'TikTok', accepts: 'Video con la privacidad e interacciones que elijas.' },
   ] satisfies PublisherNetwork[],
-  dataNote: `${legalApp} solo usa tus datos para publicar lo que programas y mostrarte sus métricas. No los vende ni los comparte con terceros para publicidad. Puedes desconectar tus cuentas y pedir que se borren tus datos en cualquier momento escribiendo a ${legalEmail}.`,
+  dataNote: `${legalApp} solo usa tus datos para crear y publicar lo que pides y mostrarte sus métricas. No los vende ni los comparte con terceros para publicidad. Puedes desconectar tus cuentas y pedir que se borren tus datos en cualquier momento escribiendo a ${legalEmail}.`,
   disclaimer: `Instagram, Facebook, YouTube y TikTok son marcas de sus respectivos dueños. ${legalApp} no está afiliado a esas empresas, ni patrocinado o respaldado por ellas.`,
   links: [
     { label: 'Política de privacidad', to: '/privacy' },

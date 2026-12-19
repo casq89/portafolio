@@ -15,7 +15,7 @@ export const terms: LegalDocument = {
     {
       heading: '2. Descripción del servicio',
       paragraphs: [
-        `${legalApp} permite subir contenido propio, programarlo y publicarlo automáticamente en Instagram, Facebook, YouTube y TikTok a través de sus API oficiales, y consultar las métricas de esas publicaciones.`,
+        `${legalApp} permite subir contenido propio, programarlo y publicarlo automáticamente en Instagram, Facebook, YouTube y TikTok a través de sus API oficiales, y consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos a partir de un tema con ayuda de inteligencia artificial.`,
       ],
     },
     {
@@ -44,7 +44,29 @@ export const terms: LegalDocument = {
       ],
     },
     {
-      heading: '6. Uso aceptable',
+      heading: '6. Fábrica y contenido creado con inteligencia artificial',
+      paragraphs: [
+        'La Fábrica usa modelos de inteligencia artificial de terceros (Anthropic, ElevenLabs y fal.ai) para crear guiones, voces e imágenes, y una biblioteca de dibujos y música propia. Al usarla aceptas también esto:',
+      ],
+      items: [
+        'La inteligencia artificial se equivoca. Los guiones incluyen fuentes para ayudarte, pero debes revisar los datos, las imágenes y el video antes de publicarlos. Lo que publicas es responsabilidad tuya.',
+        'Puedes publicar los videos que creas, también con fines comerciales. Otros usuarios pueden obtener resultados parecidos, y no garantizamos que un resultado sea único ni que se pueda registrar como obra.',
+        'Los dibujos, la música y las voces solo se pueden usar dentro de tus videos: no puedes extraerlos para venderlos o distribuirlos por separado, ni quitarles marcas o datos que indiquen su origen.',
+        'Solo puedes subir imágenes que sean tuyas o que tengas permiso para usar, también de las personas que aparecen en ellas.',
+        'No puedes crear contenido sexual, violento o de odio, ni hacer pasar a una persona real por algo que no dijo o no hizo, ni usar los resultados para engañar o para entrenar modelos de inteligencia artificial.',
+        'Debes indicar que el contenido está hecho con inteligencia artificial cuando la ley o la red donde lo publicas lo exija.',
+        'También debes cumplir las normas de uso de estos proveedores. La Fábrica puede tener límites, como un número de imágenes al mes, y puede cambiar o dejar de ofrecerse si cambian sus servicios.',
+        'Los videos terminados se eliminan de la Fábrica a los 30 días. Descárgalos o guárdalos en Publicaciones si quieres conservarlos.',
+      ],
+      links: [
+        { label: 'Política de uso de Anthropic', href: 'https://www.anthropic.com/legal/aup' },
+        { label: 'Usos prohibidos de ElevenLabs', href: 'https://elevenlabs.io/use-policy' },
+        { label: 'Uso aceptable de fal.ai', href: 'https://fal.ai/legal/acceptable-use-policy' },
+        { label: 'Términos de Recraft (dibujos)', href: 'https://www.recraft.ai/legal/terms' },
+      ],
+    },
+    {
+      heading: '7. Uso aceptable',
       paragraphs: ['No puedes usar la aplicación para:'],
       items: [
         'Publicar contenido ilegal, engañoso, que infrinja derechos de terceros o que incite al odio o a la violencia.',
@@ -53,43 +75,43 @@ export const terms: LegalDocument = {
       ],
     },
     {
-      heading: '7. Disponibilidad',
+      heading: '8. Disponibilidad',
       paragraphs: [
         'El servicio se ofrece «tal cual» y según disponibilidad. Depende de las API de terceros, de sus cuotas y de sus cambios, por lo que una publicación puede retrasarse, fallar o tener que reintentarse. No garantizamos que el servicio funcione sin interrupciones ni errores.',
       ],
     },
     {
-      heading: '8. Limitación de responsabilidad',
+      heading: '9. Limitación de responsabilidad',
       paragraphs: [
         'En la medida en que lo permita la ley, el responsable no responde por daños indirectos, pérdida de datos, de audiencia o de ingresos derivados del uso de la aplicación, de publicaciones fallidas o retrasadas, ni de decisiones que tomen las plataformas sobre tus cuentas o tu contenido. Nada en estos términos limita los derechos que la ley colombiana te reconoce y que no pueden renunciarse.',
       ],
     },
     {
-      heading: '9. Propiedad intelectual y marcas',
+      heading: '10. Propiedad intelectual y marcas',
       paragraphs: [
         `El código y el diseño de ${legalApp} pertenecen a su responsable. Instagram, Facebook, YouTube y TikTok son marcas de sus respectivos dueños. ${legalApp} no está afiliado a esas empresas, ni patrocinado o respaldado por ellas.`,
       ],
     },
     {
-      heading: '10. Suspensión y terminación',
+      heading: '11. Suspensión y terminación',
       paragraphs: [
         'Puedes dejar de usar la aplicación y desconectar tus cuentas en cualquier momento. Podemos suspender o cerrar el acceso si se incumplen estos términos o si una plataforma lo exige. Al terminar, tus datos se eliminan según la Política de privacidad.',
       ],
     },
     {
-      heading: '11. Cambios',
+      heading: '12. Cambios',
       paragraphs: [
         'Podemos actualizar estos términos. La versión vigente siempre estará en esta página con su fecha de actualización, y seguir usando la aplicación después de un cambio implica aceptarlo.',
       ],
     },
     {
-      heading: '12. Ley aplicable',
+      heading: '13. Ley aplicable',
       paragraphs: [
         'Estos términos se rigen por las leyes de la República de Colombia. Cualquier controversia se someterá a los jueces competentes de Envigado, Antioquia (Colombia).',
       ],
     },
     {
-      heading: '13. Contacto',
+      heading: '14. Contacto',
       paragraphs: [`${legalOwner}, ${legalAddress}.`],
       links: [
         { label: legalEmail, href: `mailto:${legalEmail}` },
