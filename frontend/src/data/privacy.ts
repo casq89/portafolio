@@ -17,7 +17,7 @@ export const privacy: LegalDocument = {
     {
       heading: `2. Qué es ${legalApp}`,
       paragraphs: [
-        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos a partir de un tema con ayuda de inteligencia artificial. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
+        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
       ],
     },
     {
@@ -26,7 +26,7 @@ export const privacy: LegalDocument = {
       items: [
         'Datos de tu cuenta: nombre, correo electrónico, fecha de registro y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
         'Contenido que subes para publicar: imágenes, videos, textos, títulos, etiquetas, hashtags, fecha y hora de publicación y opciones de visibilidad.',
-        'Si usas la Fábrica: los temas que escribes, los guiones, voces y videos que se crean, las imágenes que subes para tus videos y las descripciones de las imágenes que pides crear. A las imágenes que subes a la Fábrica les quitamos los datos ocultos, como el lugar o la cámara, antes de guardarlas.',
+        'Si usas la Fábrica: los temas que escribes, los temas que te sugerimos, los guiones, textos, voces, imágenes y videos que se crean, las imágenes que subes para usarlas en ellos y las descripciones de las imágenes que pides crear. A las imágenes que subes a la Fábrica les quitamos los datos ocultos, como el lugar o la cámara, antes de guardarlas.',
         'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
         'Información básica del perfil que la plataforma entrega al conectar la cuenta, como el nombre visible, la foto de perfil o el identificador de usuario.',
         'Métricas de las publicaciones hechas con la aplicación: reacciones, comentarios, compartidos, visualizaciones y estadísticas de los videos.',
@@ -41,7 +41,7 @@ export const privacy: LegalDocument = {
       items: [
         'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación o el cambio de contraseña.',
         'Publicar el contenido en las redes y en la fecha que elegiste.',
-        'Crear en la Fábrica los guiones, las voces, las imágenes y los videos que pides.',
+        'Sugerirte temas y crear en la Fábrica los guiones, los textos, las voces, las imágenes, los carruseles y los videos que pides.',
         'Mostrar el estado de cada publicación y reintentar las que fallen.',
         'Mostrar las métricas de las publicaciones dentro de la aplicación.',
         'Mantener la seguridad y el funcionamiento técnico del servicio.',
@@ -85,7 +85,7 @@ export const privacy: LegalDocument = {
       heading: '7. Con quién compartimos los datos',
       paragraphs: [
         'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre y tu correo), que tratan los datos solo para prestar ese servicio.',
-        'La Fábrica usa proveedores de inteligencia artificial, que solo reciben lo necesario para cada paso y solo cuando lo pides: Anthropic (Claude) recibe el tema que escribes, para redactar y revisar el guion; ElevenLabs recibe el texto del guion, para crear la voz; y fal.ai, con modelos de otras empresas, recibe la descripción de la imagen que quieres crear. No les enviamos tu nombre, tu correo, las imágenes que subes, tus métricas ni ningún dato obtenido de Meta, Google o TikTok. Por eso, no escribas datos personales en los temas ni en las descripciones.',
+        'La Fábrica usa proveedores de inteligencia artificial, que solo reciben lo necesario para cada paso y solo cuando lo pides: Anthropic (Claude) recibe el tema que escribes, para redactar y revisar el guion o los textos, y tus temas anteriores cuando pides que te sugiera otros; ElevenLabs recibe el texto del guion, para crear la voz de los videos; y fal.ai, con modelos de otras empresas, recibe la descripción de la imagen que quieres crear. No les enviamos tu nombre, tu correo, las imágenes que subes, tus métricas ni ningún dato obtenido de Meta, Google o TikTok. Por eso, no escribas datos personales en los temas ni en las descripciones.',
         'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
         'El responsable administra las cuentas de usuario (nombre, correo, estado y fecha de registro). La aplicación no le muestra el contenido ni las métricas de otros usuarios.',
         'No compartimos datos con ningún otro tercero, salvo cuando lo exija una autoridad competente conforme a la ley.',
@@ -109,7 +109,7 @@ export const privacy: LegalDocument = {
       items: [
         'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
         'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
-        'Fábrica: cada video terminado se conserva 30 días y después se elimina. Los temas, guiones y voces se conservan hasta que eliminas el reel, y tus imágenes, hasta que las eliminas. Todo se elimina con tu cuenta. Un video que guardas en Publicaciones sigue el plazo de las publicaciones. De las imágenes creadas con inteligencia artificial guardamos también la fecha, el modelo y el costo de cada una, para controlar el cupo mensual, mientras tengas la cuenta.',
+        'Fábrica: cada video terminado se conserva 30 días y después se elimina. Los temas, guiones y voces se conservan hasta que eliminas el reel; las imágenes con texto y los carruseles, hasta que los eliminas, igual que las imágenes que subes. Los temas que te sugerimos se conservan mientras tengas la cuenta. Todo se elimina con tu cuenta. Lo que guardas en Publicaciones sigue el plazo de las publicaciones. De las imágenes creadas con inteligencia artificial guardamos también la fecha, el modelo y el costo de cada una, para controlar el cupo mensual, mientras tengas la cuenta.',
         'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
         'Copias de seguridad: cada día guardamos en Cloudflare una copia privada de la base de datos y de la herramienta de automatización. No incluye tus archivos de imagen, voz y video. Cada copia se elimina a los 30 días, así que los datos que borres pueden seguir en ellas hasta ese plazo. Solo se usan para recuperar el servicio si hay un fallo.',
         'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',

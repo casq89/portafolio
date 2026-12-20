@@ -17,7 +17,7 @@ export const publisher = {
   description:
     'Programa tu contenido una vez y publícalo automáticamente en Instagram, Facebook, YouTube y TikTok.',
   intro: [
-    `${legalApp} es una herramienta para creadores de contenido desarrollada por ${legalOwner}. Subes la imagen o el video que creaste, escribes el texto, eliges las redes y la fecha, y la aplicación lo publica a la hora indicada a través de las API oficiales de cada plataforma.`,
+    `${legalApp} es una herramienta para creadores de contenido desarrollada por ${legalOwner}. Subes las imágenes o el video que creaste, escribes el texto, eliges las redes y la fecha, y la aplicación lo publica a la hora indicada a través de las API oficiales de cada plataforma.`,
     'También reúne las métricas de cada publicación (reacciones, comentarios, compartidos y visualizaciones) para ver en un solo lugar cómo le va al contenido.',
   ],
   steps: [
@@ -27,8 +27,8 @@ export const publisher = {
     'Revisa las métricas de lo publicado y reintenta lo que haya fallado.',
   ],
   networks: [
-    { name: 'Instagram', accepts: 'Imagen o video (Reel) en una cuenta profesional.' },
-    { name: 'Facebook', accepts: 'Imagen, video o solo texto en tu página.' },
+    { name: 'Instagram', accepts: 'Imagen, carrusel o video (Reel) en una cuenta profesional.' },
+    { name: 'Facebook', accepts: 'Una o varias imágenes, video o solo texto en tu página.' },
     { name: 'YouTube', accepts: 'Video con título, etiquetas y privacidad.' },
     { name: 'TikTok', accepts: 'Video con la privacidad e interacciones que elijas.' },
   ] satisfies PublisherNetwork[],
