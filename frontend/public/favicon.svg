@@ -1,11 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- "casq" monogram: the same typewriter letters as components/Logo, stacked 2x2 on a window tile -->
-  <rect x="9" y="9" width="52" height="52" rx="12" fill="#ff8a3d"/>
-  <rect x="2.75" y="2.75" width="52.5" height="52.5" rx="12" fill="#141418" stroke="#2e2e36" stroke-width="1.5"/>
-  <g stroke="#ededf0" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
-    <path transform="translate(11 8.5) scale(0.7)" d="M19 6V2H1V22H19V18"/>
-    <path transform="translate(31.5 8.5) scale(0.7)" d="M2 2H17V22H21M17 12H2V22H17"/>
-    <path transform="translate(11 27.5) scale(0.7)" d="M19 5V2H1V12H19V22H1V19"/>
-    <path transform="translate(31.5 27.5) scale(0.7)" d="M17 2H1V22H17M17 2V32M13 32H21"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Symbol of Navbar/components/PublisherLogo: the terminal prompt ">_" with a play button as its ">" -->
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="12.5" fill="#0c0c0e" stroke="#34343c" stroke-width="1.5"/>
+  <path d="M12 12V48L41 30Z" fill="#ff8a3d"/>
+  <path d="M37 47H55V55H37Z" fill="#ededf0"/>
 </svg>

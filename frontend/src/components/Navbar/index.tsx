@@ -19,13 +19,13 @@ function Navbar({ minimal = false }: NavbarProps) {
     >
       <Link
         to={minimal ? '/' : '/portfolio'}
-        aria-label={minimal ? `${legalApp}, home` : 'casq, back to home'}
+        aria-label={minimal ? `${legalApp}, home` : 'casq89, back to home'}
         className="py-2"
       >
         {minimal ? (
           <PublisherLogo className="h-8 w-auto max-w-full text-fg" />
         ) : (
-          <Logo className="h-7 w-auto text-fg" />
+          <Logo className="h-8 w-auto text-fg" />
         )}
       </Link>
 

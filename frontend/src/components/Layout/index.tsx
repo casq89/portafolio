@@ -16,9 +16,12 @@ function Layout({ children }: LayoutProps) {
   const { pathname, hash } = useLocation();
   const isPortfolio = isPortfolioPath(pathname);
 
-  // index.html ships with the Publisher title, the one for `/`.
+  // index.html ships with the Publisher title and favicon, the ones for `/`.
   useEffect(() => {
     document.title = isPortfolio ? 'Portfolio · Full stack developer' : legalApp;
+    document
+      .querySelector('link[rel="icon"]')
+      ?.setAttribute('href', isPortfolio ? '/favicon-portfolio.svg' : '/favicon.svg');
   }, [isPortfolio]);
 
   // On every navigation, jump to the #section in the URL, or to the top of the new screen.
