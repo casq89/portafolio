@@ -1,6 +1,7 @@
 import Window from '../../../../components/Window';
+import { t, type TextKey } from '../../../../i18n';
 
-const messages = [
+const messages: { from: 'agent' | 'customer'; text: TextKey }[] = [
   { from: 'agent', text: 'Hi! This is the support team. How can we help you today?' },
   { from: 'customer', text: 'I need to update the address on my account.' },
   { from: 'agent', text: 'Sure. I just sent you a secure link to confirm it 👇' },
@@ -11,7 +12,7 @@ const messages = [
 function WhatsAppMockup() {
   return (
     <div aria-hidden="true" className="relative">
-      <Window title="whatsapp · campaign" meta="chat #2041" highlighted>
+      <Window title={t('whatsapp · campaign')} meta="chat #2041" highlighted>
         <div className="flex flex-col gap-2.5 bg-canvas/40 px-5 py-5 text-[0.88rem]">
           {messages.map((message, index) => (
             <p
@@ -22,14 +23,14 @@ function WhatsAppMockup() {
                   : 'self-start rounded-bl-sm border-edge bg-raised'
               }`}
             >
-              {message.text}
+              {t(message.text)}
             </p>
           ))}
-          <p className="self-start font-mono text-xs text-subtle">customer is typing…</p>
+          <p className="self-start font-mono text-xs text-subtle">{t('customer is typing…')}</p>
         </div>
       </Window>
       <span className="absolute -top-3.5 -left-3 -rotate-3 rounded-lg border-[1.5px] border-canvas bg-fg px-2.5 py-0.5 font-mono text-[0.72rem] font-bold text-canvas">
-        linked to CRM record
+        {t('linked to CRM record')}
       </span>
     </div>
   );

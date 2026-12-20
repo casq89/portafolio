@@ -1,5 +1,6 @@
 import { useRef, useState, type KeyboardEvent } from 'react';
 import type { HobbyImage } from '../../../../data/hobbies';
+import { t } from '../../../../i18n';
 
 interface HobbyCarouselProps {
   label: string;
@@ -36,7 +37,7 @@ function HobbyCarousel({ label, images }: HobbyCarouselProps) {
   };
 
   return (
-    <div role="region" aria-roledescription="carousel" aria-label={label} onKeyDown={handleKeyDown}>
+    <div role="region" aria-roledescription={t('carousel')} aria-label={label} onKeyDown={handleKeyDown}>
       <div className="relative">
         <div
           ref={trackRef}
@@ -59,7 +60,7 @@ function HobbyCarousel({ label, images }: HobbyCarouselProps) {
       </div>
 
       <p className="sr-only" aria-live="polite">
-        Image {active + 1} of {images.length}: {images[active]?.alt}
+        {t('Image {{position}} of {{total}}: {{description}}', { position: active + 1, total: images.length, description: images[active]?.alt ?? '' })}
       </p>
 
       <div className="flex justify-center gap-2 py-3">
@@ -68,7 +69,7 @@ function HobbyCarousel({ label, images }: HobbyCarouselProps) {
             key={image.src}
             type="button"
             onClick={() => goTo(index)}
-            aria-label={`Show image ${index + 1} of ${images.length}`}
+            aria-label={t('Show image {{position}} of {{total}}', { position: index + 1, total: images.length })}
             aria-current={index === active}
             className={`h-2 rounded-full transition-all ${
               index === active ? 'w-5 bg-accent' : 'w-2 bg-edge-strong hover:bg-subtle'
@@ -93,7 +94,7 @@ function ArrowButton({ direction, onClick }: ArrowButtonProps) {
     <button
       type="button"
       onClick={onClick}
-      aria-label={direction === 'previous' ? 'Previous image' : 'Next image'}
+      aria-label={direction === 'previous' ? t('Previous image') : t('Next image')}
       className={`absolute top-1/2 ${side} flex size-10 -translate-y-1/2 items-center justify-center rounded-full border-[1.5px] border-edge-strong bg-surface/85 font-mono text-lg text-fg backdrop-blur transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
     >
       <span aria-hidden="true">{direction === 'previous' ? '‹' : '›'}</span>

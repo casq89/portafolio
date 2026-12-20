@@ -1,122 +1,201 @@
+import type { Localized } from '../i18n';
 import { legalAddress, legalApp, legalEmail, legalOwner, legalPhone, legalUpdatedAt, type LegalDocument } from './legal';
 
-export const terms: LegalDocument = {
+export const terms: Localized<LegalDocument> = {
   path: '~/terms',
-  title: `Términos de servicio de ${legalApp}`,
-  description: `Las condiciones para usar ${legalApp}, la herramienta para programar publicaciones en redes sociales.`,
+  title: { en: `${legalApp} Terms of Service`, es: `Términos de servicio de ${legalApp}` },
+  description: {
+    en: `The conditions for using ${legalApp}, the tool to schedule posts on social networks.`,
+    es: `Las condiciones para usar ${legalApp}, la herramienta para programar publicaciones en redes sociales.`,
+  },
   updatedAt: legalUpdatedAt,
   sections: [
     {
-      heading: '1. Aceptación',
+      heading: { en: '1. Acceptance', es: '1. Aceptación' },
       paragraphs: [
-        `Estos términos regulan el uso de ${legalApp}, una aplicación operada por ${legalOwner}, con domicilio en ${legalAddress}. Al usar la aplicación o conectar una cuenta a ella aceptas estos términos y la Política de privacidad. Si no estás de acuerdo, no la uses.`,
+        {
+          en: `These terms govern the use of ${legalApp}, an application operated by ${legalOwner}, domiciled at ${legalAddress}. By using the application or connecting an account to it you accept these terms and the Privacy Policy. If you do not agree, do not use it.`,
+          es: `Estos términos regulan el uso de ${legalApp}, una aplicación operada por ${legalOwner}, con domicilio en ${legalAddress}. Al usar la aplicación o conectar una cuenta a ella aceptas estos términos y la Política de privacidad. Si no estás de acuerdo, no la uses.`,
+        },
       ],
     },
     {
-      heading: '2. Descripción del servicio',
+      heading: { en: '2. Description of the service', es: '2. Descripción del servicio' },
       paragraphs: [
-        `${legalApp} permite subir contenido propio, programarlo y publicarlo automáticamente en Instagram, Facebook, YouTube y TikTok a través de sus API oficiales, y consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial.`,
+        {
+          en: `${legalApp} lets you upload your own content, schedule it and publish it automatically on Instagram, Facebook, YouTube and TikTok through their official APIs, and check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence.`,
+          es: `${legalApp} permite subir contenido propio, programarlo y publicarlo automáticamente en Instagram, Facebook, YouTube y TikTok a través de sus API oficiales, y consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial.`,
+        },
       ],
     },
     {
-      heading: '3. Acceso',
+      heading: { en: '3. Access', es: '3. Acceso' },
       paragraphs: [
-        'El acceso es por invitación de su responsable, con una cuenta personal de correo y contraseña que no puedes compartir. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
+        {
+          en: 'Access is by invitation from the person responsible for the application, with a personal email and password account that you may not share. You must be over 18 years old and keep your credentials secret. You are responsible for what is done with your access.',
+          es: 'El acceso es por invitación de su responsable, con una cuenta personal de correo y contraseña que no puedes compartir. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
+        },
       ],
     },
     {
-      heading: '4. Cuentas de terceros',
+      heading: { en: '4. Third-party accounts', es: '4. Cuentas de terceros' },
       paragraphs: [
-        'Para publicar debes conectar tus cuentas de Meta, Google y TikTok y autorizar los permisos que cada plataforma te muestra. Solo puedes conectar cuentas que te pertenezcan o que estés autorizado a administrar. Al usarlas a través de la aplicación debes cumplir también los términos y las normas de cada plataforma.',
+        {
+          en: 'To publish, you must connect your Meta, Google and TikTok accounts and authorize the permissions each platform shows you. You may only connect accounts that belong to you or that you are authorized to manage. When using them through the application you must also comply with the terms and rules of each platform.',
+          es: 'Para publicar debes conectar tus cuentas de Meta, Google y TikTok y autorizar los permisos que cada plataforma te muestra. Solo puedes conectar cuentas que te pertenezcan o que estés autorizado a administrar. Al usarlas a través de la aplicación debes cumplir también los términos y las normas de cada plataforma.',
+        },
       ],
       links: [
-        { label: 'Condiciones de Meta', href: 'https://www.facebook.com/terms' },
-        { label: 'Condiciones de uso de Instagram', href: 'https://help.instagram.com/581066165581870' },
-        { label: 'Términos de Servicio de YouTube', href: 'https://www.youtube.com/t/terms' },
-        { label: 'Términos de servicio de TikTok', href: 'https://www.tiktok.com/legal/terms-of-service' },
+        { label: { en: 'Meta Terms', es: 'Condiciones de Meta' }, href: 'https://www.facebook.com/terms' },
+        { label: { en: 'Instagram Terms of Use', es: 'Condiciones de uso de Instagram' }, href: 'https://help.instagram.com/581066165581870' },
+        { label: { en: 'YouTube Terms of Service', es: 'Términos de Servicio de YouTube' }, href: 'https://www.youtube.com/t/terms' },
+        { label: { en: 'TikTok Terms of Service', es: 'Términos de servicio de TikTok' }, href: 'https://www.tiktok.com/legal/terms-of-service' },
       ],
     },
     {
-      heading: '5. Tu contenido',
+      heading: { en: '5. Your content', es: '5. Tu contenido' },
       paragraphs: [
-        'Conservas todos los derechos sobre el contenido que subes. Solo nos das el permiso limitado que hace falta para almacenarlo, procesarlo y publicarlo según tus instrucciones, y ese permiso termina cuando lo eliminas.',
-        'Eres el único responsable de tu contenido: debes tener los derechos sobre imágenes, música y videos, y cumplir la ley y las normas de cada plataforma, incluida la obligación de declarar el contenido comercial o patrocinado cuando corresponda.',
+        {
+          en: 'You keep all the rights to the content you upload. You only give us the limited permission needed to store, process and publish it according to your instructions, and that permission ends when you delete it.',
+          es: 'Conservas todos los derechos sobre el contenido que subes. Solo nos das el permiso limitado que hace falta para almacenarlo, procesarlo y publicarlo según tus instrucciones, y ese permiso termina cuando lo eliminas.',
+        },
+        {
+          en: 'You are solely responsible for your content: you must hold the rights to images, music and videos, and comply with the law and the rules of each platform, including the obligation to disclose commercial or sponsored content where applicable.',
+          es: 'Eres el único responsable de tu contenido: debes tener los derechos sobre imágenes, música y videos, y cumplir la ley y las normas de cada plataforma, incluida la obligación de declarar el contenido comercial o patrocinado cuando corresponda.',
+        },
       ],
     },
     {
-      heading: '6. Fábrica y contenido creado con inteligencia artificial',
+      heading: {
+        en: '6. Factory and content created with artificial intelligence',
+        es: '6. Fábrica y contenido creado con inteligencia artificial',
+      },
       paragraphs: [
-        'La Fábrica usa modelos de inteligencia artificial de terceros (Anthropic, ElevenLabs y fal.ai) para sugerir temas y crear guiones, textos, voces e imágenes, y una biblioteca de dibujos y música propia. Al usarla aceptas también esto:',
+        {
+          en: 'The Factory uses third-party artificial intelligence models (Anthropic, ElevenLabs and fal.ai) to suggest topics and create scripts, texts, voices and images, and its own library of drawings and music. By using it you also accept the following:',
+          es: 'La Fábrica usa modelos de inteligencia artificial de terceros (Anthropic, ElevenLabs y fal.ai) para sugerir temas y crear guiones, textos, voces e imágenes, y una biblioteca de dibujos y música propia. Al usarla aceptas también esto:',
+        },
       ],
       items: [
-        'La inteligencia artificial se equivoca. Los guiones y los textos pueden incluir fuentes para ayudarte, pero debes revisar los datos, las imágenes y los videos antes de publicarlos. Lo que publicas es responsabilidad tuya.',
-        'Puedes publicar los videos, las imágenes y los carruseles que creas, también con fines comerciales. Otros usuarios pueden obtener resultados parecidos, y no garantizamos que un resultado sea único ni que se pueda registrar como obra.',
-        'Los dibujos, la música y las voces solo se pueden usar dentro de los videos, las imágenes y los carruseles que creas: no puedes extraerlos para venderlos o distribuirlos por separado, ni quitarles marcas o datos que indiquen su origen.',
-        'Solo puedes subir imágenes que sean tuyas o que tengas permiso para usar, también de las personas que aparecen en ellas.',
-        'No puedes crear contenido sexual, violento o de odio, ni hacer pasar a una persona real por algo que no dijo o no hizo, ni usar los resultados para engañar o para entrenar modelos de inteligencia artificial.',
-        'Debes indicar que el contenido está hecho con inteligencia artificial cuando la ley o la red donde lo publicas lo exija.',
-        'También debes cumplir las normas de uso de estos proveedores. La Fábrica puede tener límites, como un número de imágenes al mes, y puede cambiar o dejar de ofrecerse si cambian sus servicios.',
-        'Los videos terminados se eliminan de la Fábrica a los 30 días. Descárgalos o guárdalos en Publicaciones si quieres conservarlos. Las imágenes y los carruseles se conservan hasta que los eliminas.',
+        {
+          en: 'Artificial intelligence makes mistakes. Scripts and texts may include sources to help you, but you must review the facts, images and videos before publishing them. What you publish is your responsibility.',
+          es: 'La inteligencia artificial se equivoca. Los guiones y los textos pueden incluir fuentes para ayudarte, pero debes revisar los datos, las imágenes y los videos antes de publicarlos. Lo que publicas es responsabilidad tuya.',
+        },
+        {
+          en: 'You may publish the videos, images and carousels you create, including for commercial purposes. Other users may obtain similar results, and we do not guarantee that a result is unique or that it can be registered as a work.',
+          es: 'Puedes publicar los videos, las imágenes y los carruseles que creas, también con fines comerciales. Otros usuarios pueden obtener resultados parecidos, y no garantizamos que un resultado sea único ni que se pueda registrar como obra.',
+        },
+        {
+          en: 'The drawings, music and voices may only be used within the videos, images and carousels you create: you may not extract them to sell or distribute them separately, nor remove marks or data that indicate their origin.',
+          es: 'Los dibujos, la música y las voces solo se pueden usar dentro de los videos, las imágenes y los carruseles que creas: no puedes extraerlos para venderlos o distribuirlos por separado, ni quitarles marcas o datos que indiquen su origen.',
+        },
+        {
+          en: 'You may only upload images that are yours or that you have permission to use, including from the people who appear in them.',
+          es: 'Solo puedes subir imágenes que sean tuyas o que tengas permiso para usar, también de las personas que aparecen en ellas.',
+        },
+        {
+          en: 'You may not create sexual, violent or hateful content, nor portray a real person as saying or doing something they did not say or do, nor use the results to deceive or to train artificial intelligence models.',
+          es: 'No puedes crear contenido sexual, violento o de odio, ni hacer pasar a una persona real por algo que no dijo o no hizo, ni usar los resultados para engañar o para entrenar modelos de inteligencia artificial.',
+        },
+        {
+          en: 'You must state that the content was made with artificial intelligence when the law or the network where you publish it requires it.',
+          es: 'Debes indicar que el contenido está hecho con inteligencia artificial cuando la ley o la red donde lo publicas lo exija.',
+        },
+        {
+          en: 'You must also comply with the usage rules of these providers. The Factory may have limits, such as a number of images per month, and may change or stop being offered if their services change.',
+          es: 'También debes cumplir las normas de uso de estos proveedores. La Fábrica puede tener límites, como un número de imágenes al mes, y puede cambiar o dejar de ofrecerse si cambian sus servicios.',
+        },
+        {
+          en: 'Finished videos are deleted from the Factory after 30 days. Download them or save them in Posts if you want to keep them. Images and carousels are kept until you delete them.',
+          es: 'Los videos terminados se eliminan de la Fábrica a los 30 días. Descárgalos o guárdalos en Publicaciones si quieres conservarlos. Las imágenes y los carruseles se conservan hasta que los eliminas.',
+        },
       ],
       links: [
-        { label: 'Política de uso de Anthropic', href: 'https://www.anthropic.com/legal/aup' },
-        { label: 'Usos prohibidos de ElevenLabs', href: 'https://elevenlabs.io/use-policy' },
-        { label: 'Uso aceptable de fal.ai', href: 'https://fal.ai/legal/acceptable-use-policy' },
-        { label: 'Términos de Recraft (dibujos)', href: 'https://www.recraft.ai/legal/terms' },
+        { label: { en: 'Anthropic Usage Policy', es: 'Política de uso de Anthropic' }, href: 'https://www.anthropic.com/legal/aup' },
+        { label: { en: 'ElevenLabs Prohibited Use Policy', es: 'Usos prohibidos de ElevenLabs' }, href: 'https://elevenlabs.io/use-policy' },
+        { label: { en: 'fal.ai Acceptable Use Policy', es: 'Uso aceptable de fal.ai' }, href: 'https://fal.ai/legal/acceptable-use-policy' },
+        { label: { en: 'Recraft Terms (drawings)', es: 'Términos de Recraft (dibujos)' }, href: 'https://www.recraft.ai/legal/terms' },
       ],
     },
     {
-      heading: '7. Uso aceptable',
-      paragraphs: ['No puedes usar la aplicación para:'],
+      heading: { en: '7. Acceptable use', es: '7. Uso aceptable' },
+      paragraphs: [{ en: 'You may not use the application to:', es: 'No puedes usar la aplicación para:' }],
       items: [
-        'Publicar contenido ilegal, engañoso, que infrinja derechos de terceros o que incite al odio o a la violencia.',
-        'Enviar spam o publicar de forma masiva o automatizada en contra de las normas de las plataformas.',
-        'Intentar eludir los límites de las API, acceder a cuentas ajenas o dañar el funcionamiento del servicio.',
+        {
+          en: 'Publish content that is illegal, misleading, infringes the rights of third parties or incites hatred or violence.',
+          es: 'Publicar contenido ilegal, engañoso, que infrinja derechos de terceros o que incite al odio o a la violencia.',
+        },
+        {
+          en: 'Send spam or publish in a mass or automated way against the rules of the platforms.',
+          es: 'Enviar spam o publicar de forma masiva o automatizada en contra de las normas de las plataformas.',
+        },
+        {
+          en: 'Try to circumvent the limits of the APIs, access other people’s accounts or damage the operation of the service.',
+          es: 'Intentar eludir los límites de las API, acceder a cuentas ajenas o dañar el funcionamiento del servicio.',
+        },
       ],
     },
     {
-      heading: '8. Disponibilidad',
+      heading: { en: '8. Availability', es: '8. Disponibilidad' },
       paragraphs: [
-        'El servicio se ofrece «tal cual» y según disponibilidad. Depende de las API de terceros, de sus cuotas y de sus cambios, por lo que una publicación puede retrasarse, fallar o tener que reintentarse. No garantizamos que el servicio funcione sin interrupciones ni errores.',
+        {
+          en: 'The service is offered “as is” and subject to availability. It depends on third-party APIs, their quotas and their changes, so a post may be delayed, fail or have to be retried. We do not guarantee that the service will work without interruptions or errors.',
+          es: 'El servicio se ofrece «tal cual» y según disponibilidad. Depende de las API de terceros, de sus cuotas y de sus cambios, por lo que una publicación puede retrasarse, fallar o tener que reintentarse. No garantizamos que el servicio funcione sin interrupciones ni errores.',
+        },
       ],
     },
     {
-      heading: '9. Limitación de responsabilidad',
+      heading: { en: '9. Limitation of liability', es: '9. Limitación de responsabilidad' },
       paragraphs: [
-        'En la medida en que lo permita la ley, el responsable no responde por daños indirectos, pérdida de datos, de audiencia o de ingresos derivados del uso de la aplicación, de publicaciones fallidas o retrasadas, ni de decisiones que tomen las plataformas sobre tus cuentas o tu contenido. Nada en estos términos limita los derechos que la ley colombiana te reconoce y que no pueden renunciarse.',
+        {
+          en: 'To the extent permitted by law, the person responsible for the application is not liable for indirect damages, or for loss of data, audience or income arising from the use of the application, from failed or delayed posts, or from decisions the platforms make about your accounts or your content. Nothing in these terms limits the rights that Colombian law grants you and that cannot be waived.',
+          es: 'En la medida en que lo permita la ley, el responsable no responde por daños indirectos, pérdida de datos, de audiencia o de ingresos derivados del uso de la aplicación, de publicaciones fallidas o retrasadas, ni de decisiones que tomen las plataformas sobre tus cuentas o tu contenido. Nada en estos términos limita los derechos que la ley colombiana te reconoce y que no pueden renunciarse.',
+        },
       ],
     },
     {
-      heading: '10. Propiedad intelectual y marcas',
+      heading: { en: '10. Intellectual property and trademarks', es: '10. Propiedad intelectual y marcas' },
       paragraphs: [
-        `El código y el diseño de ${legalApp} pertenecen a su responsable. Instagram, Facebook, YouTube y TikTok son marcas de sus respectivos dueños. ${legalApp} no está afiliado a esas empresas, ni patrocinado o respaldado por ellas.`,
+        {
+          en: `The code and design of ${legalApp} belong to the person responsible for it. Instagram, Facebook, YouTube and TikTok are trademarks of their respective owners. ${legalApp} is not affiliated with, sponsored by or endorsed by those companies.`,
+          es: `El código y el diseño de ${legalApp} pertenecen a su responsable. Instagram, Facebook, YouTube y TikTok son marcas de sus respectivos dueños. ${legalApp} no está afiliado a esas empresas, ni patrocinado o respaldado por ellas.`,
+        },
       ],
     },
     {
-      heading: '11. Suspensión y terminación',
+      heading: { en: '11. Suspension and termination', es: '11. Suspensión y terminación' },
       paragraphs: [
-        'Puedes dejar de usar la aplicación y desconectar tus cuentas en cualquier momento. Podemos suspender o cerrar el acceso si se incumplen estos términos o si una plataforma lo exige. Al terminar, tus datos se eliminan según la Política de privacidad.',
+        {
+          en: 'You may stop using the application and disconnect your accounts at any time. We may suspend or close access if these terms are breached or if a platform requires it. On termination, your data is deleted in accordance with the Privacy Policy.',
+          es: 'Puedes dejar de usar la aplicación y desconectar tus cuentas en cualquier momento. Podemos suspender o cerrar el acceso si se incumplen estos términos o si una plataforma lo exige. Al terminar, tus datos se eliminan según la Política de privacidad.',
+        },
       ],
     },
     {
-      heading: '12. Cambios',
+      heading: { en: '12. Changes', es: '12. Cambios' },
       paragraphs: [
-        'Podemos actualizar estos términos. La versión vigente siempre estará en esta página con su fecha de actualización, y seguir usando la aplicación después de un cambio implica aceptarlo.',
+        {
+          en: 'We may update these terms. The current version will always be on this page with its update date, and continuing to use the application after a change implies accepting it.',
+          es: 'Podemos actualizar estos términos. La versión vigente siempre estará en esta página con su fecha de actualización, y seguir usando la aplicación después de un cambio implica aceptarlo.',
+        },
       ],
     },
     {
-      heading: '13. Ley aplicable',
+      heading: { en: '13. Governing law', es: '13. Ley aplicable' },
       paragraphs: [
-        'Estos términos se rigen por las leyes de la República de Colombia. Cualquier controversia se someterá a los jueces competentes de Envigado, Antioquia (Colombia).',
+        {
+          en: 'These terms are governed by the laws of the Republic of Colombia. Any dispute will be submitted to the competent courts of Envigado, Antioquia (Colombia).',
+          es: 'Estos términos se rigen por las leyes de la República de Colombia. Cualquier controversia se someterá a los jueces competentes de Envigado, Antioquia (Colombia).',
+        },
       ],
     },
     {
-      heading: '14. Contacto',
+      heading: { en: '14. Contact', es: '14. Contacto' },
       paragraphs: [`${legalOwner}, ${legalAddress}.`],
       links: [
         { label: legalEmail, href: `mailto:${legalEmail}` },
         { label: legalPhone, href: 'tel:+576044222567' },
-        { label: 'Política de privacidad', href: '/privacy' },
+        { label: { en: 'Privacy policy', es: 'Política de privacidad' }, href: '/privacy' },
       ],
     },
   ],

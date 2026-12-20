@@ -1,3 +1,4 @@
+import { t, type TextKey } from '../../../../../../i18n';
 import type { MetricsSample } from '../../../../../../lib/socket';
 
 // The resources drawn by the server metrics chart: one lane each, stacked, sharing the time axis.
@@ -6,7 +7,7 @@ export type SeriesKey = 'cpu' | 'tcp' | 'netIn' | 'netOut' | 'lag';
 
 export interface Lane {
   id: 'cpu' | 'net' | 'tcp' | 'lag';
-  label: string;
+  label: TextKey;
   /** CSS variable with the lane color, defined in `@theme` (index.css) */
   colorVar: string;
   /** Lines in the lane; a dashed one is drawn dimmer */
@@ -58,9 +59,9 @@ export const lanes: Lane[] = [
 export function laneValue(lane: Lane, sample: MetricsSample | null): string {
   if (!sample) return '—';
   if (lane.id === 'net') {
-    if (sample.netIn === null || sample.netOut === null) return 'n/a';
+    if (sample.netIn === null || sample.netOut === null) return t('n/a');
     return `↓${formatBytes(sample.netIn)} ↑${formatBytes(sample.netOut)}`;
   }
   const value = sample[lane.series[0].key];
-  return value === null ? 'n/a' : lane.format(value);
+  return value === null ? t('n/a') : lane.format(value);
 }

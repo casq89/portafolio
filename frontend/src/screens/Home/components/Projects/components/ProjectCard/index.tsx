@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import type { Project } from '../../../../../../data/portfolio';
+import { t } from '../../../../../../i18n';
 
 interface ProjectCardProps {
   project: Project;
@@ -47,15 +48,15 @@ function ProjectCard({ project, index }: ProjectCardProps) {
         <p className="-mt-2 font-mono text-xs">
           {project.period && <span className="text-accent">{project.period}</span>}
           {project.period && project.via && <span className="text-subtle"> · </span>}
-          {project.via && <span className="text-subtle">via {project.via}</span>}
+          {project.via && <span className="text-subtle">{t('via {{company}}', { company: project.via })}</span>}
         </p>
       )}
       <p className="font-mono text-[0.9rem] text-muted">{project.description}</p>
       <div className="flex gap-[18px] font-mono text-sm">
-        {project.route && <span className="text-accent">read case study →</span>}
+        {project.route && <span className="text-accent">{t('read case study')} →</span>}
         {project.codeUrl && (
           <a href={project.codeUrl} className="relative z-10 hover:text-accent">
-            code ↗
+            {t('code')} ↗
           </a>
         )}
         {project.demoUrl && (

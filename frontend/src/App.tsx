@@ -1,5 +1,8 @@
-import { Navigate, Route, Routes } from 'react-router';
+import { useLayoutEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Navigate, Route, Routes, useLocation } from 'react-router';
 import Layout from './components/Layout';
+import { changeLanguage, languageFor } from './i18n';
 import BritishAirways from './screens/BritishAirways';
 import Hobbies from './screens/Hobbies';
 import Home from './screens/Home';
@@ -15,6 +18,13 @@ import Terms from './screens/Terms';
 const movedRoutes = ['/konecta', '/invitation-homes', '/british-airways', '/hobbies', '/queues', '/maps-demo'];
 
 function App() {
+  const { pathname } = useLocation();
+
+  // Everything is below and nothing is memoized: changing the language renders all of it again.
+  useTranslation();
+  // Without a choice of the visitor, the portfolio and Publisher have different languages. Before painting, so none flashes.
+  useLayoutEffect(() => changeLanguage(languageFor(pathname)), [pathname]);
+
   return (
     <Layout>
       <Routes>

@@ -1,12 +1,13 @@
 import { useState, type FormEvent } from 'react';
 import { email } from '../../../../data/portfolio';
+import { t, type TextKey } from '../../../../i18n';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
 
-const statusMessages: Record<Exclude<Status, 'idle'>, string> = {
+const statusMessages: Record<Exclude<Status, 'idle'>, TextKey> = {
   sending: 'Sending...',
   sent: "Thanks! Your message is on its way. I'll get back to you soon.",
-  error: `Something went wrong. Please try again or write to ${email}.`,
+  error: 'Something went wrong. Please try again or write to {{email}}.',
 };
 
 const fieldClass =
@@ -38,8 +39,8 @@ function Contact() {
     <section id="contact" className="flex scroll-mt-8 flex-wrap items-start gap-10 pt-16 pb-28">
       <div className="min-w-0 flex-[1_1_320px] pt-3">
         <p className="mb-2 font-mono text-sm text-accent">~/contact</p>
-        <h2 className="font-display text-4xl leading-none font-bold tracking-tight sm:text-6xl">Let's build something</h2>
-        <p className="mt-5 max-w-[400px] font-mono text-muted">Got a project or an opening? Write to me and I'll get back to you soon.</p>
+        <h2 className="font-display text-4xl leading-none font-bold tracking-tight sm:text-6xl">{t("Let's build something")}</h2>
+        <p className="mt-5 max-w-[400px] font-mono text-muted">{t("Got a project or an opening? Write to me and I'll get back to you soon.")}</p>
         <a
           href={`mailto:${email}`}
           className="mt-8 inline-block -rotate-3 rounded-xl border-[1.5px] border-canvas bg-accent px-[18px] py-3.5 font-mono text-sm font-bold text-on-accent shadow-light"
@@ -53,15 +54,15 @@ function Contact() {
         className="flex min-w-0 flex-[1_1_420px] flex-col gap-3.5 rounded-2xl border-[1.5px] border-fg bg-surface p-6 shadow-layer-lg"
       >
         <label className={labelClass}>
-          name
+          {t('name')}
           <input type="text" name="name" required maxLength={100} className={fieldClass} />
         </label>
         <label className={labelClass}>
-          email
+          {t('email')}
           <input type="email" name="email" required maxLength={200} className={fieldClass} />
         </label>
         <label className={labelClass}>
-          message
+          {t('message')}
           <textarea name="message" rows={4} required maxLength={5000} className={`${fieldClass} resize-y`} />
         </label>
         {/* Honeypot: hidden from people, bots tend to fill it in. */}
@@ -71,11 +72,11 @@ function Contact() {
           disabled={status === 'sending'}
           className="cursor-pointer self-start rounded-[10px] border-[1.5px] border-canvas bg-accent px-[22px] py-3 font-semibold text-on-accent shadow-light-sm transition-transform hover:-translate-y-0.5 disabled:cursor-wait disabled:opacity-60 disabled:hover:translate-y-0"
         >
-          Send message
+          {t('Send message')}
         </button>
         {status !== 'idle' && (
           <p role="status" className={`font-mono text-sm ${status === 'error' ? 'text-red-400' : 'text-muted'}`}>
-            {statusMessages[status]}
+            {t(statusMessages[status], { email })}
           </p>
         )}
       </form>

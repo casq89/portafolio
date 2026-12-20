@@ -1,3 +1,4 @@
+import { t } from '../../../../../../../../i18n';
 import type { TaskView } from '../../../../../../../../lib/socket';
 
 interface TaskCardProps {
@@ -7,7 +8,7 @@ interface TaskCardProps {
 
 function TaskCard({ task, mine }: TaskCardProps) {
   const border = mine ? 'border-accent' : 'border-edge';
-  const owner = <span className={mine ? 'text-accent' : 'text-subtle'}>{mine ? 'you' : 'visitor'}</span>;
+  const owner = <span className={mine ? 'text-accent' : 'text-subtle'}>{mine ? t('you') : t('visitor')}</span>;
 
   return (
     <li
@@ -22,7 +23,7 @@ function TaskCard({ task, mine }: TaskCardProps) {
 
       {task.status === 'waiting' && task.retrying && (
         <div className="mt-1 text-subtle">
-          ↻ retry {task.attempt}/{task.maxAttempts}
+          ↻ {t('retry {{attempt}}/{{max}}', { attempt: task.attempt, max: task.maxAttempts })}
         </div>
       )}
 
@@ -37,9 +38,7 @@ function TaskCard({ task, mine }: TaskCardProps) {
           <div className="mt-1 flex justify-between text-subtle">
             <span>{Math.round(task.progress)}%</span>
             {task.attempt > 1 && (
-              <span>
-                try {task.attempt}/{task.maxAttempts}
-              </span>
+              <span>{t('try {{attempt}}/{{max}}', { attempt: task.attempt, max: task.maxAttempts })}</span>
             )}
           </div>
         </>
@@ -48,11 +47,11 @@ function TaskCard({ task, mine }: TaskCardProps) {
       {task.status === 'completed' && (
         <div className="mt-1 text-subtle">
           <span className="text-accent">✓</span> {((task.durationMs ?? 0) / 1000).toFixed(1)}s
-          {task.attempt > 1 && ` · ${task.attempt} tries`}
+          {task.attempt > 1 && ` · ${t('{{count}} tries', { count: task.attempt })}`}
         </div>
       )}
 
-      {task.status === 'failed' && <div className="mt-1 text-subtle">✕ gave up after {task.attempt}</div>}
+      {task.status === 'failed' && <div className="mt-1 text-subtle">✕ {t('gave up after {{count}}', { count: task.attempt })}</div>}
     </li>
   );
 }

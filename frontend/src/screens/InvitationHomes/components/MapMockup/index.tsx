@@ -1,5 +1,6 @@
 import Window from '../../../../components/Window';
 import { invitationHomesScreens } from '../../../../data/invitationHomes';
+import { t } from '../../../../i18n';
 
 const pins = [
   { price: '$1,780', top: '22%', left: '14%' },
@@ -14,7 +15,7 @@ const pins = [
 function MapMockup() {
   return (
     <div aria-hidden="true">
-      <Window title="search · map" meta="6 homes in view" highlighted>
+      <Window title={t('search · map')} meta={t('6 homes in view')} highlighted>
         <div className="relative h-[380px] overflow-hidden bg-raised">
           {/* Streets and parks */}
           <svg className="absolute inset-0 size-full" viewBox="0 0 400 380" preserveAspectRatio="none">
@@ -37,7 +38,7 @@ function MapMockup() {
             <div className="flex-1 rounded-full border-[1.5px] border-edge-strong bg-surface px-4 py-2 font-mono text-xs text-subtle">
               ⌕ Charlotte, NC
             </div>
-            <div className="rounded-full border-[1.5px] border-fg bg-surface px-3 py-2 font-mono text-xs">filters</div>
+            <div className="rounded-full border-[1.5px] border-fg bg-surface px-3 py-2 font-mono text-xs">{t('filters')}</div>
           </div>
 
           {/* Price pins */}
@@ -63,9 +64,9 @@ function MapMockup() {
               className="h-16 w-20 shrink-0 rounded-lg object-cover object-[50%_40%]"
             />
             <div className="min-w-0 text-sm">
-              <p className="font-display font-bold">$1,945 / mo</p>
-              <p className="font-mono text-xs text-subtle">3 bds · 2 ba · 1,162 sqft</p>
-              <p className="mt-1 font-mono text-xs text-accent">available Jan 13</p>
+              <p className="font-display font-bold">{t('$1,945 / mo')}</p>
+              <p className="font-mono text-xs text-subtle">{t('3 bds · 2 ba · 1,162 sqft')}</p>
+              <p className="mt-1 font-mono text-xs text-accent">{t('available Jan 13')}</p>
             </div>
             <span className="ml-auto self-start text-accent">♥</span>
           </div>

@@ -1,5 +1,6 @@
 import Window from '../../../../components/Window';
 import type { TutorialStep } from '../../../../data/queues';
+import { t } from '../../../../i18n';
 
 interface StepCardProps {
   step: TutorialStep;
@@ -21,7 +22,7 @@ function renderInline(text: string) {
 
 function StepCard({ step, number }: StepCardProps) {
   return (
-    <Window title={step.file} meta={`step ${String(number).padStart(2, '0')}`}>
+    <Window title={step.file} meta={t('step {{number}}', { number: String(number).padStart(2, '0') })}>
       <div className="flex flex-col gap-4 p-5 md:p-6">
         <h3 className="flex items-baseline gap-3 font-display text-2xl font-bold">
           <span className="font-mono text-base text-accent">{String(number).padStart(2, '0')}</span>

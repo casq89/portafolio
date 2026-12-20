@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import profilePhoto from '../../../../assets/profile/profile.webp';
 import { profile } from '../../../../data/portfolio';
+import { t } from '../../../../i18n';
 
 /** react-pdf only reads PNG/JPEG, so the WebP photo is re-encoded through a canvas. */
 async function toPngDataUrl(src: string): Promise<string> {
@@ -48,9 +49,9 @@ function DownloadCvButton() {
       onClick={download}
       disabled={busy}
       aria-busy={busy}
-      className="cursor-pointer rounded-[10px] bg-accent px-[18px] py-2.5 font-semibold text-on-accent transition-transform hover:-translate-y-0.5 disabled:cursor-wait disabled:opacity-70"
+      className="cursor-pointer rounded-[10px] bg-accent px-[18px] whitespace-nowrap py-2.5 font-semibold text-on-accent transition-transform hover:-translate-y-0.5 disabled:cursor-wait disabled:opacity-70"
     >
-      {busy ? 'Generating…' : 'Download CV'}
+      {busy ? t('Generating…') : t('Download CV')}
     </button>
   );
 }

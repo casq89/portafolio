@@ -1,4 +1,5 @@
 import SectionHeader from '../../../../components/SectionHeader';
+import { t } from '../../../../i18n';
 import ServerMetricsDemo from './components/ServerMetricsDemo';
 import TaskQueueDemo from './components/TaskQueueDemo';
 
@@ -7,8 +8,8 @@ function Demos() {
     <section id="demos" className="scroll-mt-8 py-16 md:pb-24">
       <SectionHeader
         path="~/demos"
-        title="Try it live"
-        description="Two demos wired to the real backend behind this portfolio."
+        title={t('Try it live')}
+        description={t('Two demos wired to the real backend behind this portfolio.')}
       />
 
       <div className="flex flex-col">

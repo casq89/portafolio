@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { accents, type Accent } from '../../../../data/accents';
+import { localize, t } from '../../../../i18n';
 import { loadAccent, saveAccent } from '../../../../lib/accent';
 
 const swatch = 'block rounded-full border-[1.5px] border-canvas';
@@ -37,7 +38,7 @@ function AccentPicker() {
     <div ref={rootRef} className="relative">
       <button
         type="button"
-        aria-label={`Accent color: ${current.label}`}
+        aria-label={t('Accent color: {{color}}', { color: localize<string>(current.label) })}
         aria-haspopup="true"
         aria-expanded={open}
         onClick={() => setOpen((value) => !value)}
@@ -51,7 +52,7 @@ function AccentPicker() {
 
       {open && (
         <ul
-          aria-label="Accent colors"
+          aria-label={t('Accent colors')}
           className="absolute top-full right-0 z-50 mt-2 flex flex-col gap-1 rounded-xl border-[1.5px] border-edge bg-raised p-1.5 shadow-layer-sm"
         >
           {accents.map((accent) => {
@@ -60,7 +61,7 @@ function AccentPicker() {
               <li key={accent.id}>
                 <button
                   type="button"
-                  aria-label={accent.label}
+                  aria-label={localize<string>(accent.label)}
                   aria-pressed={selected}
                   onClick={() => select(accent)}
                   className={`flex cursor-pointer rounded-lg p-1.5 transition-colors hover:bg-edge ${selected ? 'bg-edge' : ''}`}

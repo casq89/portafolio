@@ -1,4 +1,5 @@
 import Window from '../../../../components/Window';
+import { t } from '../../../../i18n';
 
 const bars = [58, 74, 49, 86, 67, 92, 71];
 
@@ -27,8 +28,8 @@ function ReportsMockup() {
             ))}
           </div>
           <div className="mt-2 flex justify-between font-mono text-[0.68rem] text-subtle">
-            <span>mon</span>
-            <span>sun</span>
+            <span>{t('mon')}</span>
+            <span>{t('sun')}</span>
           </div>
         </div>
       </Window>

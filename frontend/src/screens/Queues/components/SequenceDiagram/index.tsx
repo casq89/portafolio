@@ -1,4 +1,5 @@
-import { actors, flow, type Actor, type FlowMessage } from '../../../../data/queues';
+import { actors, flow, type Actor, type ActorInfo, type FlowMessage } from '../../../../data/queues';
+import { localize, t } from '../../../../i18n';
 
 const laneIndex = (actor: Actor) => actors.findIndex((a) => a.id === actor);
 const laneCenter = (index: number) => ((index + 0.5) / actors.length) * 100;
@@ -11,10 +12,12 @@ const lineStyle: Record<FlowMessage['kind'], string> = {
 
 // Sequence diagram: one column (lifeline) per actor, one arrow per message, top to bottom.
 function SequenceDiagram() {
+  const lanes = localize<ActorInfo[]>(actors);
+
   return (
     <div className="flex flex-col gap-5">
       <div className="grid grid-cols-4 gap-2">
-        {actors.map((actor) => (
+        {lanes.map((actor) => (
           <div
             key={actor.id}
             className="rounded-lg border-[1.5px] border-edge-strong bg-raised px-1 py-2 text-center font-mono"
@@ -26,7 +29,7 @@ function SequenceDiagram() {
       </div>
 
       <ol className="relative flex flex-col gap-3">
-        {actors.map((actor, i) => (
+        {lanes.map((actor, i) => (
           <span
             key={actor.id}
             aria-hidden
@@ -35,7 +38,7 @@ function SequenceDiagram() {
           />
         ))}
 
-        {flow.map((message, i) => {
+        {localize<FlowMessage[]>(flow).map((message, i) => {
           const from = laneIndex(message.from);
           const to = laneIndex(message.to);
           const left = laneCenter(Math.min(from, to));
@@ -65,13 +68,13 @@ function SequenceDiagram() {
 
       <ul className="flex flex-wrap gap-x-5 gap-y-1.5 border-t-[1.5px] border-edge pt-4 font-mono text-xs text-muted">
         <li className="flex items-center gap-2">
-          <span className="w-6 border-t-[1.5px] border-fg" /> HTTP request / response
+          <span className="w-6 border-t-[1.5px] border-fg" /> {t('HTTP request / response')}
         </li>
         <li className="flex items-center gap-2">
           <span className="w-6 border-t-[1.5px] border-muted" /> Redis (BullMQ)
         </li>
         <li className="flex items-center gap-2">
-          <span className="w-6 border-t-[1.5px] border-dashed border-accent" /> Socket.IO, sent to every open browser
+          <span className="w-6 border-t-[1.5px] border-dashed border-accent" /> {t('Socket.IO, sent to every open browser')}
         </li>
       </ul>
     </div>

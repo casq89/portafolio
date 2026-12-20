@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { CaseStudy } from '../../data/caseStudy';
+import { t } from '../../i18n';
 import BackLink from '../BackLink';
 
 interface CaseHeroProps {
@@ -26,7 +27,7 @@ function CaseHero({ study, visual }: CaseHeroProps) {
               </>
             )}
           </h1>
-          {study.via && <p className="mt-3 font-mono text-sm text-subtle">via {study.via}</p>}
+          {study.via && <p className="mt-3 font-mono text-sm text-subtle">{t('via {{company}}', { company: study.via })}</p>}
           <p className="mt-4 font-display text-2xl font-medium text-fg">{study.tagline}</p>
           <p className="mt-6 max-w-[540px] font-mono text-lg text-muted">{study.intro}</p>
           <ul className="mt-8 flex flex-wrap gap-2.5 font-mono text-xs">

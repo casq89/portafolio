@@ -1,4 +1,5 @@
-import { transitions, type TaskState } from '../../../../data/queues';
+import { transitions, type TaskState, type Transition } from '../../../../data/queues';
+import { localize, t } from '../../../../i18n';
 
 const chipStyle: Record<TaskState, string> = {
   waiting: 'border-edge-strong',
@@ -10,7 +11,7 @@ const chipStyle: Record<TaskState, string> = {
 function StateChip({ state }: { state: TaskState }) {
   return (
     <span className={`shrink-0 rounded-lg border-[1.5px] px-2.5 py-1 font-mono text-xs ${chipStyle[state]}`}>
-      {state}
+      {t(state)}
     </span>
   );
 }
@@ -19,7 +20,7 @@ function StateChip({ state }: { state: TaskState }) {
 function TaskLifecycle() {
   return (
     <ul className="flex flex-col gap-3">
-      {transitions.map(({ from, to, when }) => (
+      {localize<Transition[]>(transitions).map(({ from, to, when }) => (
         <li key={`${from}-${to}`} className="flex items-center gap-2 sm:gap-3">
           <StateChip state={from} />
           <span className="flex min-w-0 flex-1 flex-col items-center">

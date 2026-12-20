@@ -1,173 +1,333 @@
+import type { Localized } from '../i18n';
 import { legalAddress, legalApp, legalEmail, legalOwner, legalPhone, legalUpdatedAt, type LegalDocument } from './legal';
 
-export const privacy: LegalDocument = {
+export const privacy: Localized<LegalDocument> = {
   path: '~/privacy',
-  title: `Política de privacidad de ${legalApp}`,
-  description: `Cómo ${legalApp} trata los datos de las cuentas y el contenido que se conectan a la aplicación.`,
+  title: { en: `${legalApp} Privacy Policy`, es: `Política de privacidad de ${legalApp}` },
+  description: {
+    en: `How ${legalApp} handles the data of the accounts and the content connected to the application.`,
+    es: `Cómo ${legalApp} trata los datos de las cuentas y el contenido que se conectan a la aplicación.`,
+  },
   updatedAt: legalUpdatedAt,
   sections: [
     {
       id: 'controller',
-      heading: '1. Responsable del tratamiento',
+      heading: { en: '1. Data controller', es: '1. Responsable del tratamiento' },
       paragraphs: [
-        `El responsable del tratamiento de los datos es ${legalOwner}, con domicilio en Envigado, Antioquia (Colombia), dirección ${legalAddress}, teléfono ${legalPhone} y correo ${legalEmail}.`,
-        'Esta política se rige por la Ley 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015) y demás normas colombianas de protección de datos personales. Cuando corresponda, también respeta los derechos que el Reglamento General de Protección de Datos (RGPD) reconoce a las personas en la Unión Europea.',
+        {
+          en: `The controller of the data is ${legalOwner}, domiciled in Envigado, Antioquia (Colombia), address ${legalAddress}, phone ${legalPhone} and email ${legalEmail}.`,
+          es: `El responsable del tratamiento de los datos es ${legalOwner}, con domicilio en Envigado, Antioquia (Colombia), dirección ${legalAddress}, teléfono ${legalPhone} y correo ${legalEmail}.`,
+        },
+        {
+          en: 'This policy is governed by Law 1581 of 2012, Decree 1377 of 2013 (compiled in Decree 1074 of 2015) and other Colombian personal data protection rules. Where applicable, it also respects the rights that the General Data Protection Regulation (GDPR) grants to people in the European Union.',
+          es: 'Esta política se rige por la Ley 1581 de 2012, el Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015) y demás normas colombianas de protección de datos personales. Cuando corresponda, también respeta los derechos que el Reglamento General de Protección de Datos (RGPD) reconoce a las personas en la Unión Europea.',
+        },
       ],
     },
     {
-      heading: `2. Qué es ${legalApp}`,
+      heading: { en: `2. What ${legalApp} is`, es: `2. Qué es ${legalApp}` },
       paragraphs: [
-        `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
+        {
+          en: `${legalApp} is a tool to schedule and publish your own content on Instagram, Facebook, YouTube and TikTok through the official APIs of each platform, and to check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence. Access is by invitation: each person logs in with their email and password, and only sees their own content and their own metrics.`,
+          es: `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
+        },
       ],
     },
     {
       id: 'data',
-      heading: '3. Datos que tratamos',
+      heading: { en: '3. Data we process', es: '3. Datos que tratamos' },
       items: [
-        'Datos de tu cuenta: nombre, correo electrónico, fecha de registro y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
-        'Contenido que subes para publicar: imágenes, videos, textos, títulos, etiquetas, hashtags, fecha y hora de publicación y opciones de visibilidad.',
-        'Si usas la Fábrica: los temas que escribes, los temas que te sugerimos, los guiones, textos, voces, imágenes y videos que se crean, las imágenes que subes para usarlas en ellos y las descripciones de las imágenes que pides crear. A las imágenes que subes a la Fábrica les quitamos los datos ocultos, como el lugar o la cámara, antes de guardarlas.',
-        'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
-        'Información básica del perfil que la plataforma entrega al conectar la cuenta, como el nombre visible, la foto de perfil o el identificador de usuario.',
-        'Métricas de las publicaciones hechas con la aplicación: reacciones, comentarios, compartidos, visualizaciones y estadísticas de los videos.',
-        'Registros técnicos: estado de cada publicación, errores devueltos por las plataformas y los registros habituales del servidor.',
+        {
+          en: 'Data of your account: name, email address, registration date and password, which is stored irreversibly encrypted (nobody can read it).',
+          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
+        },
+        {
+          en: 'Content you upload to publish: images, videos, texts, titles, tags, hashtags, date and time of publication and visibility options.',
+          es: 'Contenido que subes para publicar: imágenes, videos, textos, títulos, etiquetas, hashtags, fecha y hora de publicación y opciones de visibilidad.',
+        },
+        {
+          en: 'If you use the Factory: the topics you write, the topics we suggest to you, the scripts, texts, voices, images and videos that are created, the images you upload to use in them and the descriptions of the images you ask to create. We remove hidden data, such as the place or the camera, from the images you upload to the Factory before storing them.',
+          es: 'Si usas la Fábrica: los temas que escribes, los temas que te sugerimos, los guiones, textos, voces, imágenes y videos que se crean, las imágenes que subes para usarlas en ellos y las descripciones de las imágenes que pides crear. A las imágenes que subes a la Fábrica les quitamos los datos ocultos, como el lugar o la cámara, antes de guardarlas.',
+        },
+        {
+          en: 'Connection credentials: the access tokens that Meta, Google and TikTok provide when you authorize the application, and the identifiers of the connected accounts (Facebook page, professional Instagram account, YouTube channel and TikTok account).',
+          es: 'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
+        },
+        {
+          en: 'Basic profile information that the platform provides when the account is connected, such as the display name, the profile picture or the user identifier.',
+          es: 'Información básica del perfil que la plataforma entrega al conectar la cuenta, como el nombre visible, la foto de perfil o el identificador de usuario.',
+        },
+        {
+          en: 'Metrics of the posts made with the application: reactions, comments, shares, views and video statistics.',
+          es: 'Métricas de las publicaciones hechas con la aplicación: reacciones, comentarios, compartidos, visualizaciones y estadísticas de los videos.',
+        },
+        {
+          en: 'Technical records: the status of each post, errors returned by the platforms and the usual server logs.',
+          es: 'Registros técnicos: estado de cada publicación, errores devueltos por las plataformas y los registros habituales del servidor.',
+        },
       ],
       paragraphs: [
-        `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica. Solo usa una cookie propia, necesaria para mantener tu sesión iniciada, que caduca a los 30 días o al cerrar sesión.`,
+        {
+          en: `${legalApp} does not collect data about your followers, private messages, contacts or payment data, and does not use tracking cookies or analytics tools. It only uses a cookie of its own, needed to keep you logged in, which expires after 30 days or when you log out.`,
+          es: `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica. Solo usa una cookie propia, necesaria para mantener tu sesión iniciada, que caduca a los 30 días o al cerrar sesión.`,
+        },
       ],
     },
     {
-      heading: '4. Para qué usamos los datos',
+      heading: { en: '4. What we use the data for', es: '4. Para qué usamos los datos' },
       items: [
-        'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación o el cambio de contraseña.',
-        'Publicar el contenido en las redes y en la fecha que elegiste.',
-        'Sugerirte temas y crear en la Fábrica los guiones, los textos, las voces, las imágenes, los carruseles y los videos que pides.',
-        'Mostrar el estado de cada publicación y reintentar las que fallen.',
-        'Mostrar las métricas de las publicaciones dentro de la aplicación.',
-        'Mantener la seguridad y el funcionamiento técnico del servicio.',
+        {
+          en: 'To give you access to the application and send you the emails needed to use it, such as the invitation or the password change.',
+          es: 'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación o el cambio de contraseña.',
+        },
+        {
+          en: 'To publish the content on the networks and on the date you chose.',
+          es: 'Publicar el contenido en las redes y en la fecha que elegiste.',
+        },
+        {
+          en: 'To suggest topics to you and create in the Factory the scripts, texts, voices, images, carousels and videos you ask for.',
+          es: 'Sugerirte temas y crear en la Fábrica los guiones, los textos, las voces, las imágenes, los carruseles y los videos que pides.',
+        },
+        {
+          en: 'To show the status of each post and retry the ones that fail.',
+          es: 'Mostrar el estado de cada publicación y reintentar las que fallen.',
+        },
+        {
+          en: 'To show the metrics of the posts within the application.',
+          es: 'Mostrar las métricas de las publicaciones dentro de la aplicación.',
+        },
+        {
+          en: 'To maintain the security and the technical operation of the service.',
+          es: 'Mantener la seguridad y el funcionamiento técnico del servicio.',
+        },
       ],
       paragraphs: [
-        'Los datos no se venden, no se usan para publicidad, no se usan para crear perfiles de las personas y no los usamos para entrenar modelos de inteligencia artificial. Lo que la Fábrica envía a sus proveedores de inteligencia artificial, descrito en la sección 7, lo tratan ellos según sus propias condiciones.',
+        {
+          en: 'The data is not sold, is not used for advertising, is not used to build profiles of people, and we do not use it to train artificial intelligence models. What the Factory sends to its artificial intelligence providers, described in section 7, is processed by them under their own terms.',
+          es: 'Los datos no se venden, no se usan para publicidad, no se usan para crear perfiles de las personas y no los usamos para entrenar modelos de inteligencia artificial. Lo que la Fábrica envía a sus proveedores de inteligencia artificial, descrito en la sección 7, lo tratan ellos según sus propias condiciones.',
+        },
       ],
     },
     {
       id: 'permissions',
-      heading: '5. Permisos que solicitamos a cada plataforma',
+      heading: {
+        en: '5. Permissions we request from each platform',
+        es: '5. Permisos que solicitamos a cada plataforma',
+      },
       items: [
-        'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
-        'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
-        'TikTok: user.info.basic y video.publish, para identificar la cuenta y publicar los videos que programas.',
+        {
+          en: 'Meta (Facebook and Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish and instagram_manage_insights, to publish on the connected page and professional account and read their metrics.',
+          es: 'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
+        },
+        {
+          en: 'Google (YouTube Data API v3): youtube.upload, to upload to your channel the videos you schedule, and youtube.readonly, to show the name of your channel and read the statistics of those videos.',
+          es: 'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
+        },
+        {
+          en: 'TikTok: user.info.basic and video.publish, to identify the account and publish the videos you schedule.',
+          es: 'TikTok: user.info.basic y video.publish, para identificar la cuenta y publicar los videos que programas.',
+        },
       ],
       paragraphs: [
-        'Solo se solicitan los permisos imprescindibles para estas funciones, y cada plataforma te muestra la lista antes de que la autorices.',
+        {
+          en: 'Only the permissions that are essential for these functions are requested, and each platform shows you the list before you authorize it.',
+          es: 'Solo se solicitan los permisos imprescindibles para estas funciones, y cada plataforma te muestra la lista antes de que la autorices.',
+        },
       ],
     },
     {
       id: 'google',
-      heading: '6. Datos de Google y YouTube',
+      heading: { en: '6. Google and YouTube data', es: '6. Datos de Google y YouTube' },
       paragraphs: [
-        `${legalApp} usa los Servicios de API de YouTube. Al conectar tu canal aceptas los Términos de Servicio de YouTube, y la Política de privacidad de Google se aplica a los datos que Google trata.`,
-        `El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de ${legalApp} se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.`,
-        'Los datos obtenidos de Google (el nombre de tu canal y las estadísticas de los videos publicados con la aplicación) solo se usan para mostrártelos dentro de la aplicación. No se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y no se comparten con terceros, salvo con los proveedores de infraestructura indicados en la sección 7, que solo los tratan para prestar ese servicio.',
+        {
+          en: `${legalApp} uses the YouTube API Services. By connecting your channel you accept the YouTube Terms of Service, and the Google Privacy Policy applies to the data Google processes.`,
+          es: `${legalApp} usa los Servicios de API de YouTube. Al conectar tu canal aceptas los Términos de Servicio de YouTube, y la Política de privacidad de Google se aplica a los datos que Google trata.`,
+        },
+        {
+          en: `${legalApp}'s use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.`,
+          es: `El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de ${legalApp} se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.`,
+        },
+        {
+          en: 'The data obtained from Google (the name of your channel and the statistics of the videos published with the application) is only used to show it to you within the application. It is not sold, is not used for advertising or to train artificial intelligence models, and is not shared with third parties, except with the infrastructure providers listed in section 7, which only process it to provide that service.',
+          es: 'Los datos obtenidos de Google (el nombre de tu canal y las estadísticas de los videos publicados con la aplicación) solo se usan para mostrártelos dentro de la aplicación. No se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y no se comparten con terceros, salvo con los proveedores de infraestructura indicados en la sección 7, que solo los tratan para prestar ese servicio.',
+        },
       ],
       links: [
-        { label: 'Términos de Servicio de YouTube', href: 'https://www.youtube.com/t/terms' },
-        { label: 'Política de privacidad de Google', href: 'https://policies.google.com/privacy' },
+        { label: { en: 'YouTube Terms of Service', es: 'Términos de Servicio de YouTube' }, href: 'https://www.youtube.com/t/terms' },
+        { label: { en: 'Google Privacy Policy', es: 'Política de privacidad de Google' }, href: 'https://policies.google.com/privacy' },
         {
-          label: 'Política de datos de usuario de los servicios de API de Google',
+          label: {
+            en: 'Google API Services User Data Policy',
+            es: 'Política de datos de usuario de los servicios de API de Google',
+          },
           href: 'https://developers.google.com/terms/api-services-user-data-policy',
         },
-        { label: 'Revocar el acceso desde tu cuenta de Google', href: 'https://myaccount.google.com/permissions' },
+        { label: { en: 'Revoke access from your Google account', es: 'Revocar el acceso desde tu cuenta de Google' }, href: 'https://myaccount.google.com/permissions' },
       ],
     },
     {
       id: 'sharing',
-      heading: '7. Con quién compartimos los datos',
+      heading: { en: '7. Who we share the data with', es: '7. Con quién compartimos los datos' },
       paragraphs: [
-        'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre y tu correo), que tratan los datos solo para prestar ese servicio.',
-        'La Fábrica usa proveedores de inteligencia artificial, que solo reciben lo necesario para cada paso y solo cuando lo pides: Anthropic (Claude) recibe el tema que escribes, para redactar y revisar el guion o los textos, y tus temas anteriores cuando pides que te sugiera otros; ElevenLabs recibe el texto del guion, para crear la voz de los videos; y fal.ai, con modelos de otras empresas, recibe la descripción de la imagen que quieres crear. No les enviamos tu nombre, tu correo, las imágenes que subes, tus métricas ni ningún dato obtenido de Meta, Google o TikTok. Por eso, no escribas datos personales en los temas ni en las descripciones.',
-        'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
-        'El responsable administra las cuentas de usuario (nombre, correo, estado y fecha de registro). La aplicación no le muestra el contenido ni las métricas de otros usuarios.',
-        'No compartimos datos con ningún otro tercero, salvo cuando lo exija una autoridad competente conforme a la ley.',
+        {
+          en: 'The content and the data needed to publish are only sent to the destination platform (Meta, Google or TikTok) when you schedule it. In addition, the application uses infrastructure providers (hosting, network, such as Cloudflare, backups, also on Cloudflare, and email delivery, such as Resend, which receives your name and your email), which process the data only to provide that service.',
+          es: 'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre y tu correo), que tratan los datos solo para prestar ese servicio.',
+        },
+        {
+          en: 'The Factory uses artificial intelligence providers, which only receive what is needed for each step and only when you ask for it: Anthropic (Claude) receives the topic you write, to draft and review the script or the texts, and your previous topics when you ask for suggestions of new ones; ElevenLabs receives the text of the script, to create the voice of the videos; and fal.ai, with models from other companies, receives the description of the image you want to create. We do not send them your name, your email, the images you upload, your metrics or any data obtained from Meta, Google or TikTok. For that reason, do not write personal data in the topics or the descriptions.',
+          es: 'La Fábrica usa proveedores de inteligencia artificial, que solo reciben lo necesario para cada paso y solo cuando lo pides: Anthropic (Claude) recibe el tema que escribes, para redactar y revisar el guion o los textos, y tus temas anteriores cuando pides que te sugiera otros; ElevenLabs recibe el texto del guion, para crear la voz de los videos; y fal.ai, con modelos de otras empresas, recibe la descripción de la imagen que quieres crear. No les enviamos tu nombre, tu correo, las imágenes que subes, tus métricas ni ningún dato obtenido de Meta, Google o TikTok. Por eso, no escribas datos personales en los temas ni en las descripciones.',
+        },
+        {
+          en: 'Posts are carried out by n8n, an automation tool installed on our own servers. n8n may send its manufacturer, n8n GmbH (Germany), technical usage data about the tool, such as the installed version or which functions are used, in order to improve its product. That data does not include your content, your metrics or your credentials.',
+          es: 'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
+        },
+        {
+          en: 'The controller manages the user accounts (name, email, status and registration date). The application does not show them the content or the metrics of other users.',
+          es: 'El responsable administra las cuentas de usuario (nombre, correo, estado y fecha de registro). La aplicación no le muestra el contenido ni las métricas de otros usuarios.',
+        },
+        {
+          en: 'We do not share data with any other third party, except when required by a competent authority in accordance with the law.',
+          es: 'No compartimos datos con ningún otro tercero, salvo cuando lo exija una autoridad competente conforme a la ley.',
+        },
       ],
       links: [
-        { label: 'Privacidad de Anthropic', href: 'https://www.anthropic.com/legal/privacy' },
-        { label: 'Privacidad de ElevenLabs', href: 'https://elevenlabs.io/privacy-policy' },
-        { label: 'Privacidad de fal.ai', href: 'https://fal.ai/legal/privacy-policy' },
+        { label: { en: 'Anthropic privacy', es: 'Privacidad de Anthropic' }, href: 'https://www.anthropic.com/legal/privacy' },
+        { label: { en: 'ElevenLabs privacy', es: 'Privacidad de ElevenLabs' }, href: 'https://elevenlabs.io/privacy-policy' },
+        { label: { en: 'fal.ai privacy', es: 'Privacidad de fal.ai' }, href: 'https://fal.ai/legal/privacy-policy' },
       ],
     },
     {
       id: 'transfers',
-      heading: '8. Transferencia internacional',
+      heading: { en: '8. International transfer', es: '8. Transferencia internacional' },
       paragraphs: [
-        'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, igual que Resend y que los proveedores de la Fábrica (Anthropic, ElevenLabs y fal.ai). Cloudflare puede guardar las copias de seguridad también fuera de Colombia, y n8n GmbH trata sus datos en la Unión Europea. Al conectar tus cuentas, o al usar la Fábrica, autorizas esa transferencia, que es necesaria para publicar en esas plataformas o crear lo que pides, y que se rige por sus propias políticas de privacidad.',
+        {
+          en: 'Meta, Google and TikTok process the data on servers located outside Colombia, mainly in the United States, as do Resend and the providers of the Factory (Anthropic, ElevenLabs and fal.ai). Cloudflare may also store the backups outside Colombia, and n8n GmbH processes its data in the European Union. By connecting your accounts, or by using the Factory, you authorize that transfer, which is necessary to publish on those platforms or create what you ask for, and which is governed by their own privacy policies.',
+          es: 'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, igual que Resend y que los proveedores de la Fábrica (Anthropic, ElevenLabs y fal.ai). Cloudflare puede guardar las copias de seguridad también fuera de Colombia, y n8n GmbH trata sus datos en la Unión Europea. Al conectar tus cuentas, o al usar la Fábrica, autorizas esa transferencia, que es necesaria para publicar en esas plataformas o crear lo que pides, y que se rige por sus propias políticas de privacidad.',
+        },
       ],
     },
     {
       id: 'retention',
-      heading: '9. Conservación',
+      heading: { en: '9. Retention', es: '9. Conservación' },
       items: [
-        'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
-        'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
-        'Fábrica: cada video terminado se conserva 30 días y después se elimina. Los temas, guiones y voces se conservan hasta que eliminas el reel; las imágenes con texto y los carruseles, hasta que los eliminas, igual que las imágenes que subes. Los temas que te sugerimos se conservan mientras tengas la cuenta. Todo se elimina con tu cuenta. Lo que guardas en Publicaciones sigue el plazo de las publicaciones. De las imágenes creadas con inteligencia artificial guardamos también la fecha, el modelo y el costo de cada una, para controlar el cupo mensual, mientras tengas la cuenta.',
-        'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
-        'Copias de seguridad: cada día guardamos en Cloudflare una copia privada de la base de datos y de la herramienta de automatización. No incluye tus archivos de imagen, voz y video. Cada copia se elimina a los 30 días, así que los datos que borres pueden seguir en ellas hasta ese plazo. Solo se usan para recuperar el servicio si hay un fallo.',
-        'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',
+        {
+          en: 'The data of your account is kept while you have it and is deleted when you delete it or ask for it to be closed.',
+          es: 'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
+        },
+        {
+          en: 'The content, the publishing records and the metrics are kept for up to 2 years from the date of publication and are then deleted.',
+          es: 'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
+        },
+        {
+          en: 'Factory: each finished video is kept for 30 days and then deleted. Topics, scripts and voices are kept until you delete the reel; images with text and carousels, until you delete them, as are the images you upload. The topics we suggest to you are kept while you have the account. Everything is deleted with your account. What you save in Posts follows the retention period of the posts. For images created with artificial intelligence we also store the date, the model and the cost of each one, to control the monthly quota, while you have the account.',
+          es: 'Fábrica: cada video terminado se conserva 30 días y después se elimina. Los temas, guiones y voces se conservan hasta que eliminas el reel; las imágenes con texto y los carruseles, hasta que los eliminas, igual que las imágenes que subes. Los temas que te sugerimos se conservan mientras tengas la cuenta. Todo se elimina con tu cuenta. Lo que guardas en Publicaciones sigue el plazo de las publicaciones. De las imágenes creadas con inteligencia artificial guardamos también la fecha, el modelo y el costo de cada una, para controlar el cupo mensual, mientras tengas la cuenta.',
+        },
+        {
+          en: 'Access tokens are kept while the account is connected and are deleted when you disconnect it or revoke the access from the platform.',
+          es: 'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
+        },
+        {
+          en: 'Backups: every day we store on Cloudflare a private copy of the database and of the automation tool. It does not include your image, voice and video files. Each copy is deleted after 30 days, so the data you delete may remain in them until then. They are only used to recover the service if there is a failure.',
+          es: 'Copias de seguridad: cada día guardamos en Cloudflare una copia privada de la base de datos y de la herramienta de automatización. No incluye tus archivos de imagen, voz y video. Cada copia se elimina a los 30 días, así que los datos que borres pueden seguir en ellas hasta ese plazo. Solo se usan para recuperar el servicio si hay un fallo.',
+        },
+        {
+          en: 'You can ask for early deletion at any time (see section 11).',
+          es: 'Puedes pedir la eliminación anticipada en cualquier momento (ver la sección 11).',
+        },
       ],
     },
     {
       id: 'security',
-      heading: '10. Seguridad',
+      heading: { en: '10. Security', es: '10. Seguridad' },
       paragraphs: [
-        'La aplicación se aloja en servidores controlados por su responsable. Ningún sistema es infalible, pero aplicamos estas medidas razonables para proteger los datos:',
+        {
+          en: 'The application is hosted on servers controlled by the person responsible for it. No system is infallible, but we apply these reasonable measures to protect the data:',
+          es: 'La aplicación se aloja en servidores controlados por su responsable. Ningún sistema es infalible, pero aplicamos estas medidas razonables para proteger los datos:',
+        },
       ],
       items: [
-        'Cifrado en tránsito: todas las conexiones viajan cifradas con HTTPS (TLS).',
-        'Cifrado de credenciales: los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las contraseñas de los usuarios se guardan cifradas de forma irreversible.',
-        'Control de acceso: cada usuario entra con su correo y su contraseña y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
-        'Archivos: los que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación.',
-        'Secretos: las credenciales de las plataformas se guardan como secretos cifrados y nunca se publican ni se comparten.',
+        {
+          en: 'Encryption in transit: all connections are encrypted with HTTPS (TLS).',
+          es: 'Cifrado en tránsito: todas las conexiones viajan cifradas con HTTPS (TLS).',
+        },
+        {
+          en: 'Encryption of credentials: the access tokens of your Facebook, Instagram, YouTube and TikTok accounts are stored encrypted, and the passwords of the users are stored irreversibly encrypted.',
+          es: 'Cifrado de credenciales: los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las contraseñas de los usuarios se guardan cifradas de forma irreversible.',
+        },
+        {
+          en: 'Access control: each user logs in with their email and password and only sees their own content and metrics. The database and the internal services are not accessible from the internet, only from the server itself, and the administration of the server and the deployments are done with SSH keys.',
+          es: 'Control de acceso: cada usuario entra con su correo y su contraseña y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
+        },
+        {
+          en: 'Files: the ones the platforms must download are served at random addresses that are impossible to guess in practice, and they stop being available when the post is deleted.',
+          es: 'Archivos: los que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación.',
+        },
+        {
+          en: 'Secrets: the credentials of the platforms are stored as encrypted secrets and are never published or shared.',
+          es: 'Secretos: las credenciales de las plataformas se guardan como secretos cifrados y nunca se publican ni se comparten.',
+        },
       ],
     },
     {
       id: 'data-deletion',
-      heading: '11. Cómo eliminar tus datos',
+      heading: { en: '11. How to delete your data', es: '11. Cómo eliminar tus datos' },
       paragraphs: [
-        `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido (también el de la Fábrica), tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google, Meta y TikTok. Las copias de seguridad que los contengan se eliminan en un máximo de 30 días. Lo que ya se publicó sigue en cada plataforma.`,
-        `Si no puedes entrar, escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
-        'Puedes desconectar tus cuentas de Facebook, Instagram, YouTube y TikTok cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google, TikTok o Meta (Facebook e Instagram comparten el acceso, que se revoca al desconectar las dos). También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
+        {
+          en: 'You can delete your account yourself in the “Accounts” section of the application, with “Delete my account”: your user, your content (the Factory’s too), your metrics and the tokens are deleted immediately, and the access of the application to your Google, Meta and TikTok accounts is revoked. The backups that contain them are deleted within 30 days at most. What was already published stays on each platform.',
+          es: `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido (también el de la Fábrica), tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google, Meta y TikTok. Las copias de seguridad que los contengan se eliminan en un máximo de 30 días. Lo que ya se publicó sigue en cada plataforma.`,
+        },
+        {
+          en: `If you cannot log in, write to ${legalEmail} with the subject “Data deletion” from the email of your account, or indicate the connected account. We will delete your account, the content, the metrics and the associated tokens, and we will confirm it by email within 15 business days at most.`,
+          es: `Si no puedes entrar, escribe a ${legalEmail} con el asunto «Eliminación de datos» desde el correo de tu cuenta, o indica la cuenta conectada. Eliminaremos tu cuenta, el contenido, las métricas y los tokens asociados, y te confirmaremos por correo en un plazo máximo de 15 días hábiles.`,
+        },
+        {
+          en: 'You can disconnect your Facebook, Instagram, YouTube and TikTok accounts whenever you want from the “Accounts” section of the application: their tokens are deleted at that moment and the access is revoked at Google, TikTok or Meta (Facebook and Instagram share the access, which is revoked when both are disconnected). You can also remove the access directly from each platform: on Facebook, from Settings > Business integrations (or Apps and websites); on Google, from the permissions page of your account; and on TikTok, from Settings and privacy > Security > Apps and services. Once the access is revoked, the application can no longer publish or read data from that account.',
+          es: 'Puedes desconectar tus cuentas de Facebook, Instagram, YouTube y TikTok cuando quieras desde la sección «Cuentas» de la aplicación: sus tokens se eliminan en ese momento y se revoca el acceso en Google, TikTok o Meta (Facebook e Instagram comparten el acceso, que se revoca al desconectar las dos). También puedes quitar el acceso directamente desde cada plataforma: en Facebook, desde Configuración > Integraciones comerciales (o Apps y sitios web); en Google, desde la página de permisos de tu cuenta; y en TikTok, desde Configuración y privacidad > Seguridad > Apps y servicios. Al revocar el acceso, la aplicación deja de poder publicar o leer datos de esa cuenta.',
+        },
       ],
     },
     {
       id: 'rights',
-      heading: '12. Tus derechos',
+      heading: { en: '12. Your rights', es: '12. Tus derechos' },
       paragraphs: [
-        'Como titular de los datos tienes derecho a conocer, actualizar y rectificar tus datos; solicitar prueba de la autorización que diste; ser informado sobre el uso que se les da; revocar la autorización o pedir que se eliminen; acceder a ellos gratis; y presentar quejas ante la Superintendencia de Industria y Comercio (SIC). Si estás en la Unión Europea también tienes derecho a la portabilidad, a oponerte al tratamiento o limitarlo y a reclamar ante tu autoridad de control.',
-        `Para ejercerlos escribe a ${legalEmail} o llama al ${legalPhone}. Las consultas se responden en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles, según la Ley 1581 de 2012.`,
+        {
+          en: 'As the owner of the data you have the right to know, update and rectify your data; request proof of the authorization you gave; be informed about the use given to it; revoke the authorization or ask for the data to be deleted; access it free of charge; and file complaints with the Superintendence of Industry and Commerce (SIC). If you are in the European Union you also have the right to portability, to object to or restrict the processing and to lodge a complaint with your supervisory authority.',
+          es: 'Como titular de los datos tienes derecho a conocer, actualizar y rectificar tus datos; solicitar prueba de la autorización que diste; ser informado sobre el uso que se les da; revocar la autorización o pedir que se eliminen; acceder a ellos gratis; y presentar quejas ante la Superintendencia de Industria y Comercio (SIC). Si estás en la Unión Europea también tienes derecho a la portabilidad, a oponerte al tratamiento o limitarlo y a reclamar ante tu autoridad de control.',
+        },
+        {
+          en: `To exercise them, write to ${legalEmail} or call ${legalPhone}. Inquiries are answered within 10 business days at most and claims within 15 business days at most, in accordance with Law 1581 of 2012.`,
+          es: `Para ejercerlos escribe a ${legalEmail} o llama al ${legalPhone}. Las consultas se responden en un máximo de 10 días hábiles y los reclamos en un máximo de 15 días hábiles, según la Ley 1581 de 2012.`,
+        },
       ],
     },
     {
       id: 'minors',
-      heading: '13. Menores de edad',
+      heading: { en: '13. Minors', es: '13. Menores de edad' },
       paragraphs: [
-        `${legalApp} no está dirigido a menores de 18 años y no trata a sabiendas datos de menores.`,
+        {
+          en: `${legalApp} is not aimed at people under 18 years old and does not knowingly process data of minors.`,
+          es: `${legalApp} no está dirigido a menores de 18 años y no trata a sabiendas datos de menores.`,
+        },
       ],
     },
     {
       id: 'changes',
-      heading: '14. Cambios en esta política',
+      heading: { en: '14. Changes to this policy', es: '14. Cambios en esta política' },
       paragraphs: [
-        'Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización. Si el cambio es importante, avisaremos por correo a los usuarios con cuentas conectadas.',
+        {
+          en: 'If this policy changes, we will publish the new version on this same page with its update date. If the change is important, we will notify users with connected accounts by email.',
+          es: 'Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha de actualización. Si el cambio es importante, avisaremos por correo a los usuarios con cuentas conectadas.',
+        },
       ],
     },
     {
       id: 'contact',
-      heading: '15. Contacto',
+      heading: { en: '15. Contact', es: '15. Contacto' },
       paragraphs: [`${legalOwner}, ${legalAddress}.`],
       links: [
         { label: legalEmail, href: `mailto:${legalEmail}` },
         { label: legalPhone, href: 'tel:+576044222567' },
-        { label: 'Términos de servicio', href: '/terms' },
+        { label: { en: 'Terms of service', es: 'Términos de servicio' }, href: '/terms' },
       ],
     },
   ],

@@ -1,3 +1,4 @@
+import { t } from '../../../../../../../../i18n';
 import { useEffect, useRef, type RefObject } from 'react';
 import { lanes, type Lane } from '../../lanes';
 import type { TimedSample } from '../../useServerMetrics';
@@ -136,7 +137,7 @@ function MetricsChart({ samples, intervalMs, running }: MetricsChartProps) {
         }
 
         ctx.fillStyle = color;
-        ctx.fillText(lane.label, 8, top + 6);
+        ctx.fillText(t(lane.label), 8, top + 6);
         ctx.fillStyle = TEXT;
         ctx.textAlign = 'right';
         ctx.fillText(lane.format(max), width - 8, top + 6);
@@ -147,7 +148,7 @@ function MetricsChart({ samples, intervalMs, running }: MetricsChartProps) {
         if (!hasData) {
           ctx.fillStyle = TEXT;
           ctx.textAlign = 'center';
-          ctx.fillText(list.length === 0 ? 'waiting for data…' : 'n/a on this server', width / 2, plotTop + plotHeight / 2 - 5);
+          ctx.fillText(list.length === 0 ? t('waiting for data…') : t('n/a on this server'), width / 2, plotTop + plotHeight / 2 - 5);
           ctx.textAlign = 'left';
           return;
         }
@@ -214,7 +215,7 @@ function MetricsChart({ samples, intervalMs, running }: MetricsChartProps) {
     <canvas
       ref={canvasRef}
       role="img"
-      aria-label="Live chart of the server's CPU, network, open TCP connections and event loop lag"
+      aria-label={t("Live chart of the server's CPU, network, open TCP connections and event loop lag")}
       className="block w-full font-mono"
       style={{ height: LANE_HEIGHT * lanes.length }}
     />

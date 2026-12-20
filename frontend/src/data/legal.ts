@@ -1,5 +1,6 @@
 // Shared types for the legal documents (/terms and /privacy) of the Publisher app.
-// Their copy is in Spanish on purpose: it is the language of the app they cover.
+// Keep both languages of every document saying the same.
+import type { Text } from '../i18n';
 
 export interface LegalLink {
   label: string;
@@ -29,4 +30,4 @@ export const legalOwner = 'Camilo Sánchez';
 export const legalEmail = 'contacto@casq89.com';
 export const legalAddress = 'Carrera 27 F, Envigado, Antioquia, Colombia';
 export const legalPhone = '(604) 422 2567';
-export const legalUpdatedAt = '20 de diciembre de 2026';
+export const legalUpdatedAt: Text = { en: 'December 20, 2026', es: '20 de diciembre de 2026' };

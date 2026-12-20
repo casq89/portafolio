@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 import { profile, socialLinks } from '../../data/portfolio';
+import { t } from '../../i18n';
 
 const year = new Date().getFullYear();
 
@@ -22,17 +23,17 @@ function Footer() {
       <ul className="mt-4 flex justify-center gap-6 text-xs">
         <li>
           <Link to="/terms" className="text-subtle transition-colors hover:text-fg">
-            terms
+            {t('terms')}
           </Link>
         </li>
         <li>
           <Link to="/privacy" className="text-subtle transition-colors hover:text-fg">
-            privacy
+            {t('privacy')}
           </Link>
         </li>
       </ul>
       <p className="mt-4 text-xs text-subtle">
-        © {year} {profile.name}. All rights reserved.
+        © {year} {profile.name}. {t('All rights reserved.')}
       </p>
     </footer>
   );

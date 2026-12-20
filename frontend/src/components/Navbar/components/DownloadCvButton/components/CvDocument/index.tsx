@@ -1,5 +1,8 @@
 import { Document, Font, Image, Link, Page, StyleSheet, Text, View } from '@react-pdf/renderer';
-import { email, profile, projects, skills, socialLinks } from '../../../../../../data/portfolio';
+import * as portfolio from '../../../../../../data/portfolio';
+import { localize, t, type TextKey } from '../../../../../../i18n';
+
+const { email, skills, socialLinks } = portfolio;
 
 interface CvDocumentProps {
   /** Accent color currently selected in the app (hex). */
@@ -17,12 +20,14 @@ const ink = '#1f1f24';
 const muted = '#5a5a66';
 const paper = '#f3f3f5';
 
-const skillLabels: Record<string, string> = {
+const skillNames: Record<string, string> = {
   'react-native': 'React Native',
   react: 'React',
   node: 'Node.js',
   nextjs: 'Next.js',
   sql: 'SQL',
+};
+const skillLabels: Record<string, TextKey> = {
   'advanced-js-patterns': 'Advanced JS patterns',
   'frontend-design-patterns': 'Frontend design patterns',
   'unit-and-integration-tests': 'Unit & integration tests',
@@ -56,10 +61,11 @@ function readableOnLight(hex: string): string {
 function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
   const accentText = readableOnLight(accent);
   const s = createStyles(accent, accentText);
-  const experience = [...projects].reverse();
+  const profile = localize<portfolio.Profile>(portfolio.profile);
+  const experience = localize<portfolio.Project[]>(portfolio.projects).reverse();
   const contacts = [
     { label: 'Email', value: email, url: `mailto:${email}` },
-    { label: 'Portfolio', value: siteUrl.replace(/^https?:\/\//, ''), url: siteUrl },
+    { label: t('Portfolio'), value: siteUrl.replace(/^https?:\/\//, ''), url: siteUrl },
     ...socialLinks
       .filter((link) => !link.url.startsWith('mailto:'))
       .map((link) => ({
@@ -76,7 +82,7 @@ function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
           <Image src={photo} style={s.photo} />
 
           <View style={s.box}>
-            <Text style={s.boxTitle}>Contact</Text>
+            <Text style={s.boxTitle}>{t('Contact')}</Text>
             {contacts.map((contact) => (
               <View key={contact.label} style={s.contact}>
                 <Text style={s.contactLabel}>{contact.label}</Text>
@@ -95,7 +101,7 @@ function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
                 <View key={skill} style={s.chainItem}>
                   {/* Fading dots echo the reference design's skill diagram. */}
                   <View style={[s.chainDot, { opacity: 1 - (index / skills.length) * 0.65 }]} />
-                  <Text style={s.chainLabel}>{skillLabels[skill] ?? skill}</Text>
+                  <Text style={s.chainLabel}>{skillLabels[skill] ? t(skillLabels[skill]) : (skillNames[skill] ?? skill)}</Text>
                 </View>
               ))}
             </View>
@@ -106,10 +112,10 @@ function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
           <Text style={s.name}>{profile.name}</Text>
           <Text style={s.role}>{profile.role}</Text>
 
-          <Text style={s.heading}>Profile</Text>
+          <Text style={s.heading}>{t('Profile')}</Text>
           <Text style={s.body}>{profile.summary}</Text>
 
-          <Text style={s.heading}>Experience</Text>
+          <Text style={s.heading}>{t('Experience')}</Text>
           {experience.map((project) => (
             <View key={project.name} style={s.job} wrap={false}>
               <View style={s.jobHeader}>
@@ -118,7 +124,7 @@ function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
               </View>
               <Text style={s.jobCompany}>
                 {project.name}
-                {project.via ? ` · via ${project.via}` : ''}
+                {project.via ? ` · ${t('via {{company}}', { company: project.via })}` : ''}
               </Text>
               {(project.cv?.points ?? [project.description]).map((point) => (
                 <View key={point} style={s.bullet}>
@@ -127,7 +133,8 @@ function CvDocument({ accent, photo, siteUrl }: CvDocumentProps) {
                 </View>
               ))}
             </View>
-          ))}        </View>
+          ))}
+        </View>
       </Page>
     </Document>
   );

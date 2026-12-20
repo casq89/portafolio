@@ -1,5 +1,6 @@
 import profilePhoto from '../../../../assets/profile/profile.webp';
-import { profile, skills } from '../../../../data/portfolio';
+import { profile, skills, type Profile } from '../../../../data/portfolio';
+import { localize, t } from '../../../../i18n';
 
 function Hero() {
   return (
@@ -10,18 +11,18 @@ function Hero() {
       <div className="min-w-0 flex-[1_1_400px]">
         <div className="mb-6 flex items-center gap-4">
           <p className="rounded-full border-[1.5px] border-accent px-3.5 py-1.5 font-mono text-xs text-accent">
-            ● available for projects
+            ● {t('available for projects')}
           </p>
           <img
             src={profilePhoto}
-            alt="Camilo, portrait"
+            alt={t('Camilo, portrait')}
             width={120}
             height={120}
             className="size-30 rounded-full border-[1.5px] border-fg object-cover shadow-layer-sm"
           />
         </div>
         <p className="mt-6 max-w-[480px] text-lg text-muted font-mono">
-          {profile.summary}
+          {localize<Profile>(profile).summary}
           {/* Decorative blinking cursor; stays still for users who prefer reduced motion. */}
           <span
             aria-hidden="true"
@@ -35,13 +36,13 @@ function Hero() {
             href="#projects"
             className="rounded-[10px] border-[1.5px] border-accent bg-accent px-[22px] py-3 font-semibold text-on-accent shadow-light-sm transition-transform hover:-translate-y-0.5"
           >
-            See projects
+            {t('See projects')}
           </a>
           <a
             href="#demos"
             className="rounded-[10px] border-[1.5px] border-fg bg-surface px-[22px] py-3 font-semibold shadow-layer-sm transition-transform hover:-translate-y-0.5"
           >
-            Try the demos
+            {t('Try the demos')}
           </a>
         </div>
       </div>
