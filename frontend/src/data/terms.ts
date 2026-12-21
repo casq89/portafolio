@@ -118,7 +118,38 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '7. Acceptable use', es: '7. Uso aceptable' },
+      heading: { en: '7. Credits and promotional codes', es: '7. Créditos y códigos promocionales' },
+      paragraphs: [
+        {
+          en: 'Some actions use credits, which are shown in the application before you use them:',
+          es: 'Algunas acciones usan créditos, que la aplicación muestra antes de usarlas:',
+        },
+      ],
+      items: [
+        {
+          en: 'Each user receives welcome credits once. More credits are obtained with promotional codes that the person responsible for the application gives out; for now they cannot be bought in the application.',
+          es: 'Cada usuario recibe una vez unos créditos de bienvenida. Se consiguen más con códigos promocionales que entrega el responsable de la aplicación; por ahora no se pueden comprar en ella.',
+        },
+        {
+          en: 'The Factory charges credits for what it makes with artificial intelligence (scripts, voices, texts and images) when you ask for it. If the step fails, or you delete it before it starts, the credits are returned. What you make by hand is free.',
+          es: 'La Fábrica cobra créditos por lo que hace con inteligencia artificial (guiones, voces, textos e imágenes) cuando lo pides. Si el paso falla, o lo eliminas antes de que empiece, los créditos se devuelven. Lo que haces a mano es gratis.',
+        },
+        {
+          en: 'Publishing is free up to a monthly quota of posts, shown in the “Accounts” section; beyond it, each post uses 1 credit. A post that is deleted after being scheduled does not return its credit.',
+          es: 'Publicar es gratis hasta un cupo mensual de publicaciones, que se muestra en la sección «Cuentas»; después, cada publicación usa 1 crédito. Una publicación que se elimina después de programarse no devuelve su crédito.',
+        },
+        {
+          en: 'Credits expire 12 months after being received, and the oldest are used first. They have no monetary value: they cannot be exchanged for money, transferred to another user or returned when the account is closed.',
+          es: 'Los créditos vencen 12 meses después de recibirlos, y se usan primero los más antiguos. No tienen valor en dinero: no se cambian por dinero, no se transfieren a otro usuario ni se devuelven al cerrar la cuenta.',
+        },
+        {
+          en: 'A code can be redeemed once per user, before its expiry and while it has uses left. Codes may be deactivated, and the prices in credits and the free quota may change; any change is shown in the application before you use it.',
+          es: 'Un código se canjea una vez por usuario, antes de su vencimiento y mientras le queden usos. Los códigos pueden desactivarse, y los precios en créditos y el cupo gratis pueden cambiar; cualquier cambio se muestra en la aplicación antes de usarla.',
+        },
+      ],
+    },
+    {
+      heading: { en: '8. Acceptable use', es: '8. Uso aceptable' },
       paragraphs: [{ en: 'You may not use the application to:', es: 'No puedes usar la aplicación para:' }],
       items: [
         {
@@ -136,7 +167,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '8. Availability', es: '8. Disponibilidad' },
+      heading: { en: '9. Availability', es: '9. Disponibilidad' },
       paragraphs: [
         {
           en: 'The service is offered “as is” and subject to availability. It depends on third-party APIs, their quotas and their changes, so a post may be delayed, fail or have to be retried. We do not guarantee that the service will work without interruptions or errors.',
@@ -145,7 +176,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '9. Limitation of liability', es: '9. Limitación de responsabilidad' },
+      heading: { en: '10. Limitation of liability', es: '10. Limitación de responsabilidad' },
       paragraphs: [
         {
           en: 'To the extent permitted by law, the person responsible for the application is not liable for indirect damages, or for loss of data, audience or income arising from the use of the application, from failed or delayed posts, or from decisions the platforms make about your accounts or your content. Nothing in these terms limits the rights that Colombian law grants you and that cannot be waived.',
@@ -154,7 +185,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '10. Intellectual property and trademarks', es: '10. Propiedad intelectual y marcas' },
+      heading: { en: '11. Intellectual property and trademarks', es: '11. Propiedad intelectual y marcas' },
       paragraphs: [
         {
           en: `The code and design of ${legalApp} belong to the person responsible for it. Instagram, Facebook, YouTube and TikTok are trademarks of their respective owners. ${legalApp} is not affiliated with, sponsored by or endorsed by those companies.`,
@@ -163,7 +194,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '11. Suspension and termination', es: '11. Suspensión y terminación' },
+      heading: { en: '12. Suspension and termination', es: '12. Suspensión y terminación' },
       paragraphs: [
         {
           en: 'You may stop using the application and disconnect your accounts at any time. We may suspend or close access if these terms are breached or if a platform requires it. On termination, your data is deleted in accordance with the Privacy Policy.',
@@ -172,7 +203,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '12. Changes', es: '12. Cambios' },
+      heading: { en: '13. Changes', es: '13. Cambios' },
       paragraphs: [
         {
           en: 'We may update these terms. The current version will always be on this page with its update date, and continuing to use the application after a change implies accepting it.',
@@ -181,7 +212,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '13. Governing law', es: '13. Ley aplicable' },
+      heading: { en: '14. Governing law', es: '14. Ley aplicable' },
       paragraphs: [
         {
           en: 'These terms are governed by the laws of the Republic of Colombia. Any dispute will be submitted to the competent courts of Envigado, Antioquia (Colombia).',
@@ -190,7 +221,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '14. Contact', es: '14. Contacto' },
+      heading: { en: '15. Contact', es: '15. Contacto' },
       paragraphs: [`${legalOwner}, ${legalAddress}.`],
       links: [
         { label: legalEmail, href: `mailto:${legalEmail}` },

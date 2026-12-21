@@ -50,6 +50,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Si usas la Fábrica: los temas que escribes, los temas que te sugerimos, los guiones, textos, voces, imágenes y videos que se crean, las imágenes que subes para usarlas en ellos y las descripciones de las imágenes que pides crear. A las imágenes que subes a la Fábrica les quitamos los datos ocultos, como el lugar o la cámara, antes de guardarlas.',
         },
         {
+          en: 'Credits: your balance and each movement (what was charged or returned, for which action and when), the promotional codes you redeem and the number of posts of the month, to apply the free quota.',
+          es: 'Créditos: tu saldo y cada movimiento (qué se cobró o se devolvió, por qué acción y cuándo), los códigos promocionales que canjeas y el número de publicaciones del mes, para aplicar el cupo gratis.',
+        },
+        {
           en: 'Connection credentials: the access tokens that Meta, Google and TikTok provide when you authorize the application, and the identifiers of the connected accounts (Facebook page, professional Instagram account, YouTube channel and TikTok account).',
           es: 'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
         },
@@ -225,6 +229,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'Factory: each finished video is kept for 30 days and then deleted. Topics, scripts and voices are kept until you delete the reel; images with text and carousels, until you delete them, as are the images you upload. The topics we suggest to you are kept while you have the account. Everything is deleted with your account. What you save in Posts follows the retention period of the posts. For images created with artificial intelligence we also store the date, the model and the cost of each one, to control the monthly quota, while you have the account.',
           es: 'Fábrica: cada video terminado se conserva 30 días y después se elimina. Los temas, guiones y voces se conservan hasta que eliminas el reel; las imágenes con texto y los carruseles, hasta que los eliminas, igual que las imágenes que subes. Los temas que te sugerimos se conservan mientras tengas la cuenta. Todo se elimina con tu cuenta. Lo que guardas en Publicaciones sigue el plazo de las publicaciones. De las imágenes creadas con inteligencia artificial guardamos también la fecha, el modelo y el costo de cada una, para controlar el cupo mensual, mientras tengas la cuenta.',
+        },
+        {
+          en: 'Credits: the balance, the movements and the codes you redeemed are kept while you have the account, and are deleted with it. Unused credits expire 12 months after being received.',
+          es: 'Créditos: el saldo, los movimientos y los códigos que canjeaste se conservan mientras tengas la cuenta y se eliminan con ella. Los créditos que no se usan vencen 12 meses después de recibirlos.',
         },
         {
           en: 'Access tokens are kept while the account is connected and are deleted when you disconnect it or revoke the access from the platform.',
