@@ -106,8 +106,8 @@ export const terms: Localized<LegalDocument> = {
           es: 'También debes cumplir las normas de uso de estos proveedores. La Fábrica puede tener límites, como un número de imágenes al mes, y puede cambiar o dejar de ofrecerse si cambian sus servicios.',
         },
         {
-          en: 'Finished videos are deleted from the Factory after 30 days. Download them or save them in Posts if you want to keep them. Images and carousels are kept until you delete them.',
-          es: 'Los videos terminados se eliminan de la Fábrica a los 30 días. Descárgalos o guárdalos en Publicaciones si quieres conservarlos. Las imágenes y los carruseles se conservan hasta que los eliminas.',
+          en: 'Finished videos are deleted from the Factory after 30 days. Download them if you want to keep them: in Posts, files are deleted 7 days after being published. Images and carousels are kept until you delete them.',
+          es: 'Los videos terminados se eliminan de la Fábrica a los 30 días. Descárgalos si quieres conservarlos: en Publicaciones los archivos se eliminan 7 días después de publicarse. Las imágenes y los carruseles se conservan hasta que los eliminas.',
         },
       ],
       links: [

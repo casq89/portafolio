@@ -215,8 +215,12 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
         },
         {
-          en: 'The content, the publishing records and the metrics are kept for up to 2 years from the date of publication and are then deleted.',
-          es: 'El contenido, los registros de publicación y las métricas se conservan hasta 2 años desde la fecha de publicación y después se eliminan.',
+          en: 'The image and video files of a post are kept for 7 days after it is published on all its networks and are then deleted; until then, a post that failed keeps them so it can be retried. A small preview image stays in its place.',
+          es: 'Los archivos de imagen y video de una publicación se conservan 7 días después de publicarse en todas sus redes y después se eliminan; mientras tanto, una publicación que falló los conserva para poder reintentarla. En su lugar queda una pequeña imagen de vista previa.',
+        },
+        {
+          en: 'The texts, the publishing records, the preview image and the metrics are kept for up to 1 year from the date of publication and are then deleted.',
+          es: 'Los textos, los registros de publicación, la imagen de vista previa y las métricas se conservan hasta 1 año desde la fecha de publicación y después se eliminan.',
         },
         {
           en: 'Factory: each finished video is kept for 30 days and then deleted. Topics, scripts and voices are kept until you delete the reel; images with text and carousels, until you delete them, as are the images you upload. The topics we suggest to you are kept while you have the account. Everything is deleted with your account. What you save in Posts follows the retention period of the posts. For images created with artificial intelligence we also store the date, the model and the cost of each one, to control the monthly quota, while you have the account.',
@@ -259,8 +263,8 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Control de acceso: cada usuario entra con su correo y su contraseña y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
         },
         {
-          en: 'Files: the ones the platforms must download are served at random addresses that are impossible to guess in practice, and they stop being available when the post is deleted.',
-          es: 'Archivos: los que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles al eliminar la publicación.',
+          en: 'Files: the ones the platforms must download are served at random addresses that are impossible to guess in practice, and they stop being available when they are deleted (7 days after being published, or before if you delete the post).',
+          es: 'Archivos: los que deben descargar las plataformas se sirven en direcciones aleatorias imposibles de adivinar en la práctica y dejan de estar disponibles cuando se eliminan (7 días después de publicarse, o antes si eliminas la publicación).',
         },
         {
           en: 'Secrets: the credentials of the platforms are stored as encrypted secrets and are never published or shared.',
