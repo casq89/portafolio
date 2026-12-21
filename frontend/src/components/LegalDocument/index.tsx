@@ -38,7 +38,7 @@ function LegalDocument({ document: content }: LegalDocumentProps) {
       <BackLink to="/" path="~/casq89-publisher" />
 
       <div className="mt-8">
-        <SectionHeader path={document.path} title={document.title} description={document.description} />
+        <SectionHeader level="h1" path={document.path} title={document.title} description={document.description} />
       </div>
 
       <article className="mt-10 max-w-3xl rounded-2xl border-[1.5px] border-edge bg-surface p-6 font-mono text-sm leading-relaxed text-muted md:p-10">

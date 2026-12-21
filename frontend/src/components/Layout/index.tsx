@@ -1,10 +1,15 @@
 import { useEffect, type ReactNode } from 'react';
 import { useLocation } from 'react-router';
-import { legalApp } from '../../data/legal';
-import { t } from '../../i18n';
+import { legalApp, type LegalDocument } from '../../data/legal';
+import { privacy } from '../../data/privacy';
+import { terms } from '../../data/terms';
+import { localize, t, type Localized } from '../../i18n';
 import { isPortfolioPath } from '../../lib/routes';
 import Footer from '../Footer';
 import Navbar from '../Navbar';
+
+// The tab of a legal document names the app and the document: TikTok's review asks for both in its title.
+const legalDocuments: Record<string, Localized<LegalDocument>> = { '/terms': terms, '/privacy': privacy };
 
 interface LayoutProps {
   children: ReactNode;
@@ -14,7 +19,12 @@ function Layout({ children }: LayoutProps) {
   const { pathname, hash } = useLocation();
   // Outside the portfolio the navbar is minimal, without its menu.
   const isPortfolio = isPortfolioPath(pathname);
-  const title = isPortfolio ? t('Portfolio · Full stack developer') : legalApp;
+  const legalDocument = legalDocuments[pathname.replace(/(.)\/$/, '$1')];
+  const title = isPortfolio
+    ? t('Portfolio · Full stack developer')
+    : legalDocument
+      ? localize<LegalDocument>(legalDocument).title
+      : legalApp;
 
   // index.html ships with the Publisher title and favicon, the ones for `/`.
   useEffect(() => {

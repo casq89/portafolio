@@ -2,7 +2,7 @@
 // lives in src/data with both languages side by side (`Text`) and goes through `localize`.
 import i18next from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import { isPortfolioPath } from '../lib/routes';
+import { isLegalPath, isPortfolioPath } from '../lib/routes';
 import { es } from './es';
 
 export type Language = 'es' | 'en';
@@ -26,8 +26,12 @@ function savedLanguage(): Language | null {
   }
 }
 
-/** The one the visitor chose, for the whole site. Until then, English in the portfolio and Spanish everywhere else. */
-export const languageFor = (pathname: string): Language => savedLanguage() ?? (isPortfolioPath(pathname) ? 'en' : 'es');
+/**
+ * The one the visitor chose, for the whole site. Until then, English in the portfolio and in Publisher's legal documents
+ * (the networks' reviewers read them), and Spanish everywhere else.
+ */
+export const languageFor = (pathname: string): Language =>
+  savedLanguage() ?? (isPortfolioPath(pathname) || isLegalPath(pathname) ? 'en' : 'es');
 
 i18next.on('languageChanged', (language) => {
   document.documentElement.lang = language;
