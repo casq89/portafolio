@@ -17,7 +17,7 @@ Deploys are done by GitHub Actions (see "Deployment" in `CLAUDE.md`): the fronte
 - Config: `/etc/caddy/Caddyfile` (copy: `deploy/Caddyfile`).
 - Domains: `casq89.com` and `www.casq89.com`. Caddy obtains and renews the HTTPS certificates automatically; there is no certbot.
 - `/api/*` and `/socket.io/*` → `reverse_proxy 127.0.0.1:3000` (backend, including the WebSocket).
-- Everything else → static files from `/var/www/portafolio`, with `try_files {path} /index.html` so `BrowserRouter` routes work on reload.
+- Everything else → static files from `/var/www/portafolio`, with `try_files {path} {path}.html /index.html`: `/terms` and `/privacy` have their own HTML, written by the build so it can be read without JavaScript, and the other `BrowserRouter` routes get `index.html`.
 - Responses are compressed with `encode gzip`.
 - A new backend route prefix outside `/api` or `/socket.io` needs a new `handle` block.
 

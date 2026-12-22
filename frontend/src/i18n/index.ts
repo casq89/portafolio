@@ -34,10 +34,11 @@ export const languageFor = (pathname: string): Language =>
   savedLanguage() ?? (isPortfolioPath(pathname) || isLegalPath(pathname) ? 'en' : 'es');
 
 i18next.on('languageChanged', (language) => {
-  document.documentElement.lang = language;
+  if (typeof document !== 'undefined') document.documentElement.lang = language;
 });
 void i18next.use(initReactI18next).init({
-  lng: languageFor(window.location.pathname),
+  // Without a window it is the build, writing the legal documents (src/prerender.tsx).
+  lng: typeof window === 'undefined' ? 'en' : languageFor(window.location.pathname),
   fallbackLng: false,
   initAsync: false,
   resources: { en: { translation: {} }, es: { translation: es } },

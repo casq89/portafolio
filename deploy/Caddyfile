@@ -13,7 +13,8 @@ casq89.com, www.casq89.com {
 
 	handle {
 		root * /var/www/portafolio
-		try_files {path} /index.html
+		# {path}.html: /terms and /privacy, written by the build (frontend/scripts/prerender.mjs).
+		try_files {path} {path}.html /index.html
 		file_server
 	}
 }

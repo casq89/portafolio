@@ -6,7 +6,7 @@ Personal portfolio in a monorepo: `frontend/` (React + Vite + TypeScript) and `b
 
 Frontend (`cd frontend`):
 - `npm run dev`: Vite dev server
-- `npm run build`: `tsc -b && vite build`, outputs to `dist/`
+- `npm run build`: `tsc -b && vite build`, outputs to `dist/`; then `scripts/prerender.mjs` writes `terms.html` and `privacy.html` with their text in the HTML (the networks' reviewers may read them without JavaScript)
 - `npm run lint`: ESLint
 
 Backend (`cd backend`):

@@ -15,8 +15,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '1. Data controller', es: '1. Responsable del tratamiento' },
       paragraphs: [
         {
-          en: `The controller of the data is ${legalOwner}, domiciled in Envigado, Antioquia (Colombia), address ${legalAddress}, phone ${legalPhone} and email ${legalEmail}.`,
-          es: `El responsable del tratamiento de los datos es ${legalOwner}, con domicilio en Envigado, Antioquia (Colombia), dirección ${legalAddress}, teléfono ${legalPhone} y correo ${legalEmail}.`,
+          en: `This Privacy Policy applies to ${legalApp} (“the application”), available at casq89.com and publisher.casq89.com. The controller of the data is ${legalOwner}, domiciled in Envigado, Antioquia (Colombia), address ${legalAddress}, phone ${legalPhone} and email ${legalEmail}.`,
+          es: `Esta política de privacidad se aplica a ${legalApp} («la aplicación»), disponible en casq89.com y publisher.casq89.com. El responsable del tratamiento de los datos es ${legalOwner}, con domicilio en Envigado, Antioquia (Colombia), dirección ${legalAddress}, teléfono ${legalPhone} y correo ${legalEmail}.`,
         },
         {
           en: 'This policy is governed by Law 1581 of 2012, Decree 1377 of 2013 (compiled in Decree 1074 of 2015) and other Colombian personal data protection rules. Where applicable, it also respects the rights that the General Data Protection Regulation (GDPR) grants to people in the European Union.',

@@ -7,7 +7,7 @@
     "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview",
-    "build": "tsc -b && vite build"
+    "build": "tsc -b && vite build && vite build --ssr src/prerender.tsx --outDir dist-prerender && node scripts/prerender.mjs"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.9.0",
