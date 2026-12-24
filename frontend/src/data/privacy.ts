@@ -38,8 +38,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '3. Data we process', es: '3. Datos que tratamos' },
       items: [
         {
-          en: 'Data of your account: name, email address, registration date and password, which is stored irreversibly encrypted (nobody can read it).',
-          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
+          en: 'Data of your account: name, email address, registration date, the language you use the application in and password, which is stored irreversibly encrypted (nobody can read it).',
+          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro, idioma en el que usas la aplicación y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
         },
         {
           en: 'Content you upload to publish: images, videos, texts, titles, tags, hashtags, date and time of publication and visibility options.',
@@ -69,6 +69,10 @@ export const privacy: Localized<LegalDocument> = {
           en: 'Technical records: the status of each post, errors returned by the platforms and the usual server logs.',
           es: 'Registros técnicos: estado de cada publicación, errores devueltos por las plataformas y los registros habituales del servidor.',
         },
+        {
+          en: 'What you send us from Support, together with your name and your email, so that we can answer you.',
+          es: 'Lo que nos envías desde Soporte, junto con tu nombre y tu correo, para poder responderte.',
+        },
       ],
       paragraphs: [
         {
@@ -81,8 +85,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '4. What we use the data for', es: '4. Para qué usamos los datos' },
       items: [
         {
-          en: 'To give you access to the application and send you the emails needed to use it, such as the invitation or the password change.',
-          es: 'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación o el cambio de contraseña.',
+          en: 'To give you access to the application and send you the emails needed to use it, such as the invitation, the password change, or the notice that a post failed or that an account was disconnected.',
+          es: 'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación, el cambio de contraseña o el aviso de que una publicación falló o de que una cuenta se desconectó.',
         },
         {
           en: 'To publish the content on the networks and on the date you chose.',
@@ -99,6 +103,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'To show the metrics of the posts within the application.',
           es: 'Mostrar las métricas de las publicaciones dentro de la aplicación.',
+        },
+        {
+          en: 'To answer what you ask us from Support.',
+          es: 'Responder a lo que nos pides desde Soporte.',
         },
         {
           en: 'To maintain the security and the technical operation of the service.',
@@ -174,8 +182,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '7. Who we share the data with', es: '7. Con quién compartimos los datos' },
       paragraphs: [
         {
-          en: 'The content and the data needed to publish are only sent to the destination platform (Meta, Google or TikTok) when you schedule it. In addition, the application uses infrastructure providers (hosting, network, such as Cloudflare, backups, also on Cloudflare, and email delivery, such as Resend, which receives your name and your email), which process the data only to provide that service.',
-          es: 'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre y tu correo), que tratan los datos solo para prestar ese servicio.',
+          en: 'The content and the data needed to publish are only sent to the destination platform (Meta, Google or TikTok) when you schedule it. In addition, the application uses infrastructure providers (hosting, network, such as Cloudflare, backups, also on Cloudflare, and email delivery, such as Resend, which receives your name, your email and the content of the emails, including what you send us from Support), which process the data only to provide that service.',
+          es: 'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre, tu correo y el contenido de los correos, incluido lo que nos envías desde Soporte), que tratan los datos solo para prestar ese servicio.',
         },
         {
           en: 'The Factory uses artificial intelligence providers, which only receive what is needed for each step and only when you ask for it: Anthropic (Claude) receives the topic you write, to draft and review the script or the texts, and your previous topics when you ask for suggestions of new ones, together with the details of your brand, if you filled them in, for the scripts and the suggestions; ElevenLabs receives the text of the script, to create the voice of the videos; and fal.ai, with models from other companies, receives the description of the image you want to create. We do not send them the name or the email of your account, the images you upload, your metrics or any data obtained from Meta, Google or TikTok. For that reason, do not write personal data in the topics or the descriptions, and in your brand write only contact details you want to publish.',
@@ -237,6 +245,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'Access tokens are kept while the account is connected and are deleted when you disconnect it or revoke the access from the platform.',
           es: 'Los tokens de acceso se conservan mientras la cuenta esté conectada y se eliminan al desconectarla o al revocar el acceso desde la plataforma.',
+        },
+        {
+          en: 'Support: what you send us is not stored in the application. It reaches our mailbox by email, hosted by Google (Gmail), and stays there until we delete it or you ask us to delete it.',
+          es: 'Soporte: lo que nos envías no se guarda en la aplicación. Llega por correo a nuestro buzón, alojado en Google (Gmail), y queda allí hasta que lo borremos o nos pidas borrarlo.',
         },
         {
           en: 'Backups: every day we store on Cloudflare a private copy of the database and of the automation tool. It does not include your image, voice and video files. Each copy is deleted after 30 days, so the data you delete may remain in them until then. They are only used to recover the service if there is a failure.',

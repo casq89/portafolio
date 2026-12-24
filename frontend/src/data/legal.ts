@@ -30,4 +30,4 @@ export const legalOwner = 'Camilo Sánchez';
 export const legalEmail = 'contacto@casq89.com';
 export const legalAddress = 'Carrera 27 F, Envigado, Antioquia, Colombia';
 export const legalPhone = '(604) 422 2567';
-export const legalUpdatedAt: Text = { en: 'December 22, 2026', es: '22 de diciembre de 2026' };
+export const legalUpdatedAt: Text = { en: 'December 24, 2026', es: '24 de diciembre de 2026' };
