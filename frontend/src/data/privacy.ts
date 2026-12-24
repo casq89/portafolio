@@ -190,6 +190,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'La Fábrica usa proveedores de inteligencia artificial, que solo reciben lo necesario para cada paso y solo cuando lo pides: Anthropic (Claude) recibe el tema que escribes, para redactar y revisar el guion o los textos, y tus temas anteriores cuando pides que te sugiera otros, junto con los datos de tu marca (no el logo), si los llenaste, para los guiones y las sugerencias; ElevenLabs recibe el texto del guion, para crear la voz de los videos; y fal.ai, con modelos de otras empresas, recibe la descripción de la imagen que quieres crear. No les enviamos el nombre ni el correo de tu cuenta, las imágenes que subes, tus métricas ni ningún dato obtenido de Meta, Google o TikTok. Por eso, no escribas datos personales en los temas ni en las descripciones, y en tu marca pon solo datos de contacto que quieras publicar.',
         },
         {
+          en: 'The videos of the Factory may be produced on the servers of Amazon Web Services (AWS), in the United States. When you ask for a video, AWS receives what appears and is heard in it: the texts, the voice, the music and, if you use them, your logo and the images you uploaded. We do not send it the name or the email of your account, or any data obtained from Meta, Google or TikTok. Those files are not public, and we delete them from AWS, together with the video, as soon as it is finished and saved on our server; if any were left, they are deleted automatically within two days. AWS also keeps technical logs of the process for up to 14 days.',
+          es: 'Los videos de la Fábrica pueden producirse en servidores de Amazon Web Services (AWS), en Estados Unidos. Cuando pides un video, AWS recibe lo que se ve y se oye en él: los textos, la voz, la música y, si los usas, tu logo y las imágenes que subiste. No le enviamos el nombre ni el correo de tu cuenta, ni ningún dato obtenido de Meta, Google o TikTok. Esos archivos no son públicos, y los borramos de AWS, junto con el video, en cuanto este queda terminado y guardado en nuestro servidor; si alguno quedara, se borra automáticamente en un plazo de dos días. AWS también guarda registros técnicos del proceso hasta por 14 días.',
+        },
+        {
           en: 'Posts are carried out by n8n, an automation tool installed on our own servers. n8n may send its manufacturer, n8n GmbH (Germany), technical usage data about the tool, such as the installed version or which functions are used, in order to improve its product. That data does not include your content, your metrics or your credentials.',
           es: 'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
         },
@@ -206,6 +210,7 @@ export const privacy: Localized<LegalDocument> = {
         { label: { en: 'Anthropic privacy', es: 'Privacidad de Anthropic' }, href: 'https://www.anthropic.com/legal/privacy' },
         { label: { en: 'ElevenLabs privacy', es: 'Privacidad de ElevenLabs' }, href: 'https://elevenlabs.io/privacy-policy' },
         { label: { en: 'fal.ai privacy', es: 'Privacidad de fal.ai' }, href: 'https://fal.ai/legal/privacy-policy' },
+        { label: { en: 'AWS privacy', es: 'Privacidad de AWS' }, href: 'https://aws.amazon.com/privacy/' },
       ],
     },
     {
@@ -213,8 +218,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '8. International transfer', es: '8. Transferencia internacional' },
       paragraphs: [
         {
-          en: 'Meta, Google and TikTok process the data on servers located outside Colombia, mainly in the United States, as do Resend and the providers of the Factory (Anthropic, ElevenLabs and fal.ai). Cloudflare may also store the backups outside Colombia, and n8n GmbH processes its data in the European Union. By connecting your accounts, or by using the Factory, you authorize that transfer, which is necessary to publish on those platforms or create what you ask for, and which is governed by their own privacy policies.',
-          es: 'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, igual que Resend y que los proveedores de la Fábrica (Anthropic, ElevenLabs y fal.ai). Cloudflare puede guardar las copias de seguridad también fuera de Colombia, y n8n GmbH trata sus datos en la Unión Europea. Al conectar tus cuentas, o al usar la Fábrica, autorizas esa transferencia, que es necesaria para publicar en esas plataformas o crear lo que pides, y que se rige por sus propias políticas de privacidad.',
+          en: 'Meta, Google and TikTok process the data on servers located outside Colombia, mainly in the United States, as do Resend and the providers of the Factory (Anthropic, ElevenLabs, fal.ai and AWS). Cloudflare may also store the backups outside Colombia, and n8n GmbH processes its data in the European Union. By connecting your accounts, or by using the Factory, you authorize that transfer, which is necessary to publish on those platforms or create what you ask for, and which is governed by their own privacy policies.',
+          es: 'Meta, Google y TikTok tratan los datos en servidores ubicados fuera de Colombia, principalmente en Estados Unidos, igual que Resend y que los proveedores de la Fábrica (Anthropic, ElevenLabs, fal.ai y AWS). Cloudflare puede guardar las copias de seguridad también fuera de Colombia, y n8n GmbH trata sus datos en la Unión Europea. Al conectar tus cuentas, o al usar la Fábrica, autorizas esa transferencia, que es necesaria para publicar en esas plataformas o crear lo que pides, y que se rige por sus propias políticas de privacidad.',
         },
       ],
     },
