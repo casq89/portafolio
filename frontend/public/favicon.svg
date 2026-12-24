@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Symbol of Navbar/components/PublisherLogo: the terminal prompt ">_" with a play button as its ">" -->
+  <!-- Symbol of Navbar/components/PublisherLogo, the "q" of casq89 with a play button inside and the cursor "_" as its foot, simplified for small sizes -->
   <rect x=".75" y=".75" width="62.5" height="62.5" rx="12.5" fill="#0c0c0e" stroke="#34343c" stroke-width="1.5"/>
-  <path d="M12 12V48L41 30Z" fill="#ff8a3d"/>
-  <path d="M37 47H55V55H37Z" fill="#ededf0"/>
+  <path d="M44 48V12H12V40H44" fill="none" stroke="#ededf0" stroke-width="8"/>
+  <path d="M19 17V35L34 26ZM36 48H56V56H36Z" fill="#ff8a3d"/>
 </svg>

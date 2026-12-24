@@ -2,7 +2,7 @@ interface PublisherLogoProps {
   className?: string;
 }
 
-// ">_ casq89 publisher" (the ">" is a play button), the logo of the Publisher app (components/BrandLogo in that project):
+// The symbol of components/Logo and "casq89 publisher", the logo of the Publisher app (components/BrandLogo in that project):
 // the letter system of components/Logo, with a 28-unit advance per letter.
 const ADVANCE = 28;
 const NAME_X = 182;
@@ -31,7 +31,7 @@ const PUBLISHER = [
 function PublisherLogo({ className = '' }: PublisherLogoProps) {
   return (
     <svg
-      viewBox="-64 -13 491 50"
+      viewBox="-61 -13 488 50"
       fill="none"
       strokeLinecap="square"
       strokeLinejoin="miter"
@@ -39,8 +39,10 @@ function PublisherLogo({ className = '' }: PublisherLogoProps) {
       aria-label="Casq89 Publisher"
       className={className}
     >
-      <path className="fill-accent" d="M-62 -11V21L-36 5Z" />
-      <path d="M-38 26H-21" stroke="currentColor" strokeWidth={7} />
+      <g transform="translate(-68.1 -16.9) scale(.9)">
+        <path d="M42.5 48V9.5H13.5V38.5H42.5" stroke="currentColor" strokeWidth={7} strokeLinecap="butt" />
+        <path className="fill-accent" d="M22 15.5V32.5L36 24ZM39 51H59V58H39Z" />
+      </g>
       <g stroke="currentColor" strokeWidth={5}>
         {CASQ89.map((d, i) => (
           <path key={d} transform={`translate(${i * ADVANCE} 0)`} d={d} />

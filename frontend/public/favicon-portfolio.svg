@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-width="7" stroke-linecap="square">
-  <!-- "c_": the first letter of components/Logo and its cursor. Set by components/Layout under /portfolio -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Symbol of components/Logo, the same as favicon.svg. Set by components/Layout under /portfolio -->
   <rect x=".75" y=".75" width="62.5" height="62.5" rx="12.5" fill="#0c0c0e" stroke="#34343c" stroke-width="1.5"/>
-  <path d="M33 22V17H13V47H33V42" stroke="#ededf0"/>
-  <path d="M45 47H52" stroke="#ff8a3d"/>
+  <path d="M44 48V12H12V40H44" fill="none" stroke="#ededf0" stroke-width="8"/>
+  <path d="M19 17V35L34 26ZM36 48H56V56H36Z" fill="#ff8a3d"/>
 </svg>
