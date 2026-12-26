@@ -94,6 +94,10 @@ export const terms: Localized<LegalDocument> = {
           es: 'Solo puedes subir imágenes que sean tuyas o que tengas permiso para usar, también de las personas que aparecen en ellas.',
         },
         {
+          en: 'You may only create a voice from your own: it is forbidden to upload the voice of another person, even with their permission, or that of a minor. If we learn of it, we may delete the voice and suspend the account.',
+          es: 'Solo puedes crear una voz a partir de la tuya: está prohibido subir la voz de otra persona, aunque tengas su permiso, o la de un menor de edad. Si nos enteramos, podemos eliminar la voz y suspender la cuenta.',
+        },
+        {
           en: 'You may not create sexual, violent or hateful content, nor portray a real person as saying or doing something they did not say or do, nor use the results to deceive or to train artificial intelligence models.',
           es: 'No puedes crear contenido sexual, violento o de odio, ni hacer pasar a una persona real por algo que no dijo o no hizo, ni usar los resultados para engañar o para entrenar modelos de inteligencia artificial.',
         },
