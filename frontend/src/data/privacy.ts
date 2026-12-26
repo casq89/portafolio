@@ -54,6 +54,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Créditos: tu saldo y cada movimiento (qué se cobró o se devolvió, por qué acción y cuándo), los códigos promocionales que canjeas y el número de publicaciones del mes, para aplicar el cupo gratis.',
         },
         {
+          en: 'Purchases: the pack, the amount, the date, the status, the payment method (for example, card or Nequi) and the reference and transaction number of each payment. The details of your card or your bank account are entered on the page of Wompi: the application does not receive or store them.',
+          es: 'Compras: el paquete, el valor, la fecha, el estado, el medio de pago (por ejemplo, tarjeta o Nequi) y la referencia y el número de transacción de cada pago. Los datos de tu tarjeta o de tu cuenta bancaria los escribes en la página de Wompi: la aplicación no los recibe ni los guarda.',
+        },
+        {
           en: 'Connection credentials: the access tokens that Meta, Google and TikTok provide when you authorize the application, and the identifiers of the connected accounts (Facebook page, professional Instagram account, YouTube channel and TikTok account).',
           es: 'Credenciales de conexión: los tokens de acceso que entregan Meta, Google y TikTok al autorizar la aplicación, y los identificadores de las cuentas conectadas (página de Facebook, cuenta profesional de Instagram, canal de YouTube y cuenta de TikTok).',
         },
@@ -76,8 +80,8 @@ export const privacy: Localized<LegalDocument> = {
       ],
       paragraphs: [
         {
-          en: `${legalApp} does not collect data about your followers, private messages, contacts or payment data, and does not use tracking cookies or analytics tools. It only uses a cookie of its own, needed to keep you logged in, which expires after 30 days or when you log out.`,
-          es: `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de pago, y no usa cookies de seguimiento ni herramientas de analítica. Solo usa una cookie propia, necesaria para mantener tu sesión iniciada, que caduca a los 30 días o al cerrar sesión.`,
+          en: `${legalApp} does not collect data about your followers, private messages, contacts or card or bank account details, and does not use tracking cookies or analytics tools. It only uses a cookie of its own, needed to keep you logged in, which expires after 30 days or when you log out.`,
+          es: `${legalApp} no recopila datos de tus seguidores, mensajes privados, contactos ni datos de tarjetas o cuentas bancarias, y no usa cookies de seguimiento ni herramientas de analítica. Solo usa una cookie propia, necesaria para mantener tu sesión iniciada, que caduca a los 30 días o al cerrar sesión.`,
         },
       ],
     },
@@ -107,6 +111,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'To answer what you ask us from Support.',
           es: 'Responder a lo que nos pides desde Soporte.',
+        },
+        {
+          en: 'To charge the packs you buy, add their credits and keep the records of the sale that the law requires.',
+          es: 'Cobrar los paquetes que compras, sumar sus créditos y llevar los registros de la venta que exige la ley.',
         },
         {
           en: 'To maintain the security and the technical operation of the service.',
@@ -194,6 +202,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Los videos de la Fábrica pueden producirse en servidores de Amazon Web Services (AWS), en Estados Unidos. Cuando pides un video, AWS recibe lo que se ve y se oye en él: los textos, la voz, la música y, si los usas, tu logo y las imágenes que subiste. No le enviamos el nombre ni el correo de tu cuenta, ni ningún dato obtenido de Meta, Google o TikTok. Esos archivos no son públicos, y los borramos de AWS, junto con el video, en cuanto este queda terminado y guardado en nuestro servidor; si alguno quedara, se borra automáticamente en un plazo de dos días. AWS también guarda registros técnicos del proceso hasta por 14 días.',
         },
         {
+          en: 'Payments are processed by Wompi, a payment gateway in Colombia. When you buy a pack we send it your email, the amount and the reference of the purchase, and you give it the details of the payment on its own page. Wompi processes them under its own privacy policy and tells us whether the payment was approved.',
+          es: 'Los pagos los procesa Wompi, una pasarela de pagos de Colombia. Cuando compras un paquete le enviamos tu correo, el valor y la referencia de la compra, y tú le das los datos del pago en su propia página. Wompi los trata según su propia política de privacidad y nos informa si el pago se aprobó.',
+        },
+        {
           en: 'Posts are carried out by n8n, an automation tool installed on our own servers. n8n may send its manufacturer, n8n GmbH (Germany), technical usage data about the tool, such as the installed version or which functions are used, in order to improve its product. That data does not include your content, your metrics or your credentials.',
           es: 'Las publicaciones las ejecuta n8n, una herramienta de automatización instalada en nuestros propios servidores. n8n puede enviar a su fabricante, n8n GmbH (Alemania), datos técnicos de uso de la herramienta, como la versión instalada o qué funciones se usan, con el fin de mejorar su producto. Esos datos no incluyen tu contenido, tus métricas ni tus credenciales.',
         },
@@ -211,6 +223,7 @@ export const privacy: Localized<LegalDocument> = {
         { label: { en: 'ElevenLabs privacy', es: 'Privacidad de ElevenLabs' }, href: 'https://elevenlabs.io/privacy-policy' },
         { label: { en: 'fal.ai privacy', es: 'Privacidad de fal.ai' }, href: 'https://fal.ai/legal/privacy-policy' },
         { label: { en: 'AWS privacy', es: 'Privacidad de AWS' }, href: 'https://aws.amazon.com/privacy/' },
+        { label: 'Wompi', href: 'https://wompi.com/' },
       ],
     },
     {
@@ -246,6 +259,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'Credits: the balance, the movements and the codes you redeemed are kept while you have the account, and are deleted with it. Unused credits expire 12 months after being received.',
           es: 'Créditos: el saldo, los movimientos y los códigos que canjeaste se conservan mientras tengas la cuenta y se eliminan con ella. Los créditos que no se usan vencen 12 meses después de recibirlos.',
+        },
+        {
+          en: 'Purchases: the record of each payment is kept for as long as accounting and tax rules require. If you delete your account, it stays without your name, your email or any link to your user, with only the reference and transaction number, the pack, the amount, the payment method, the date and the status.',
+          es: 'Compras: el registro de cada pago se conserva durante el plazo que exigen las normas contables y tributarias. Si eliminas tu cuenta, queda sin tu nombre, tu correo ni relación con tu usuario: solo con la referencia y el número de transacción, el paquete, el valor, el medio de pago, la fecha y el estado.',
         },
         {
           en: 'Access tokens are kept while the account is connected and are deleted when you disconnect it or revoke the access from the platform.',
@@ -302,8 +319,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '11. How to delete your data', es: '11. Cómo eliminar tus datos' },
       paragraphs: [
         {
-          en: 'You can delete your account yourself in the “Accounts” section of the application, with “Delete my account”: your user, your content (the Factory’s too), your metrics and the tokens are deleted immediately, and the access of the application to your Google, Meta and TikTok accounts is revoked. The backups that contain them are deleted within 30 days at most. What was already published stays on each platform.',
-          es: `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido (también el de la Fábrica), tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google, Meta y TikTok. Las copias de seguridad que los contengan se eliminan en un máximo de 30 días. Lo que ya se publicó sigue en cada plataforma.`,
+          en: 'You can delete your account yourself in the “Accounts” section of the application, with “Delete my account”: your user, your content (the Factory’s too), your metrics and the tokens are deleted immediately, and the access of the application to your Google, Meta and TikTok accounts is revoked. The backups that contain them are deleted within 30 days at most. What was already published stays on each platform, and the records of your purchases are kept without your data (see section 9).',
+          es: `Puedes eliminar tu cuenta tú mismo en la sección «Cuentas» de la aplicación, con «Eliminar mi cuenta»: se borran en el momento tu usuario, tu contenido (también el de la Fábrica), tus métricas y los tokens, y se revoca el acceso de la aplicación a tus cuentas de Google, Meta y TikTok. Las copias de seguridad que los contengan se eliminan en un máximo de 30 días. Lo que ya se publicó sigue en cada plataforma, y los registros de tus compras se conservan sin tus datos (ver la sección 9).`,
         },
         {
           en: `If you cannot log in, write to ${legalEmail} with the subject “Data deletion” from the email of your account, or indicate the connected account. We will delete your account, the content, the metrics and the associated tokens, and we will confirm it by email within 15 business days at most.`,

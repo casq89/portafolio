@@ -118,7 +118,7 @@ export const terms: Localized<LegalDocument> = {
       ],
     },
     {
-      heading: { en: '7. Credits and promotional codes', es: '7. Créditos y códigos promocionales' },
+      heading: { en: '7. Credits, purchases and promotional codes', es: '7. Créditos, compras y códigos promocionales' },
       paragraphs: [
         {
           en: 'Some actions use credits, which are shown in the application before you use them:',
@@ -127,8 +127,16 @@ export const terms: Localized<LegalDocument> = {
       ],
       items: [
         {
-          en: 'Each user receives welcome credits once. More credits are obtained with promotional codes that the person responsible for the application gives out; for now they cannot be bought in the application.',
-          es: 'Cada usuario recibe una vez unos créditos de bienvenida. Se consiguen más con códigos promocionales que entrega el responsable de la aplicación; por ahora no se pueden comprar en ella.',
+          en: 'Each user receives welcome credits once. More credits are obtained by buying a pack in the “Prices” section, when sales are open, or with promotional codes that the person responsible for the application gives out.',
+          es: 'Cada usuario recibe una vez unos créditos de bienvenida. Se consiguen más comprando un paquete en la sección «Precios», cuando las ventas estén abiertas, o con códigos promocionales que entrega el responsable de la aplicación.',
+        },
+        {
+          en: 'Each pack is a single payment, without a subscription or automatic charges. The price is shown before you pay; it is charged in Colombian pesos (COP) and the value in dollars is only a reference. The payment is made on the page of Wompi, a payment gateway in Colombia, under its own terms, and the credits are added when Wompi confirms it.',
+          es: 'Cada paquete es un solo pago, sin suscripción ni cobros automáticos. El precio se muestra antes de pagar; se cobra en pesos colombianos (COP) y el valor en dólares es solo una referencia. El pago se hace en la página de Wompi, una pasarela de pagos de Colombia, según sus propias condiciones, y los créditos se suman cuando Wompi lo confirma.',
+        },
+        {
+          en: `You may withdraw from a purchase within 5 business days after it, if you have not used the credits of the pack: write to ${legalEmail} and we will return the money, and the credits will be removed from your account. If you were charged by mistake or did not receive your credits, write to us too. This does not limit the withdrawal and payment reversal rights that Colombian law grants consumers.`,
+          es: `Puedes retractarte de una compra en los 5 días hábiles siguientes, si no has usado los créditos del paquete: escribe a ${legalEmail} y te devolvemos el dinero, y los créditos se retiran de tu cuenta. Si se te cobró por error o no recibiste tus créditos, escríbenos también. Esto no limita los derechos de retracto y de reversión del pago que la ley colombiana reconoce a los consumidores.`,
         },
         {
           en: 'The Factory charges credits for what it makes with artificial intelligence (scripts, voices, texts and images) when you ask for it. If the step fails, or you delete it before it starts, the credits are returned. What you make by hand is free.',
@@ -139,8 +147,8 @@ export const terms: Localized<LegalDocument> = {
           es: 'Publicar es gratis hasta un cupo mensual de publicaciones, que se muestra en la sección «Cuentas»; después, cada publicación usa 1 crédito. Una publicación que se elimina después de programarse no devuelve su crédito.',
         },
         {
-          en: 'Credits expire 12 months after being received, and the oldest are used first. They have no monetary value: they cannot be exchanged for money, transferred to another user or returned when the account is closed.',
-          es: 'Los créditos vencen 12 meses después de recibirlos, y se usan primero los más antiguos. No tienen valor en dinero: no se cambian por dinero, no se transfieren a otro usuario ni se devuelven al cerrar la cuenta.',
+          en: 'Credits expire 12 months after being received, and the oldest are used first. Except for the refunds described above, they have no monetary value: they cannot be exchanged for money, transferred to another user or returned when the account is closed.',
+          es: 'Los créditos vencen 12 meses después de recibirlos, y se usan primero los más antiguos. Salvo las devoluciones descritas arriba, no tienen valor en dinero: no se cambian por dinero, no se transfieren a otro usuario ni se devuelven al cerrar la cuenta.',
         },
         {
           en: 'A code can be redeemed once per user, before its expiry and while it has uses left. Codes may be deactivated, and the prices in credits and the free quota may change; any change is shown in the application before you use it.',
