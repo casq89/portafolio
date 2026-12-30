@@ -28,8 +28,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: `2. What ${legalApp} is`, es: `2. Qué es ${legalApp}` },
       paragraphs: [
         {
-          en: `${legalApp} is a tool to schedule and publish your own content on Instagram, Facebook, YouTube and TikTok through the official APIs of each platform, and to check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence. Access is by invitation: each person logs in with their email and password, and only sees their own content and their own metrics.`,
-          es: `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. El acceso es por invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
+          en: `${legalApp} is a tool to schedule and publish your own content on Instagram, Facebook, YouTube and TikTok through the official APIs of each platform, and to check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence. You create your account with your email, or you receive an invitation: each person logs in with their email and password, and only sees their own content and their own metrics.`,
+          es: `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. Creas tu cuenta con tu correo, o recibes una invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
         },
       ],
     },
@@ -38,8 +38,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '3. Data we process', es: '3. Datos que tratamos' },
       items: [
         {
-          en: 'Data of your account: name, email address, registration date, the language you use the application in and password, which is stored irreversibly encrypted (nobody can read it).',
-          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro, idioma en el que usas la aplicación y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
+          en: 'Data of your account: name, email address, registration date, when you accepted the terms, the language you use the application in and password, which is stored irreversibly encrypted (nobody can read it).',
+          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro, cuándo aceptaste los términos, idioma en el que usas la aplicación y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
         },
         {
           en: 'Content you upload to publish: images, videos, texts, titles, tags, hashtags, date and time of publication and visibility options.',
@@ -97,8 +97,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '4. What we use the data for', es: '4. Para qué usamos los datos' },
       items: [
         {
-          en: 'To give you access to the application and send you the emails needed to use it, such as the invitation, the password change, or the notice that a post failed or that an account was disconnected.',
-          es: 'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como la invitación, el cambio de contraseña o el aviso de que una publicación falló o de que una cuenta se desconectó.',
+          en: 'To give you access to the application and send you the emails needed to use it, such as the one that confirms your email, the invitation, the password change, or the notice that a post failed or that an account was disconnected.',
+          es: 'Darte acceso a la aplicación y enviarte los correos necesarios para usarla, como el que confirma tu correo, la invitación, el cambio de contraseña o el aviso de que una publicación falló o de que una cuenta se desconectó.',
         },
         {
           en: 'To publish the content on the networks and on the date you chose.',
@@ -218,6 +218,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Los videos de la Fábrica pueden producirse en servidores de Amazon Web Services (AWS), en Estados Unidos. Cuando pides un video, AWS recibe lo que se ve y se oye en él: los textos, la voz, la música y, si los usas, tu logo y las imágenes que subiste. No le enviamos el nombre ni el correo de tu cuenta, ni ningún dato obtenido de Meta, Google o TikTok. Esos archivos no son públicos, y los borramos de AWS, junto con el video, en cuanto este queda terminado y guardado en nuestro servidor; si alguno quedara, se borra automáticamente en un plazo de dos días. AWS también guarda registros técnicos del proceso hasta por 14 días.',
         },
         {
+          en: 'The form to create an account uses Cloudflare Turnstile to check that you are a person and not a program. Cloudflare receives your IP address and technical data of your browser, only on that form, and we do not send it your name or your email. It handles them according to its own privacy policy.',
+          es: 'El formulario para crear una cuenta usa Cloudflare Turnstile para comprobar que eres una persona y no un programa. Cloudflare recibe tu dirección IP y datos técnicos de tu navegador, solo en ese formulario, y no le enviamos tu nombre ni tu correo. Los trata según su propia política de privacidad.',
+        },
+        {
           en: 'Payments are processed by Wompi, a payment gateway in Colombia. When you buy a pack we send it your email, the amount and the reference of the purchase, and you give it the details of the payment on its own page. Wompi processes them under its own privacy policy and tells us whether the payment was approved.',
           es: 'Los pagos los procesa Wompi, una pasarela de pagos de Colombia. Cuando compras un paquete le enviamos tu correo, el valor y la referencia de la compra, y tú le das los datos del pago en su propia página. Wompi los trata según su propia política de privacidad y nos informa si el pago se aprobó.',
         },
@@ -239,6 +243,7 @@ export const privacy: Localized<LegalDocument> = {
         { label: { en: 'ElevenLabs privacy', es: 'Privacidad de ElevenLabs' }, href: 'https://elevenlabs.io/privacy-policy' },
         { label: { en: 'fal.ai privacy', es: 'Privacidad de fal.ai' }, href: 'https://fal.ai/legal/privacy-policy' },
         { label: { en: 'AWS privacy', es: 'Privacidad de AWS' }, href: 'https://aws.amazon.com/privacy/' },
+        { label: { en: 'Cloudflare Turnstile privacy', es: 'Privacidad de Cloudflare Turnstile' }, href: 'https://www.cloudflare.com/turnstile-privacy-policy/' },
         { label: 'Wompi', href: 'https://wompi.com/' },
       ],
     },
@@ -259,6 +264,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'The data of your account is kept while you have it and is deleted when you delete it or ask for it to be closed.',
           es: 'Los datos de tu cuenta se conservan mientras la tengas y se eliminan cuando la eliminas o pides cerrarla.',
+        },
+        {
+          en: 'If you ask for an account and do not confirm your email, your name and email are deleted after 7 days.',
+          es: 'Si pides una cuenta y no confirmas tu correo, tu nombre y tu correo se eliminan a los 7 días.',
         },
         {
           en: 'The image and video files of a post are kept for 7 days after it is published on all its networks and are then deleted; until then, a post that failed keeps them so it can be retried. A small preview image stays in its place.',

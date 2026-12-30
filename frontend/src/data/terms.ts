@@ -32,8 +32,12 @@ export const terms: Localized<LegalDocument> = {
       heading: { en: '3. Access', es: '3. Acceso' },
       paragraphs: [
         {
-          en: 'Access is by invitation from the person responsible for the application, with a personal email and password account that you may not share. You must be over 18 years old and keep your credentials secret. You are responsible for what is done with your access.',
-          es: 'El acceso es por invitación de su responsable, con una cuenta personal de correo y contraseña que no puedes compartir. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
+          en: 'To use the application you need a personal account with your email and a password, which you may not share. You create it yourself, by confirming your email, when sign-up is open, or by invitation from the person responsible for the application. We may limit how many accounts are created each day or close sign-up, and each person may only have one account. You must be over 18 years old and keep your credentials secret. You are responsible for what is done with your access.',
+          es: 'Para usar la aplicación necesitas una cuenta personal con tu correo y una contraseña, que no puedes compartir. La creas tú, confirmando tu correo, cuando el registro está abierto, o por invitación del responsable de la aplicación. Podemos limitar cuántas cuentas se crean al día o cerrar el registro, y cada persona solo puede tener una cuenta. Debes ser mayor de 18 años y mantener tus credenciales en secreto. Eres responsable de lo que se haga con tu acceso.',
+        },
+        {
+          en: 'Each account has limited space for its files, shown in the “Prices” section. When it is full, the application tells you and you cannot upload or create more files until you delete some; what you already scheduled is still published.',
+          es: 'Cada cuenta tiene un espacio limitado para sus archivos, que se muestra en la sección «Precios». Cuando se llena, la aplicación te avisa y no puedes subir ni crear más archivos hasta que elimines algunos; lo que ya programaste se publica igual.',
         },
       ],
     },

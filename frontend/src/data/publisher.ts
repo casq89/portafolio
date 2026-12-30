@@ -37,6 +37,9 @@ export interface PublisherContent {
   links: PublisherLink[];
 }
 
+/** The app's form, open or closed by its administrator. */
+export const signupUrl = 'https://publisher.casq89.com/#/registro';
+
 export const publisher: Localized<PublisherContent> = {
   name: legalApp,
   description:
@@ -61,6 +64,10 @@ export const publisher: Localized<PublisherContent> = {
     { id: '3LgPglSioyA', title: { en: 'Plans and credits', es: 'Planes y créditos' }, seconds: 62, poster: prices },
   ],
   steps: [
+    {
+      en: 'Create your free account with your email. You do not need a card.',
+      es: 'Crea tu cuenta gratis con tu correo. No necesitas tarjeta.',
+    },
     {
       en: 'Connect your Meta, Google and TikTok accounts and authorize the permissions each platform shows you.',
       es: 'Conecta tus cuentas de Meta, Google y TikTok y autoriza los permisos que cada plataforma te muestra.',

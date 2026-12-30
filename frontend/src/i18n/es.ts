@@ -195,4 +195,5 @@ export const es = {
   'next orbit': 'próxima órbita',
   'Drag to rotate, scroll to zoom. The station is drawn far larger than life: at true scale it would be invisible.':
     'Arrastra para girar y usa la rueda para acercar. La estación se dibuja mucho más grande de lo que es: a escala real sería invisible.',
+  'Create account': 'Crear cuenta',
 } as const;

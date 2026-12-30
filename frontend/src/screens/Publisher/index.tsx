@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import SectionHeader from '../../components/SectionHeader';
 import Window from '../../components/Window';
-import { publisher as content, type PublisherContent } from '../../data/publisher';
+import { publisher as content, signupUrl, type PublisherContent } from '../../data/publisher';
 import { localize, t } from '../../i18n';
 import Videos from './components/Videos';
 
@@ -34,6 +34,12 @@ function Publisher() {
                 <li key={step}>{step}</li>
               ))}
             </ol>
+            <a
+              href={signupUrl}
+              className="mt-6 inline-block rounded-[10px] bg-accent px-[18px] py-2.5 font-semibold text-on-accent"
+            >
+              {t('Create account')}
+            </a>
           </div>
         </Window>
 
