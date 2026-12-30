@@ -67,8 +67,8 @@ export const publisher: Localized<PublisherContent> = {
   ],
   steps: [
     {
-      en: 'Create your free account with your email. You do not need a card.',
-      es: 'Crea tu cuenta gratis con tu correo. No necesitas tarjeta.',
+      en: 'Create your free account with your email or with Google. You do not need a card.',
+      es: 'Crea tu cuenta gratis con tu correo o con Google. No necesitas tarjeta.',
     },
     {
       en: 'Connect your Meta, Google and TikTok accounts and authorize the permissions each platform shows you.',

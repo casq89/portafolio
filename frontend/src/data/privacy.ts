@@ -28,8 +28,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: `2. What ${legalApp} is`, es: `2. Qué es ${legalApp}` },
       paragraphs: [
         {
-          en: `${legalApp} is a tool to schedule and publish your own content on Instagram, Facebook, YouTube and TikTok through the official APIs of each platform, and to check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence. You create your account with your email, or you receive an invitation: each person logs in with their email and password, and only sees their own content and their own metrics.`,
-          es: `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. Creas tu cuenta con tu correo, o recibes una invitación: cada persona entra con su correo y su contraseña, y solo ve su propio contenido y sus propias métricas.`,
+          en: `${legalApp} is a tool to schedule and publish your own content on Instagram, Facebook, YouTube and TikTok through the official APIs of each platform, and to check the metrics of those posts. Some accounts also have the “Factory”, which creates short videos, images with text and carousels from a topic with the help of artificial intelligence. You create your account with your email or with Google, or you receive an invitation: each person logs in with their email and password, or with Google, and only sees their own content and their own metrics.`,
+          es: `${legalApp} es una herramienta para programar y publicar contenido propio en Instagram, Facebook, YouTube y TikTok a través de las API oficiales de cada plataforma, y para consultar las métricas de esas publicaciones. Algunas cuentas tienen además la «Fábrica», que crea videos cortos, imágenes con texto y carruseles a partir de un tema con ayuda de inteligencia artificial. Creas tu cuenta con tu correo o con Google, o recibes una invitación: cada persona entra con su correo y su contraseña, o con Google, y solo ve su propio contenido y sus propias métricas.`,
         },
       ],
     },
@@ -38,8 +38,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '3. Data we process', es: '3. Datos que tratamos' },
       items: [
         {
-          en: 'Data of your account: name, email address, registration date, when you accepted the terms, the language you use the application in and password, which is stored irreversibly encrypted (nobody can read it).',
-          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro, cuándo aceptaste los términos, idioma en el que usas la aplicación y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla).',
+          en: 'Data of your account: name, email address, registration date, when you accepted the terms, the language you use the application in and password, which is stored irreversibly encrypted (nobody can read it). If you log in with Google, we receive your name, your email and the identifier of your Google account; we do not receive your Google password.',
+          es: 'Datos de tu cuenta: nombre, correo electrónico, fecha de registro, cuándo aceptaste los términos, idioma en el que usas la aplicación y contraseña, que se guarda cifrada de forma irreversible (nadie puede leerla). Si entras con Google, recibimos tu nombre, tu correo y el identificador de tu cuenta de Google; no recibimos tu contraseña de Google.',
         },
         {
           en: 'Content you upload to publish: images, videos, texts, titles, tags, hashtags, date and time of publication and visibility options.',
@@ -152,6 +152,10 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Meta (Facebook e Instagram): pages_show_list, pages_read_engagement, pages_manage_posts, pages_read_user_content, read_insights, instagram_basic, instagram_content_publish e instagram_manage_insights, para publicar en la página y en la cuenta profesional conectadas y leer sus métricas.',
         },
         {
+          en: 'Google, if you log in with it: openid, email and profile, to know who you are. This does not give access to your YouTube channel, which is connected separately.',
+          es: 'Google, si entras con él: openid, email y profile, para saber quién eres. Esto no da acceso a tu canal de YouTube, que se conecta aparte.',
+        },
+        {
           en: 'Google (YouTube Data API v3): youtube.upload, to upload to your channel the videos you schedule, and youtube.readonly, to show the name of your channel and read the statistics of those videos.',
           es: 'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
         },
@@ -180,8 +184,12 @@ export const privacy: Localized<LegalDocument> = {
           es: `El uso y la transferencia a cualquier otra aplicación de la información recibida de las API de Google por parte de ${legalApp} se ajustará a la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.`,
         },
         {
-          en: 'The data obtained from Google (the name of your channel and the statistics of the videos published with the application) is only used to show it to you within the application. It is not sold, is not used for advertising or to train artificial intelligence models, and is not shared with third parties, except with the infrastructure providers listed in section 7, which only process it to provide that service.',
-          es: 'Los datos obtenidos de Google (el nombre de tu canal y las estadísticas de los videos publicados con la aplicación) solo se usan para mostrártelos dentro de la aplicación. No se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y no se comparten con terceros, salvo con los proveedores de infraestructura indicados en la sección 7, que solo los tratan para prestar ese servicio.',
+          en: 'If you log in with Google, your name, your email and the identifier of your account are only used to create your user and recognize you when you log in. We do not keep any access token of that login.',
+          es: 'Si entras con Google, tu nombre, tu correo y el identificador de tu cuenta solo se usan para crear tu usuario y reconocerte al entrar. No guardamos ningún token de acceso de esa entrada.',
+        },
+        {
+          en: 'The data obtained from Google when you connect YouTube (the name of your channel and the statistics of the videos published with the application) is only used to show it to you within the application. The data obtained from Google is not sold, is not used for advertising or to train artificial intelligence models, and is not shared with third parties, except with the infrastructure providers listed in section 7, which only process it to provide that service.',
+          es: 'Los datos obtenidos de Google al conectar YouTube (el nombre de tu canal y las estadísticas de los videos publicados con la aplicación) solo se usan para mostrártelos dentro de la aplicación. Los datos obtenidos de Google no se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y no se comparten con terceros, salvo con los proveedores de infraestructura indicados en la sección 7, que solo los tratan para prestar ese servicio.',
         },
       ],
       links: [
@@ -334,8 +342,8 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Cifrado de credenciales: los tokens de acceso a tus cuentas de Facebook, Instagram, YouTube y TikTok se guardan cifrados, y las contraseñas de los usuarios se guardan cifradas de forma irreversible.',
         },
         {
-          en: 'Access control: each user logs in with their email and password and only sees their own content and metrics. The database and the internal services are not accessible from the internet, only from the server itself, and the administration of the server and the deployments are done with SSH keys.',
-          es: 'Control de acceso: cada usuario entra con su correo y su contraseña y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
+          en: 'Access control: each user logs in with their email and password, or with Google, and only sees their own content and metrics. The database and the internal services are not accessible from the internet, only from the server itself, and the administration of the server and the deployments are done with SSH keys.',
+          es: 'Control de acceso: cada usuario entra con su correo y su contraseña, o con Google, y solo ve su propio contenido y sus métricas. La base de datos y los servicios internos no son accesibles desde internet, solo desde el propio servidor, y la administración del servidor y los despliegues se hacen con llaves SSH.',
         },
         {
           en: 'Files: the ones the platforms must download are served at random addresses that are impossible to guess in practice, and they stop being available when they are deleted (7 days after being published, or before if you delete the post).',
