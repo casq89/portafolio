@@ -28,6 +28,10 @@ export const es = {
 
   // Publisher
   'what it is': 'qué es',
+  'see it in one minute': 'míralo en un minuto',
+  '{{seconds}} s, in Spanish': '{{seconds}} s',
+  'Watch the video: {{title}}': 'Ver el video: {{title}}',
+  Close: 'Cerrar',
   'how it works': 'cómo funciona',
   networks: 'redes',
   'your data': 'tus datos',

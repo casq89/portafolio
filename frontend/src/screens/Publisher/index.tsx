@@ -3,6 +3,7 @@ import SectionHeader from '../../components/SectionHeader';
 import Window from '../../components/Window';
 import { publisher as content, type PublisherContent } from '../../data/publisher';
 import { localize, t } from '../../i18n';
+import Videos from './components/Videos';
 
 function Publisher() {
   const publisher = localize<PublisherContent>(content);
@@ -20,6 +21,10 @@ function Publisher() {
               </p>
             ))}
           </div>
+        </Window>
+
+        <Window title={t('see it in one minute')} className="md:col-span-2">
+          <Videos videos={publisher.videos} />
         </Window>
 
         <Window title={t('how it works')}>

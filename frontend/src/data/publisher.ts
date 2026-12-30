@@ -1,4 +1,8 @@
 // Home page of the Publisher app (/): what it does and links to its legal documents.
+import accounts from '../assets/publisher/accounts.webp';
+import connect from '../assets/publisher/connect.webp';
+import intro from '../assets/publisher/intro.webp';
+import prices from '../assets/publisher/prices.webp';
 import type { Localized } from '../i18n';
 import { legalApp, legalEmail, legalOwner } from './legal';
 
@@ -12,10 +16,20 @@ export interface PublisherLink {
   to: string;
 }
 
+/** A tutorial of the YouTube playlist, vertical and in Spanish. The app shows them too (its components/HelpVideo): change both. */
+export interface PublisherVideo {
+  /** YouTube's id: a new version of a video has another one. */
+  id: string;
+  title: string;
+  seconds: number;
+  poster: string;
+}
+
 export interface PublisherContent {
   name: string;
   description: string;
   intro: string[];
+  videos: PublisherVideo[];
   steps: string[];
   networks: PublisherNetwork[];
   dataNote: string;
@@ -39,6 +53,12 @@ export const publisher: Localized<PublisherContent> = {
       en: 'It also gathers the metrics of each post (reactions, comments, shares and views) so you can see in one place how your content is doing.',
       es: 'También reúne las métricas de cada publicación (reacciones, comentarios, compartidos y visualizaciones) para ver en un solo lugar cómo le va al contenido.',
     },
+  ],
+  videos: [
+    { id: '42Vp5Kakiag', title: { en: 'What Publisher does', es: 'Qué hace Publisher' }, seconds: 61, poster: intro },
+    { id: 'O68Q6IU7cdg', title: { en: 'Which accounts you need', es: 'Qué cuentas necesitas' }, seconds: 57, poster: accounts },
+    { id: 'HGxF5CifpZg', title: { en: 'How to connect your networks', es: 'Cómo conectar tus redes' }, seconds: 52, poster: connect },
+    { id: '3LgPglSioyA', title: { en: 'Plans and credits', es: 'Planes y créditos' }, seconds: 62, poster: prices },
   ],
   steps: [
     {
