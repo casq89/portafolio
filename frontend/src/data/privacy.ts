@@ -81,6 +81,10 @@ export const privacy: Localized<LegalDocument> = {
           en: 'What you send us from Support, together with your name and your email, so that we can answer you.',
           es: 'Lo que nos envías desde Soporte, junto con tu nombre y tu correo, para poder responderte.',
         },
+        {
+          en: 'Your opinion of the application, if you give it: the stars, the comment and the answers to the survey, linked to your user. We also keep when we asked you for it and whether you closed the question, so as not to insist.',
+          es: 'Tu opinión sobre la aplicación, si nos la das: las estrellas, el comentario y las respuestas de la encuesta, asociados a tu usuario. También guardamos cuándo te la pedimos y si cerraste la pregunta, para no insistir.',
+        },
       ],
       paragraphs: [
         {
@@ -115,6 +119,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'To answer what you ask us from Support.',
           es: 'Responder a lo que nos pides desde Soporte.',
+        },
+        {
+          en: 'To know what works and what to improve with the opinions you give us, and to answer you if something went wrong.',
+          es: 'Saber qué funciona y qué mejorar con las opiniones que nos das, y responderte si algo salió mal.',
         },
         {
           en: 'To charge the packs you buy, add their credits and keep the records of the sale that the law requires.',
@@ -194,8 +202,8 @@ export const privacy: Localized<LegalDocument> = {
       heading: { en: '7. Who we share the data with', es: '7. Con quién compartimos los datos' },
       paragraphs: [
         {
-          en: 'The content and the data needed to publish are only sent to the destination platform (Meta, Google or TikTok) when you schedule it. In addition, the application uses infrastructure providers (hosting, network, such as Cloudflare, backups, also on Cloudflare, and email delivery, such as Resend, which receives your name, your email and the content of the emails, including what you send us from Support), which process the data only to provide that service.',
-          es: 'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre, tu correo y el contenido de los correos, incluido lo que nos envías desde Soporte), que tratan los datos solo para prestar ese servicio.',
+          en: 'The content and the data needed to publish are only sent to the destination platform (Meta, Google or TikTok) when you schedule it. In addition, the application uses infrastructure providers (hosting, network, such as Cloudflare, backups, also on Cloudflare, and email delivery, such as Resend, which receives your name, your email and the content of the emails, including what you send us from Support and the low ratings with their comment), which process the data only to provide that service.',
+          es: 'El contenido y los datos necesarios para publicar solo se envían a la plataforma de destino (Meta, Google o TikTok) cuando tú lo programas. Además, la aplicación usa proveedores de infraestructura (alojamiento, red, como Cloudflare, copias de seguridad, también en Cloudflare, y envío de correos, como Resend, que recibe tu nombre, tu correo y el contenido de los correos, incluido lo que nos envías desde Soporte y las calificaciones bajas con su comentario), que tratan los datos solo para prestar ese servicio.',
         },
         {
           en: 'The Factory uses artificial intelligence providers, which only receive what is needed for each step and only when you ask for it: Anthropic (Claude) receives the topic you write, to draft and review the script or the texts and, in premium reels, to program their animation, of which it checks some frames, and your previous topics when you ask for suggestions of new ones, together with the details of your brand (not the logo), if you filled them in, for the scripts and the suggestions; when you ask for an image or a carousel with your own photos, it also receives the photos you choose for it, to write texts about what they show; ElevenLabs receives the text of the script, to create the voice of the videos; and fal.ai, with models from other companies, receives the description of the image you want to create, written by you or, in images and carousels with AI images, by Claude from your topic. We do not send them the name or the email of your account, the other images you upload, your metrics or any data obtained from Meta, Google or TikTok. For that reason, do not write personal data in the topics or the descriptions, and in your brand write only contact details you want to publish.',
@@ -283,6 +291,10 @@ export const privacy: Localized<LegalDocument> = {
         {
           en: 'Support: what you send us is not stored in the application. It reaches our mailbox by email, hosted by Google (Gmail), and stays there until we delete it or you ask us to delete it.',
           es: 'Soporte: lo que nos envías no se guarda en la aplicación. Llega por correo a nuestro buzón, alojado en Google (Gmail), y queda allí hasta que lo borremos o nos pidas borrarlo.',
+        },
+        {
+          en: 'Opinions: they are kept while you have the account and are deleted with it. Low ratings also reach our mailbox by email, like the messages from Support.',
+          es: 'Opiniones: se conservan mientras tengas la cuenta y se eliminan con ella. Las calificaciones bajas también llegan por correo a nuestro buzón, igual que los mensajes de Soporte.',
         },
         {
           en: 'Backups: every day we store on Cloudflare a private copy of the database and of the automation tool. It does not include your image, voice and video files. Each copy is deleted after 30 days, so the data you delete may remain in them until then. They are only used to recover the service if there is a failure.',
