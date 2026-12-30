@@ -10,7 +10,7 @@ function Videos({ videos }: { videos: PublisherVideo[] }) {
 
   return (
     <>
-      <ul className="grid grid-cols-2 gap-4 p-6 md:grid-cols-4">
+      <ul className="grid grid-cols-2 gap-4 p-6 md:grid-cols-5">
         {videos.map((video) => (
           <li key={video.id}>
             <button
