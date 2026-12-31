@@ -160,8 +160,8 @@ export const privacy: Localized<LegalDocument> = {
           es: 'Google (YouTube Data API v3): youtube.upload, para subir a tu canal los videos que programas, y youtube.readonly, para mostrar el nombre de tu canal y leer las estadísticas de esos videos.',
         },
         {
-          en: 'TikTok: user.info.basic and video.publish, to identify the account and publish the videos you schedule.',
-          es: 'TikTok: user.info.basic y video.publish, para identificar la cuenta y publicar los videos que programas.',
+          en: 'TikTok: user.info.basic and video.publish, to identify the account and publish the videos you schedule, and video.list, to read the statistics (views, likes, comments and shares) of the videos published with the application.',
+          es: 'TikTok: user.info.basic y video.publish, para identificar la cuenta y publicar los videos que programas, y video.list, para leer las estadísticas (vistas, likes, comentarios y compartidos) de los videos publicados con la aplicación.',
         },
       ],
       paragraphs: [
